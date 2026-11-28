@@ -1,6 +1,24 @@
 {
  "releases": [
   {
+   "version": "0.44",
+   "date": "28.11.2026",
+   "ru": [
+    "Словарь N4: 245 новых слов уровня в 10 блоках между уроками N4 — со звуком, примерами и тоном. Вместе с уроками и кандзи курс покрывает основной словарь N4",
+    "Аудирование, как на экзамене (聴解): история звучит без текста, вопрос о смысле и «что значит эта фраза?», потом расшифровка с переводом",
+    "Тетрадь ошибок: всё, что путали за 30 дней, по видам — слова, грамматика, кандзи, кана; частые ошибки написания с подсказкой; повтор одной кнопкой. Ошибка закрывается после трёх верных ответов подряд",
+    "Фразы i+1: настоящие фразы курсов, где незнакомо ровно одно слово из программы — учите его в контексте и добавляйте фразу в колоду",
+    "Цель на сезон: уровень к дате экзамена — нужный темп, отметка «где нужно быть сегодня» на полоске и честный статус «по графику / отстаёте»"
+   ],
+   "en": [
+    "N4 vocabulary: 245 new level words in 10 blocks between N4 lessons — with audio, examples and pitch. Together with the lessons and kanji, the course covers the core N4 vocabulary",
+    "Exam-style listening (聴解): a story plays without text, then a gist question and “what does this line mean?”, then the transcript with translation",
+    "Mistake notebook: everything you mixed up in 30 days by type — words, grammar, kanji, kana; frequent spelling slips with tips; one-tap review. A mistake closes after three correct answers in a row",
+    "i+1 sentences: real course sentences with exactly one unknown curriculum word — learn it in context and add the sentence to a deck",
+    "Season goal: a level by an exam date — the pace you need, a “where you should be today” mark on the bar and an honest “on track / behind” status"
+   ]
+  },
+  {
    "version": "0.43.1",
    "date": "28.11.2026",
    "ru": [],
