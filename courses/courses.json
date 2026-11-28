@@ -1128,8 +1128,8 @@
     "en": "The follow-up to “Japanese from scratch”: 25 N4 lessons — potential, intention, “seems” and hearsay, passive and causative, ば and なら conditionals, keigo and more. 75 grammar points, 250 new words and 195 N4 kanji in blocks between lessons; every lesson has a mini dialogue, and examples are written in kanji with furigana. All with audio, romaji and a translation, plus an N4 mock exam."
    },
    "author": "Spark",
-   "words": 520,
-   "minutes": 820,
+   "words": 765,
+   "minutes": 1185,
    "units": [
     {
      "id": "l26",
@@ -1164,6 +1164,15 @@
       "en": "Kanji N4 · 1: 主 乗 仕 声 字…"
      },
      "count": 20,
+     "side": true
+    },
+    {
+     "id": "v41",
+     "title": {
+      "ru": "Словарь N4: люди и отношения",
+      "en": "N4 words: people and relationships"
+     },
+     "count": 24,
      "side": true
     },
     {
@@ -1202,6 +1211,15 @@
      "side": true
     },
     {
+     "id": "v42",
+     "title": {
+      "ru": "Словарь N4: дом и вещи",
+      "en": "N4 words: home and things"
+     },
+     "count": 25,
+     "side": true
+    },
+    {
      "id": "l30",
      "title": {
       "ru": "Урок 30: Может быть и должно быть",
@@ -1234,6 +1252,15 @@
       "en": "Kanji N4 · 3: 明 歩 注 理 説…"
      },
      "count": 20,
+     "side": true
+    },
+    {
+     "id": "v43",
+     "title": {
+      "ru": "Словарь N4: город, транспорт и места",
+      "en": "N4 words: town, transport and places"
+     },
+     "count": 25,
      "side": true
     },
     {
@@ -1285,6 +1312,15 @@
      }
     },
     {
+     "id": "v44",
+     "title": {
+      "ru": "Словарь N4: работа и учёба",
+      "en": "N4 words: work and study"
+     },
+     "count": 24,
+     "side": true
+    },
+    {
      "id": "l35",
      "title": {
       "ru": "Урок 35: Вежливо давать и получать",
@@ -1318,6 +1354,15 @@
       "ru": "рассказать, что с вами случилось (пассив)",
       "en": "tell what happened to you (passive)"
      }
+    },
+    {
+     "id": "v45",
+     "title": {
+      "ru": "Словарь N4: общество и мир",
+      "en": "N4 words: society and the world"
+     },
+     "count": 25,
+     "side": true
     },
     {
      "id": "l37",
@@ -1368,6 +1413,15 @@
      }
     },
     {
+     "id": "v46",
+     "title": {
+      "ru": "Словарь N4: глаголы действия",
+      "en": "N4 words: action verbs"
+     },
+     "count": 25,
+     "side": true
+    },
+    {
      "id": "l40",
      "title": {
       "ru": "Урок 40: Только что и как раз",
@@ -1401,6 +1455,15 @@
       "ru": "спросить, как что-то называется и что значит",
       "en": "ask what something is called and what it means"
      }
+    },
+    {
+     "id": "v47",
+     "title": {
+      "ru": "Словарь N4: чувства и состояния",
+      "en": "N4 words: feelings and states"
+     },
+     "count": 25,
+     "side": true
     },
     {
      "id": "l42",
@@ -1451,6 +1514,15 @@
      "side": true
     },
     {
+     "id": "v48",
+     "title": {
+      "ru": "Словарь N4: еда, покупки и досуг",
+      "en": "N4 words: food, shopping and free time"
+     },
+     "count": 24,
+     "side": true
+    },
+    {
      "id": "l45",
      "title": {
       "ru": "Урок 45: Приказ и запрет",
@@ -1475,6 +1547,15 @@
       "ru": "сравнивать и говорить «только»",
       "en": "compare things and say “only”"
      }
+    },
+    {
+     "id": "v49",
+     "title": {
+      "ru": "Словарь N4: природа и тело",
+      "en": "N4 words: nature and the body"
+     },
+     "count": 23,
+     "side": true
     },
     {
      "id": "l47",
@@ -1523,6 +1604,15 @@
       "ru": "сказать «без» и «вместо»",
       "en": "say “without” and “instead of”"
      }
+    },
+    {
+     "id": "v50",
+     "title": {
+      "ru": "Словарь N4: связки и наречия",
+      "en": "N4 words: linking words and adverbs"
+     },
+     "count": 25,
+     "side": true
     },
     {
      "id": "l50",

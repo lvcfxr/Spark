@@ -5353,6 +5353,3436 @@
    }
   },
   {
+   "id": "v41-aisatsu",
+   "unit": "v41",
+   "front": "あいさつ [audio](media:e65215c7d5c0788354bb84fc)",
+   "hint": "挨拶 · aisatsu",
+   "back": {
+    "ru": "приветствие",
+    "en": "greeting"
+   },
+   "extra": {
+    "ru": "> あさは げんきに あいさつ しましょう。 [audio](media:f5cb6e7c38edc940d68c677e)\n> *asa wa genki ni aisatsu shimashou*\n> — Утром здоровайтесь бодро.",
+    "en": "> あさは げんきに あいさつ しましょう。 [audio](media:f5cb6e7c38edc940d68c677e)\n> *asa wa genki ni aisatsu shimashou*\n> — Greet people cheerfully in the morning."
+   }
+  },
+  {
+   "id": "v41-akachan",
+   "unit": "v41",
+   "front": "あかちゃん [audio](media:e9e683c509813067af2a364c)",
+   "hint": "赤ちゃん · akachan",
+   "back": {
+    "ru": "младенец",
+    "en": "baby"
+   },
+   "extra": {
+    "ru": "> {jk|｜赤《あか》ちゃんが｜泣《な》いています。|あかちゃんが ないて います。} [audio](media:ea50fb40fc3e57090d537e83)\n> *akachan ga naite imasu*\n> — Малыш плачет.",
+    "en": "> {jk|｜赤《あか》ちゃんが｜泣《な》いています。|あかちゃんが ないて います。} [audio](media:ea50fb40fc3e57090d537e83)\n> *akachan ga naite imasu*\n> — The baby is crying."
+   }
+  },
+  {
+   "id": "v41-kanojo",
+   "unit": "v41",
+   "front": "かのじょ [audio](media:ba534ed5e38ffadcfc76b74c)",
+   "hint": "彼女 · kanojo",
+   "back": {
+    "ru": "она; девушка",
+    "en": "she; girlfriend"
+   },
+   "extra": {
+    "ru": "> かのじょは いしゃに なりたいそうです。 [audio](media:a17025a9e4d6bfa4bc1b8182)\n> *kanojo wa isha ni naritai sou desu*\n> — Говорят, она хочет стать врачом.",
+    "en": "> かのじょは いしゃに なりたいそうです。 [audio](media:a17025a9e4d6bfa4bc1b8182)\n> *kanojo wa isha ni naritai sou desu*\n> — I hear she wants to become a doctor."
+   }
+  },
+  {
+   "id": "v41-karera",
+   "unit": "v41",
+   "front": "かれら [audio](media:d4cfa9da56209a360cb2ff54)",
+   "hint": "彼等 · karera",
+   "back": {
+    "ru": "они",
+    "en": "they"
+   },
+   "extra": {
+    "ru": "> かれらは おなじ クラスです。 [audio](media:020f1a49de1fbdd59d7b57ee)\n> *karera wa onaji kurasu desu*\n> — Они из одного класса.",
+    "en": "> かれらは おなじ クラスです。 [audio](media:020f1a49de1fbdd59d7b57ee)\n> *karera wa onaji kurasu desu*\n> — They are in the same class."
+   }
+  },
+  {
+   "id": "v41-boku",
+   "unit": "v41",
+   "front": "ぼく [audio](media:18ab11b258771e2bb8e2901e)",
+   "hint": "僕 · boku",
+   "back": {
+    "ru": "я (мужск., неформ.)",
+    "en": "I (male, casual)"
+   },
+   "extra": {
+    "ru": "> ぼくは サッカーが すきだ。 [audio](media:c798be9ea717617ecca49ba9)\n> *boku wa sakkaa ga suki da*\n> — Я люблю футбол.",
+    "en": "> ぼくは サッカーが すきだ。 [audio](media:c798be9ea717617ecca49ba9)\n> *boku wa sakkaa ga suki da*\n> — I like football."
+   }
+  },
+  {
+   "id": "v41-josei",
+   "unit": "v41",
+   "front": "じょせい [audio](media:7c3a20d339fb8d6fc5779b56)",
+   "hint": "女性 · josei",
+   "back": {
+    "ru": "женщина",
+    "en": "woman"
+   },
+   "extra": {
+    "ru": "> あの じょせいは だれですか。 [audio](media:15af0549c6d3e8b3b2be36b7)\n> *ano josei wa dare desu ka*\n> — Кто та женщина?",
+    "en": "> あの じょせいは だれですか。 [audio](media:15af0549c6d3e8b3b2be36b7)\n> *ano josei wa dare desu ka*\n> — Who is that woman?"
+   }
+  },
+  {
+   "id": "v41-dansei",
+   "unit": "v41",
+   "front": "だんせい [audio](media:7c0f98e98e4ad6e60e385660)",
+   "hint": "男性 · dansei",
+   "back": {
+    "ru": "мужчина",
+    "en": "man"
+   },
+   "extra": {
+    "ru": "> だんせいの トイレは あちらです。 [audio](media:8f92a75a496e1cf58e27f508)\n> *dansei no toire wa achira desu*\n> — Мужской туалет вон там.",
+    "en": "> だんせいの トイレは あちらです。 [audio](media:8f92a75a496e1cf58e27f508)\n> *dansei no toire wa achira desu*\n> — The mens toilet is over there."
+   }
+  },
+  {
+   "id": "v41-okosan",
+   "unit": "v41",
+   "front": "おこさん [audio](media:130623e63946b293bc634ae3)",
+   "hint": "お子さん · okosan",
+   "back": {
+    "ru": "ваш ребёнок (вежл.)",
+    "en": "your child (polite)"
+   },
+   "extra": {
+    "ru": "> おこさんは なんさいですか。 [audio](media:07f2de6730d26edf5bbcec24)\n> *okosan wa nansai desu ka*\n> — Сколько лет вашему ребёнку?",
+    "en": "> おこさんは なんさいですか。 [audio](media:07f2de6730d26edf5bbcec24)\n> *okosan wa nansai desu ka*\n> — How old is your child?"
+   }
+  },
+  {
+   "id": "v41-ojousan",
+   "unit": "v41",
+   "front": "おじょうさん [audio](media:1f51f916e39eb5ec61b29996)",
+   "hint": "お嬢さん · ojousan",
+   "back": {
+    "ru": "ваша дочь; барышня",
+    "en": "your daughter; young lady"
+   },
+   "extra": {
+    "ru": "> おじょうさんは だいがくせいですか。 [audio](media:1389df1c5a8c3eee4d10c27d)\n> *ojousan wa daigakusei desu ka*\n> — Ваша дочь студентка?",
+    "en": "> おじょうさんは だいがくせいですか。 [audio](media:1389df1c5a8c3eee4d10c27d)\n> *ojousan wa daigakusei desu ka*\n> — Is your daughter a university student?"
+   }
+  },
+  {
+   "id": "v41-sofu",
+   "unit": "v41",
+   "front": "そふ [audio](media:070d0df94cc364aa7efcccda)",
+   "hint": "祖父 · sofu",
+   "back": {
+    "ru": "(мой) дедушка",
+    "en": "(my) grandfather"
+   },
+   "extra": {
+    "ru": "> そふは むかし きょうしでした。 [audio](media:210b7023d37da5feefb76a45)\n> *sofu wa mukashi kyoushi deshita*\n> — Дедушка раньше был учителем.",
+    "en": "> そふは むかし きょうしでした。 [audio](media:210b7023d37da5feefb76a45)\n> *sofu wa mukashi kyoushi deshita*\n> — My grandfather used to be a teacher."
+   }
+  },
+  {
+   "id": "v41-kinjo",
+   "unit": "v41",
+   "front": "きんじょ [audio](media:126061dbe4213d7ea8c3b46c)",
+   "hint": "近所 · kinjo",
+   "back": {
+    "ru": "соседи, окрестности",
+    "en": "neighbourhood"
+   },
+   "extra": {
+    "ru": "> きんじょに パンやが できました。 [audio](media:cd5b2d31db532cc73697e731)\n> *kinjo ni panya ga dekimashita*\n> — По соседству открылась булочная.",
+    "en": "> きんじょに パンやが できました。 [audio](media:cd5b2d31db532cc73697e731)\n> *kinjo ni panya ga dekimashita*\n> — A bakery opened in the neighbourhood."
+   }
+  },
+  {
+   "id": "v41-shimin",
+   "unit": "v41",
+   "front": "しみん [audio](media:8810386753aa728c92cb6a1e)",
+   "hint": "市民 · shimin",
+   "back": {
+    "ru": "жители города",
+    "en": "citizen"
+   },
+   "extra": {
+    "ru": "> しみんの ための としょかんです。 [audio](media:7f63cc0ebd724141e6f48cf1)\n> *shimin no tame no toshokan desu*\n> — Это библиотека для горожан.",
+    "en": "> しみんの ための としょかんです。 [audio](media:7f63cc0ebd724141e6f48cf1)\n> *shimin no tame no toshokan desu*\n> — It is a library for the citizens."
+   }
+  },
+  {
+   "id": "v41-kanemochi",
+   "unit": "v41",
+   "front": "かねもち [audio](media:f11889c2f5363e066df613e0)",
+   "hint": "金持ち · kanemochi",
+   "back": {
+    "ru": "богач",
+    "en": "rich person"
+   },
+   "extra": {
+    "ru": "> かねもちに なりたいですか。 [audio](media:44493f5bc9997c267d561bac)\n> *kanemochi ni naritai desu ka*\n> — Хотите стать богатым?",
+    "en": "> かねもちに なりたいですか。 [audio](media:44493f5bc9997c267d561bac)\n> *kanemochi ni naritai desu ka*\n> — Do you want to be rich?"
+   }
+  },
+  {
+   "id": "v41-kachou",
+   "unit": "v41",
+   "front": "かちょう [audio](media:fd5fa490fcce36e2a23d239d)",
+   "hint": "課長 · kachou",
+   "back": {
+    "ru": "начальник отдела",
+    "en": "section chief"
+   },
+   "extra": {
+    "ru": "> かちょうは かいぎちゅうです。 [audio](media:1f395068d84cfc3a1a804fe8)\n> *kachou wa kaigichuu desu*\n> — Начальник отдела на совещании.",
+    "en": "> かちょうは かいぎちゅうです。 [audio](media:1f395068d84cfc3a1a804fe8)\n> *kachou wa kaigichuu desu*\n> — The section chief is in a meeting."
+   }
+  },
+  {
+   "id": "v41-koumuin",
+   "unit": "v41",
+   "front": "こうむいん [audio](media:fb0abc56ed4048cc80d5d787)",
+   "hint": "公務員 · koumuin",
+   "back": {
+    "ru": "госслужащий",
+    "en": "civil servant"
+   },
+   "extra": {
+    "ru": "> あには こうむいんに なりました。 [audio](media:2dfb3ab94a68163fa6467fe6)\n> *ani wa koumuin ni narimashita*\n> — Брат стал госслужащим.",
+    "en": "> あには こうむいんに なりました。 [audio](media:2dfb3ab94a68163fa6467fe6)\n> *ani wa koumuin ni narimashita*\n> — My brother became a civil servant."
+   }
+  },
+  {
+   "id": "v41-kangoshi",
+   "unit": "v41",
+   "front": "かんごし [audio](media:5ccccdab64f1054daa06ff21)",
+   "hint": "看護師 · kangoshi",
+   "back": {
+    "ru": "медсестра, медбрат",
+    "en": "nurse"
+   },
+   "extra": {
+    "ru": "> かんごしは とても やさしかったです。 [audio](media:1de94be71b21b3bd64d39b1f)\n> *kangoshi wa totemo yasashikatta desu*\n> — Медсестра была очень доброй.",
+    "en": "> かんごしは とても やさしかったです。 [audio](media:1de94be71b21b3bd64d39b1f)\n> *kangoshi wa totemo yasashikatta desu*\n> — The nurse was very kind."
+   }
+  },
+  {
+   "id": "v41-untenshu",
+   "unit": "v41",
+   "front": "うんてんしゅ [audio](media:363062dbebca73c6c6581674)",
+   "hint": "運転手 · untenshu",
+   "back": {
+    "ru": "водитель",
+    "en": "driver"
+   },
+   "extra": {
+    "ru": "> タクシーの うんてんしゅに みちを ききました。 [audio](media:fcb05c78dfd428fb1f68f2cf)\n> *takushii no untenshu ni michi o kikimashita*\n> — Спросил дорогу у таксиста.",
+    "en": "> タクシーの うんてんしゅに みちを ききました。 [audio](media:fcb05c78dfd428fb1f68f2cf)\n> *takushii no untenshu ni michi o kikimashita*\n> — I asked the taxi driver the way."
+   }
+  },
+  {
+   "id": "v41-anaunsaa",
+   "unit": "v41",
+   "front": "アナウンサー [audio](media:c3bd3bb1b21f99df54c366c4)",
+   "hint": "anaunsaa",
+   "back": {
+    "ru": "диктор",
+    "en": "announcer"
+   },
+   "extra": {
+    "ru": "> アナウンサーの にほんごは ききやすいです。 [audio](media:ee83f0e83ee8b010ada9d4b6)\n> *anaunsaa no nihongo wa kikiyasui desu*\n> — Японский дикторов легко понимать.",
+    "en": "> アナウンサーの にほんごは ききやすいです。 [audio](media:ee83f0e83ee8b010ada9d4b6)\n> *anaunsaa no nihongo wa kikiyasui desu*\n> — Announcers Japanese is easy to follow."
+   }
+  },
+  {
+   "id": "v41-kenka",
+   "unit": "v41",
+   "front": "けんか [audio](media:3ba083c44f6686802d32f719)",
+   "hint": "喧嘩 · kenka",
+   "back": {
+    "ru": "ссора, драка",
+    "en": "quarrel, fight"
+   },
+   "extra": {
+    "ru": "> きょうだいで けんか しないで。 [audio](media:e97980a4c48b472ab338abb1)\n> *kyoudai de kenka shinaide*\n> — Не ссорьтесь, братья.",
+    "en": "> きょうだいで けんか しないで。 [audio](media:e97980a4c48b472ab338abb1)\n> *kyoudai de kenka shinaide*\n> — Dont fight, you two."
+   }
+  },
+  {
+   "id": "v41-sewa",
+   "unit": "v41",
+   "front": "せわ [audio](media:c2b212fda7e8639173237ce1)",
+   "hint": "世話 · sewa",
+   "back": {
+    "ru": "забота, опека",
+    "en": "care, looking after"
+   },
+   "extra": {
+    "ru": "> いぬの せわを して います。 [audio](media:dc916851cde9d82dc3c890ef)\n> *inu no sewa o shite imasu*\n> — Я ухаживаю за собакой.",
+    "en": "> いぬの せわを して います。 [audio](media:dc916851cde9d82dc3c890ef)\n> *inu no sewa o shite imasu*\n> — I look after the dog."
+   }
+  },
+  {
+   "id": "v41-shoukai",
+   "unit": "v41",
+   "front": "しょうかい [audio](media:5004ea32b867f118cda3a0c7)",
+   "hint": "紹介 · shoukai",
+   "back": {
+    "ru": "знакомство, представление",
+    "en": "introduction"
+   },
+   "extra": {
+    "ru": "> ともだちを しょうかい します。 [audio](media:d3ef5457f12c38560c62a84d)\n> *tomodachi o shoukai shimasu*\n> — Представлю вам друга.",
+    "en": "> ともだちを しょうかい します。 [audio](media:d3ef5457f12c38560c62a84d)\n> *tomodachi o shoukai shimasu*\n> — Let me introduce my friend."
+   }
+  },
+  {
+   "id": "v41-enryo",
+   "unit": "v41",
+   "front": "えんりょ [audio](media:fb552b384e8053cc1a6c8f28)",
+   "hint": "遠慮 · enryo",
+   "back": {
+    "ru": "сдержанность; стесняться",
+    "en": "holding back, reserve"
+   },
+   "extra": {
+    "ru": "> えんりょ しないで たべて ください。 [audio](media:0076a28af5ee2eaabf3e259c)\n> *enryo shinaide tabete kudasai*\n> — Ешьте, не стесняйтесь.",
+    "en": "> えんりょ しないで たべて ください。 [audio](media:0076a28af5ee2eaabf3e259c)\n> *enryo shinaide tabete kudasai*\n> — Please help yourself."
+   }
+  },
+  {
+   "id": "v41-shitsurei",
+   "unit": "v41",
+   "front": "しつれい [audio](media:987b033f63ecc20c8ce52460)",
+   "hint": "失礼 · shitsurei",
+   "back": {
+    "ru": "невежливость; извините",
+    "en": "rudeness; excuse me"
+   },
+   "extra": {
+    "ru": "> しつれいですが、おなまえは。 [audio](media:4d8e1ef2466edde391d75b67)\n> *shitsurei desu ga onamae wa*\n> — Простите, как вас зовут?",
+    "en": "> しつれいですが、おなまえは。 [audio](media:4d8e1ef2466edde391d75b67)\n> *shitsurei desu ga onamae wa*\n> — Excuse me, what is your name?"
+   }
+  },
+  {
+   "id": "v41-jama",
+   "unit": "v41",
+   "front": "じゃま [audio](media:c3eec27ed8b65fe6f9fdda51)",
+   "hint": "邪魔 · jama",
+   "back": {
+    "ru": "помеха; мешать",
+    "en": "hindrance, in the way"
+   },
+   "extra": {
+    "ru": "> おじゃま します。 [audio](media:162552d0744625633a146892)\n> *ojama shimasu*\n> — Простите за беспокойство (входя в дом).",
+    "en": "> おじゃま します。 [audio](media:162552d0744625633a146892)\n> *ojama shimasu*\n> — Sorry to disturb you (entering a home)."
+   }
+  },
+  {
+   "id": "v42-kaaten",
+   "unit": "v42",
+   "front": "カーテン [audio](media:80a788990a7e1c54aeebf83f)",
+   "hint": "kaaten",
+   "back": {
+    "ru": "занавеска",
+    "en": "curtain"
+   },
+   "extra": {
+    "ru": "> カーテンを あけて ください。 [audio](media:ecb7ca5fb9ffeec68b3d7d65)\n> *kaaten o akete kudasai*\n> — Откройте шторы, пожалуйста.",
+    "en": "> カーテンを あけて ください。 [audio](media:ecb7ca5fb9ffeec68b3d7d65)\n> *kaaten o akete kudasai*\n> — Please open the curtains."
+   }
+  },
+  {
+   "id": "v42-kagami",
+   "unit": "v42",
+   "front": "かがみ [audio](media:576e502d3c586f01b9dea52a)",
+   "hint": "鏡 · kagami",
+   "back": {
+    "ru": "зеркало",
+    "en": "mirror"
+   },
+   "extra": {
+    "ru": "> かがみを みて かみを なおしました。 [audio](media:30d1ec1cdc0497e5a65cecca)\n> *kagami o mite kami o naoshimashita*\n> — Поправил волосы перед зеркалом.",
+    "en": "> かがみを みて かみを なおしました。 [audio](media:30d1ec1cdc0497e5a65cecca)\n> *kagami o mite kami o naoshimashita*\n> — I fixed my hair in the mirror."
+   }
+  },
+  {
+   "id": "v42-tatami",
+   "unit": "v42",
+   "front": "たたみ [audio](media:67966d1352a6d16a4e37bcb2)",
+   "hint": "畳 · tatami",
+   "back": {
+    "ru": "татами (циновка)",
+    "en": "tatami mat"
+   },
+   "extra": {
+    "ru": "> たたみの へやで ねます。 [audio](media:876820793e239e01b90ea6e7)\n> *tatami no heya de nemasu*\n> — Сплю в комнате с татами.",
+    "en": "> たたみの へやで ねます。 [audio](media:876820793e239e01b90ea6e7)\n> *tatami no heya de nemasu*\n> — I sleep in a tatami room."
+   }
+  },
+  {
+   "id": "v42-futon",
+   "unit": "v42",
+   "front": "ふとん [audio](media:5b26b8afbeb42be14c65c206)",
+   "hint": "布団 · futon",
+   "back": {
+    "ru": "футон, постель",
+    "en": "futon"
+   },
+   "extra": {
+    "ru": "> ふとんを しいて ねます。 [audio](media:14a84950cd285e4ef361235a)\n> *futon o shiite nemasu*\n> — Расстилаю футон и ложусь.",
+    "en": "> ふとんを しいて ねます。 [audio](media:14a84950cd285e4ef361235a)\n> *futon o shiite nemasu*\n> — I lay out the futon and sleep."
+   }
+  },
+  {
+   "id": "v42-oshiire",
+   "unit": "v42",
+   "front": "おしいれ [audio](media:dbc600cc1459b2c22049ca1f)",
+   "hint": "押し入れ · oshiire",
+   "back": {
+    "ru": "стенной шкаф",
+    "en": "closet"
+   },
+   "extra": {
+    "ru": "> ふとんは おしいれに いれます。 [audio](media:f2e933d77ca25c1b729a5480)\n> *futon wa oshiire ni iremasu*\n> — Футон убираю в шкаф.",
+    "en": "> ふとんは おしいれに いれます。 [audio](media:f2e933d77ca25c1b729a5480)\n> *futon wa oshiire ni iremasu*\n> — I put the futon in the closet."
+   }
+  },
+  {
+   "id": "v42-tana",
+   "unit": "v42",
+   "front": "たな [audio](media:ca12fce3a7b837bc50f27084)",
+   "hint": "棚 · tana",
+   "back": {
+    "ru": "полка",
+    "en": "shelf"
+   },
+   "extra": {
+    "ru": "> たなの うえに はこが あります。 [audio](media:68cb2346a31cd30fd68bfe87)\n> *tana no ue ni hako ga arimasu*\n> — На полке коробка.",
+    "en": "> たなの うえに はこが あります。 [audio](media:68cb2346a31cd30fd68bfe87)\n> *tana no ue ni hako ga arimasu*\n> — There is a box on the shelf."
+   }
+  },
+  {
+   "id": "v42-sumi",
+   "unit": "v42",
+   "front": "すみ [audio](media:a0ab8a7b48e89ad26de30456)",
+   "hint": "隅 · sumi",
+   "back": {
+    "ru": "угол (внутри)",
+    "en": "corner (inside)"
+   },
+   "extra": {
+    "ru": "> へやの すみに いすを おきました。 [audio](media:354ed1587453caf80e91f23c)\n> *heya no sumi ni isu o okimashita*\n> — Поставил стул в угол комнаты.",
+    "en": "> へやの すみに いすを おきました。 [audio](media:354ed1587453caf80e91f23c)\n> *heya no sumi ni isu o okimashita*\n> — I put a chair in the corner of the room."
+   }
+  },
+  {
+   "id": "v42-okujou",
+   "unit": "v42",
+   "front": "おくじょう [audio](media:96e72bc6d2bb7d68eaa0a0f9)",
+   "hint": "屋上 · okujou",
+   "back": {
+    "ru": "крыша (плоская)",
+    "en": "rooftop"
+   },
+   "extra": {
+    "ru": "> おくじょうから うみが みえます。 [audio](media:3762a6c0444b445b662c3885)\n> *okujou kara umi ga miemasu*\n> — С крыши видно море.",
+    "en": "> おくじょうから うみが みえます。 [audio](media:3762a6c0444b445b662c3885)\n> *okujou kara umi ga miemasu*\n> — You can see the sea from the roof."
+   }
+  },
+  {
+   "id": "v42-nikaidate",
+   "unit": "v42",
+   "front": "にかいだて [audio](media:84d1d6dc4f8b287d895e3cdb)",
+   "hint": "二階建て · nikaidate",
+   "back": {
+    "ru": "двухэтажный",
+    "en": "two-storey"
+   },
+   "extra": {
+    "ru": "> にかいだての いえに すんで います。 [audio](media:64d77770310381ed654fda02)\n> *nikaidate no ie ni sunde imasu*\n> — Живу в двухэтажном доме.",
+    "en": "> にかいだての いえに すんで います。 [audio](media:64d77770310381ed654fda02)\n> *nikaidate no ie ni sunde imasu*\n> — I live in a two-storey house."
+   }
+  },
+  {
+   "id": "v42-suidou",
+   "unit": "v42",
+   "front": "すいどう [audio](media:aa5ef2e60d146ea6afdb4917)",
+   "hint": "水道 · suidou",
+   "back": {
+    "ru": "водопровод",
+    "en": "water supply"
+   },
+   "extra": {
+    "ru": "> すいどうの みずは のめますか。 [audio](media:9f63d29657d01a73c8dd3ed5)\n> *suidou no mizu wa nomemasu ka*\n> — Воду из-под крана можно пить?",
+    "en": "> すいどうの みずは のめますか。 [audio](media:9f63d29657d01a73c8dd3ed5)\n> *suidou no mizu wa nomemasu ka*\n> — Can you drink tap water?"
+   }
+  },
+  {
+   "id": "v42-gasu",
+   "unit": "v42",
+   "front": "ガス [audio](media:2085ad97bc5f11299030b8df)",
+   "hint": "gasu",
+   "back": {
+    "ru": "газ",
+    "en": "gas"
+   },
+   "extra": {
+    "ru": "> ガスを つけて おゆを わかします。 [audio](media:15bf04829e97f215fb669008)\n> *gasu o tsukete oyu o wakashimasu*\n> — Включаю газ и кипячу воду.",
+    "en": "> ガスを つけて おゆを わかします。 [audio](media:15bf04829e97f215fb669008)\n> *gasu o tsukete oyu o wakashimasu*\n> — I turn on the gas and boil water."
+   }
+  },
+  {
+   "id": "v42-danbou",
+   "unit": "v42",
+   "front": "だんぼう [audio](media:3f7c3673827e9b15fb4561af)",
+   "hint": "暖房 · danbou",
+   "back": {
+    "ru": "отопление",
+    "en": "heating"
+   },
+   "extra": {
+    "ru": "> さむいので だんぼうを つけました。 [audio](media:6566e4181999eea17597f05b)\n> *samui node danbou o tsukemashita*\n> — Холодно, поэтому включил отопление.",
+    "en": "> さむいので だんぼうを つけました。 [audio](media:6566e4181999eea17597f05b)\n> *samui node danbou o tsukemashita*\n> — It was cold, so I turned on the heating."
+   }
+  },
+  {
+   "id": "v42-reibou",
+   "unit": "v42",
+   "front": "れいぼう [audio](media:2f75f57ae4ccdf0c08585292)",
+   "hint": "冷房 · reibou",
+   "back": {
+    "ru": "кондиционер (охлаждение)",
+    "en": "air conditioning"
+   },
+   "extra": {
+    "ru": "> なつは れいぼうが ひつようです。 [audio](media:c5531d75bd44b3abc3e15995)\n> *natsu wa reibou ga hitsuyou desu*\n> — Летом нужен кондиционер.",
+    "en": "> なつは れいぼうが ひつようです。 [audio](media:c5531d75bd44b3abc3e15995)\n> *natsu wa reibou ga hitsuyou desu*\n> — You need air conditioning in summer."
+   }
+  },
+  {
+   "id": "v42-garasu",
+   "unit": "v42",
+   "front": "ガラス [audio](media:d980ee687ae1b4a976528904)",
+   "hint": "garasu",
+   "back": {
+    "ru": "стекло",
+    "en": "glass"
+   },
+   "extra": {
+    "ru": "> ガラスが われて しまいました。 [audio](media:af7be40c2ce0259bf0738297)\n> *garasu ga warete shimaimashita*\n> — Стекло разбилось.",
+    "en": "> ガラスが われて しまいました。 [audio](media:af7be40c2ce0259bf0738297)\n> *garasu ga warete shimaimashita*\n> — The glass broke."
+   }
+  },
+  {
+   "id": "v42-gomi",
+   "unit": "v42",
+   "front": "ごみ [audio](media:befa55021801970fed6b2249)",
+   "hint": "gomi",
+   "back": {
+    "ru": "мусор",
+    "en": "rubbish"
+   },
+   "extra": {
+    "ru": "> ごみは かようびに だします。 [audio](media:fed6c94b37ceab57768eb293)\n> *gomi wa kayoubi ni dashimasu*\n> — Мусор выношу по вторникам.",
+    "en": "> ごみは かようびに だします。 [audio](media:fed6c94b37ceab57768eb293)\n> *gomi wa kayoubi ni dashimasu*\n> — I put out the rubbish on Tuesdays."
+   }
+  },
+  {
+   "id": "v42-omocha",
+   "unit": "v42",
+   "front": "おもちゃ [audio](media:3ecc9ade4bd0737f53b1278e)",
+   "hint": "omocha",
+   "back": {
+    "ru": "игрушка",
+    "en": "toy"
+   },
+   "extra": {
+    "ru": "> こどもに おもちゃを かいました。 [audio](media:e2149f9888523219259d8128)\n> *kodomo ni omocha o kaimashita*\n> — Купил ребёнку игрушку.",
+    "en": "> こどもに おもちゃを かいました。 [audio](media:e2149f9888523219259d8128)\n> *kodomo ni omocha o kaimashita*\n> — I bought a toy for my child."
+   }
+  },
+  {
+   "id": "v42-ningyou",
+   "unit": "v42",
+   "front": "にんぎょう [audio](media:e6c89798e32f90732b8cc56c)",
+   "hint": "人形 · ningyou",
+   "back": {
+    "ru": "кукла",
+    "en": "doll"
+   },
+   "extra": {
+    "ru": "> にほんの にんぎょうは きれいです。 [audio](media:c5c1be2bc76f9bdd06571f47)\n> *nihon no ningyou wa kirei desu*\n> — Японские куклы красивые.",
+    "en": "> にほんの にんぎょうは きれいです。 [audio](media:c5c1be2bc76f9bdd06571f47)\n> *nihon no ningyou wa kirei desu*\n> — Japanese dolls are beautiful."
+   }
+  },
+  {
+   "id": "v42-konpyuutaa",
+   "unit": "v42",
+   "front": "コンピューター [audio](media:91e6e655312413d32d41dca1)",
+   "hint": "konpyuutaa",
+   "back": {
+    "ru": "компьютер",
+    "en": "computer"
+   },
+   "extra": {
+    "ru": "> コンピューターで しごとを します。 [audio](media:3308d60d01156f3a2b45f64c)\n> *konpyuutaa de shigoto o shimasu*\n> — Работаю на компьютере.",
+    "en": "> コンピューターで しごとを します。 [audio](media:3308d60d01156f3a2b45f64c)\n> *konpyuutaa de shigoto o shimasu*\n> — I work on a computer."
+   }
+  },
+  {
+   "id": "v42-piano",
+   "unit": "v42",
+   "front": "ピアノ [audio](media:ecbbfec4ba16715a08589fbc)",
+   "hint": "piano",
+   "back": {
+    "ru": "пианино",
+    "en": "piano"
+   },
+   "extra": {
+    "ru": "> むすめは ピアノを ならって います。 [audio](media:9dc01f73f4763a5a39efd244)\n> *musume wa piano o naratte imasu*\n> — Дочь учится играть на пианино.",
+    "en": "> むすめは ピアノを ならって います。 [audio](media:9dc01f73f4763a5a39efd244)\n> *musume wa piano o naratte imasu*\n> — My daughter is learning the piano."
+   }
+  },
+  {
+   "id": "v42-kesigomu",
+   "unit": "v42",
+   "front": "けしゴム [audio](media:5cee9cb798aff728c5923bf7)",
+   "hint": "消しゴム · keshigomu",
+   "back": {
+    "ru": "ластик",
+    "en": "eraser"
+   },
+   "extra": {
+    "ru": "> けしゴムを かして ください。 [audio](media:83853ae8ce90dcb4181f23a0)\n> *keshigomu o kashite kudasai*\n> — Дайте ластик, пожалуйста.",
+    "en": "> けしゴムを かして ください。 [audio](media:83853ae8ce90dcb4181f23a0)\n> *keshigomu o kashite kudasai*\n> — Please lend me an eraser."
+   }
+  },
+  {
+   "id": "v42-jiten",
+   "unit": "v42",
+   "front": "じてん [audio](media:58947985cf4f078bb98a2728)",
+   "hint": "辞典 · jiten",
+   "back": {
+    "ru": "словарь",
+    "en": "dictionary"
+   },
+   "extra": {
+    "ru": "> わからない ことばを じてんで しらべます。 [audio](media:32fffa049045c07c4c568b44)\n> *wakaranai kotoba o jiten de shirabemasu*\n> — Ищу незнакомые слова в словаре.",
+    "en": "> わからない ことばを じてんで しらべます。 [audio](media:32fffa049045c07c4c568b44)\n> *wakaranai kotoba o jiten de shirabemasu*\n> — I look up unknown words in a dictionary."
+   }
+  },
+  {
+   "id": "v42-shinamono",
+   "unit": "v42",
+   "front": "しなもの [audio](media:58bdfa62c16ddb55f9b588a4)",
+   "hint": "品物 · shinamono",
+   "back": {
+    "ru": "товар, вещь",
+    "en": "goods, article"
+   },
+   "extra": {
+    "ru": "> この みせの しなものは いいです。 [audio](media:a6e344f97bc7a18d3e10813b)\n> *kono mise no shinamono wa ii desu*\n> — В этом магазине хорошие товары.",
+    "en": "> この みせの しなものは いいです。 [audio](media:a6e344f97bc7a18d3e10813b)\n> *kono mise no shinamono wa ii desu*\n> — This shop has good goods."
+   }
+  },
+  {
+   "id": "v42-yubiwa",
+   "unit": "v42",
+   "front": "ゆびわ [audio](media:e4c463ea48042aae5a1066b0)",
+   "hint": "指輪 · yubiwa",
+   "back": {
+    "ru": "кольцо",
+    "en": "ring"
+   },
+   "extra": {
+    "ru": "> きれいな ゆびわですね。 [audio](media:e25df9fd7fc65edf0288f9b4)\n> *kireina yubiwa desu ne*\n> — Какое красивое кольцо.",
+    "en": "> きれいな ゆびわですね。 [audio](media:e25df9fd7fc65edf0288f9b4)\n> *kireina yubiwa desu ne*\n> — What a pretty ring."
+   }
+  },
+  {
+   "id": "v42-tebukuro",
+   "unit": "v42",
+   "front": "てぶくろ [audio](media:604a4599f9824a6896d2a962)",
+   "hint": "手袋 · tebukuro",
+   "back": {
+    "ru": "перчатки",
+    "en": "gloves"
+   },
+   "extra": {
+    "ru": "> さむいから てぶくろを します。 [audio](media:827e9e49ab4fcc1d2a3398c8)\n> *samui kara tebukuro o shimasu*\n> — Холодно — надеваю перчатки.",
+    "en": "> さむいから てぶくろを します。 [audio](media:827e9e49ab4fcc1d2a3398c8)\n> *samui kara tebukuro o shimasu*\n> — Its cold, so I wear gloves."
+   }
+  },
+  {
+   "id": "v42-shitagi",
+   "unit": "v42",
+   "front": "したぎ [audio](media:d3923484aedd82788dc9c8fa)",
+   "hint": "下着 · shitagi",
+   "back": {
+    "ru": "нижнее бельё",
+    "en": "underwear"
+   },
+   "extra": {
+    "ru": "> したぎを せんたく しました。 [audio](media:b6b873e3f3226eb391bb7570)\n> *shitagi o sentaku shimashita*\n> — Постирал бельё.",
+    "en": "> したぎを せんたく しました。 [audio](media:b6b873e3f3226eb391bb7570)\n> *shitagi o sentaku shimashita*\n> — I washed my underwear."
+   }
+  },
+  {
+   "id": "v43-kousuu",
+   "unit": "v43",
+   "front": "こうつう [audio](media:61ea847641332aaca9c947b5)",
+   "hint": "交通 · koutsuu",
+   "back": {
+    "ru": "транспорт, движение",
+    "en": "traffic, transport"
+   },
+   "extra": {
+    "ru": "> この まちは こうつうが べんりです。 [audio](media:65333968940394f1b47612ad)\n> *kono machi wa koutsuu ga benri desu*\n> — В этом городе удобный транспорт.",
+    "en": "> この まちは こうつうが べんりです。 [audio](media:65333968940394f1b47612ad)\n> *kono machi wa koutsuu ga benri desu*\n> — Transport in this town is convenient."
+   }
+  },
+  {
+   "id": "v43-kyuukou",
+   "unit": "v43",
+   "front": "きゅうこう [audio](media:32e00b87bb7d0cfce32dce25)",
+   "hint": "急行 · kyuukou",
+   "back": {
+    "ru": "экспресс",
+    "en": "express train"
+   },
+   "extra": {
+    "ru": "> きゅうこうに のれば はやいです。 [audio](media:be05e447a4cd4c9a9ab2dac4)\n> *kyuukou ni noreba hayai desu*\n> — Если сесть на экспресс, будет быстрее.",
+    "en": "> きゅうこうに のれば はやいです。 [audio](media:be05e447a4cd4c9a9ab2dac4)\n> *kyuukou ni noreba hayai desu*\n> — Its faster if you take the express."
+   }
+  },
+  {
+   "id": "v43-tokkyuu",
+   "unit": "v43",
+   "front": "とっきゅう [audio](media:74b0e2a91b501b24a87c4fc2)",
+   "hint": "特急 · tokkyuu",
+   "back": {
+    "ru": "скорый поезд",
+    "en": "limited express"
+   },
+   "extra": {
+    "ru": "> とっきゅうは つぎの えきに とまりません。 [audio](media:8b71146afdd83100acc20ae0)\n> *tokkyuu wa tsugi no eki ni tomarimasen*\n> — Скорый не останавливается на следующей станции.",
+    "en": "> とっきゅうは つぎの えきに とまりません。 [audio](media:8b71146afdd83100acc20ae0)\n> *tokkyuu wa tsugi no eki ni tomarimasen*\n> — The limited express doesnt stop at the next station."
+   }
+  },
+  {
+   "id": "v43-norimono",
+   "unit": "v43",
+   "front": "のりもの [audio](media:55cc2ddb92ce4aee94824638)",
+   "hint": "乗り物 · norimono",
+   "back": {
+    "ru": "транспорт, средство передвижения",
+    "en": "vehicle"
+   },
+   "extra": {
+    "ru": "> すきな のりものは でんしゃです。 [audio](media:a6cea5dcfb28120fa7e66e70)\n> *sukina norimono wa densha desu*\n> — Мой любимый транспорт — электричка.",
+    "en": "> すきな のりものは でんしゃです。 [audio](media:a6cea5dcfb28120fa7e66e70)\n> *sukina norimono wa densha desu*\n> — My favourite vehicle is the train."
+   }
+  },
+  {
+   "id": "v43-ootobai",
+   "unit": "v43",
+   "front": "オートバイ [audio](media:9ad0cafc212c9ab65832006c)",
+   "hint": "ootobai",
+   "back": {
+    "ru": "мотоцикл",
+    "en": "motorbike"
+   },
+   "extra": {
+    "ru": "> オートバイで かいしゃに かよって います。 [audio](media:a5fe090a8ed5bd648e89d98b)\n> *ootobai de kaisha ni kayotte imasu*\n> — Езжу на работу на мотоцикле.",
+    "en": "> オートバイで かいしゃに かよって います。 [audio](media:a5fe090a8ed5bd648e89d98b)\n> *ootobai de kaisha ni kayotte imasu*\n> — I ride a motorbike to work."
+   }
+  },
+  {
+   "id": "v43-chuushajou",
+   "unit": "v43",
+   "front": "ちゅうしゃじょう [audio](media:53a09731e91c15f25a0c6fe9)",
+   "hint": "駐車場 · chuushajou",
+   "back": {
+    "ru": "парковка",
+    "en": "car park"
+   },
+   "extra": {
+    "ru": "> ちゅうしゃじょうは ビルの うらです。 [audio](media:7294379e92a2cfba4c2f4574)\n> *chuushajou wa biru no ura desu*\n> — Парковка за зданием.",
+    "en": "> ちゅうしゃじょうは ビルの うらです。 [audio](media:7294379e92a2cfba4c2f4574)\n> *chuushajou wa biru no ura desu*\n> — The car park is behind the building."
+   }
+  },
+  {
+   "id": "v43-gasorinsutando",
+   "unit": "v43",
+   "front": "ガソリンスタンド [audio](media:c0b84a7a5b2072e83715cff2)",
+   "hint": "gasorinsutando",
+   "back": {
+    "ru": "заправка",
+    "en": "petrol station"
+   },
+   "extra": {
+    "ru": "> ガソリンスタンドで ガソリンを いれました。 [audio](media:cd830e364820054de50eccd4)\n> *gasorinsutando de gasorin o iremashita*\n> — Заправился на заправке.",
+    "en": "> ガソリンスタンドで ガソリンを いれました。 [audio](media:cd830e364820054de50eccd4)\n> *gasorinsutando de gasorin o iremashita*\n> — I filled up at the petrol station."
+   }
+  },
+  {
+   "id": "v43-biru",
+   "unit": "v43",
+   "front": "ビル [audio](media:7919d6d5dc7f19d461279142)",
+   "hint": "biru",
+   "back": {
+    "ru": "здание (многоэтажное)",
+    "en": "building"
+   },
+   "extra": {
+    "ru": "> えきの まえに あたらしい ビルが できました。 [audio](media:948464c04aaa32992ee8fbed)\n> *eki no mae ni atarashii biru ga dekimashita*\n> — У станции построили новое здание.",
+    "en": "> えきの まえに あたらしい ビルが できました。 [audio](media:948464c04aaa32992ee8fbed)\n> *eki no mae ni atarashii biru ga dekimashita*\n> — A new building went up by the station."
+   }
+  },
+  {
+   "id": "v43-toori",
+   "unit": "v43",
+   "front": "とおり [audio](media:93bdc5a71df432ad380c4a2c)",
+   "hint": "通り · toori",
+   "back": {
+    "ru": "улица, проспект",
+    "en": "street, avenue"
+   },
+   "extra": {
+    "ru": "> この とおりは にぎやかですね。 [audio](media:079d1c2f27076becd01f8ee8)\n> *kono toori wa nigiyaka desu ne*\n> — Эта улица оживлённая.",
+    "en": "> この とおりは にぎやかですね。 [audio](media:079d1c2f27076becd01f8ee8)\n> *kono toori wa nigiyaka desu ne*\n> — This street is lively."
+   }
+  },
+  {
+   "id": "v43-tooku",
+   "unit": "v43",
+   "front": "とおく [audio](media:0be55f829b38a0fe510d12bd)",
+   "hint": "遠く · tooku",
+   "back": {
+    "ru": "вдали, далеко",
+    "en": "far away"
+   },
+   "extra": {
+    "ru": "> とおくに やまが みえます。 [audio](media:557adcae124d72d0e36e409d)\n> *tooku ni yama ga miemasu*\n> — Вдали видны горы.",
+    "en": "> とおくに やまが みえます。 [audio](media:557adcae124d72d0e36e409d)\n> *tooku ni yama ga miemasu*\n> — You can see mountains in the distance."
+   }
+  },
+  {
+   "id": "v43-mannaka",
+   "unit": "v43",
+   "front": "まんなか [audio](media:3ee89ea398a85ad466364f20)",
+   "hint": "真ん中 · mannaka",
+   "back": {
+    "ru": "самая середина",
+    "en": "the very middle"
+   },
+   "extra": {
+    "ru": "> まちの まんなかに こうえんが あります。 [audio](media:de20fa99abb909e0d0f8b1d7)\n> *machi no mannaka ni kouen ga arimasu*\n> — В центре города есть парк.",
+    "en": "> まちの まんなかに こうえんが あります。 [audio](media:de20fa99abb909e0d0f8b1d7)\n> *machi no mannaka ni kouen ga arimasu*\n> — There is a park in the middle of town."
+   }
+  },
+  {
+   "id": "v43-kaigan",
+   "unit": "v43",
+   "front": "かいがん [audio](media:6c9e1954a1a3b7783e87ae9c)",
+   "hint": "海岸 · kaigan",
+   "back": {
+    "ru": "морской берег",
+    "en": "seashore"
+   },
+   "extra": {
+    "ru": "> かいがんを さんぽ しました。 [audio](media:313d5d4e87a3c5460da6f7cc)\n> *kaigan o sanpo shimashita*\n> — Гулял по берегу моря.",
+    "en": "> かいがんを さんぽ しました。 [audio](media:313d5d4e87a3c5460da6f7cc)\n> *kaigan o sanpo shimashita*\n> — I walked along the seashore."
+   }
+  },
+  {
+   "id": "v43-mizuumi",
+   "unit": "v43",
+   "front": "みずうみ [audio](media:f27cfb27e4e4a86eda977233)",
+   "hint": "湖 · mizuumi",
+   "back": {
+    "ru": "озеро",
+    "en": "lake"
+   },
+   "extra": {
+    "ru": "> みずうみで ふねに のりました。 [audio](media:89fea0847390de56e10f3af8)\n> *mizuumi de fune ni norimashita*\n> — Катался на лодке по озеру.",
+    "en": "> みずうみで ふねに のりました。 [audio](media:89fea0847390de56e10f3af8)\n> *mizuumi de fune ni norimashita*\n> — I took a boat on the lake."
+   }
+  },
+  {
+   "id": "v43-suna",
+   "unit": "v43",
+   "front": "すな [audio](media:552596a25d9750867b6b756c)",
+   "hint": "砂 · suna",
+   "back": {
+    "ru": "песок",
+    "en": "sand"
+   },
+   "extra": {
+    "ru": "> くつに すなが はいりました。 [audio](media:b157453053ec585fa9ca1e2f)\n> *kutsu ni suna ga hairimashita*\n> — В ботинки набился песок.",
+    "en": "> くつに すなが はいりました。 [audio](media:b157453053ec585fa9ca1e2f)\n> *kutsu ni suna ga hairimashita*\n> — Sand got into my shoes."
+   }
+  },
+  {
+   "id": "v43-doubutsuen",
+   "unit": "v43",
+   "front": "どうぶつえん [audio](media:1a0560278a0ffabf360510a1)",
+   "hint": "動物園 · doubutsuen",
+   "back": {
+    "ru": "зоопарк",
+    "en": "zoo"
+   },
+   "extra": {
+    "ru": "> どうぶつえんで パンダを みました。 [audio](media:94184acb7d5822cd7e955acc)\n> *doubutsuen de panda o mimashita*\n> — Видел панду в зоопарке.",
+    "en": "> どうぶつえんで パンダを みました。 [audio](media:94184acb7d5822cd7e955acc)\n> *doubutsuen de panda o mimashita*\n> — I saw a panda at the zoo."
+   }
+  },
+  {
+   "id": "v43-ryokan",
+   "unit": "v43",
+   "front": "りょかん [audio](media:b5f4a8ed40f9f5bad1384b1b)",
+   "hint": "旅館 · ryokan",
+   "back": {
+    "ru": "японская гостиница",
+    "en": "Japanese inn"
+   },
+   "extra": {
+    "ru": "> りょかんで おんせんに はいりました。 [audio](media:3c8dacea6ee242948369404f)\n> *ryokan de onsen ni hairimashita*\n> — В рёкане сходил в онсэн.",
+    "en": "> りょかんで おんせんに はいりました。 [audio](media:3c8dacea6ee242948369404f)\n> *ryokan de onsen ni hairimashita*\n> — I bathed in a hot spring at the inn."
+   }
+  },
+  {
+   "id": "v43-kyoukai",
+   "unit": "v43",
+   "front": "きょうかい [audio](media:f5e3fc714a93f7ba599fcdd6)",
+   "hint": "教会 · kyoukai",
+   "back": {
+    "ru": "церковь",
+    "en": "church"
+   },
+   "extra": {
+    "ru": "> にちようびに きょうかいへ いきます。 [audio](media:855c9c5a2f65d00ac3a20d92)\n> *nichiyoubi ni kyoukai e ikimasu*\n> — В воскресенье хожу в церковь.",
+    "en": "> にちようびに きょうかいへ いきます。 [audio](media:855c9c5a2f65d00ac3a20d92)\n> *nichiyoubi ni kyoukai e ikimasu*\n> — I go to church on Sundays."
+   }
+  },
+  {
+   "id": "v43-jimusho",
+   "unit": "v43",
+   "front": "じむしょ [audio](media:89e4197176ff6729b7743b59)",
+   "hint": "事務所 · jimusho",
+   "back": {
+    "ru": "офис, контора",
+    "en": "office"
+   },
+   "extra": {
+    "ru": "> じむしょは さんがいです。 [audio](media:d519c03acf25a1a82cb7ad0f)\n> *jimusho wa sangai desu*\n> — Офис на третьем этаже.",
+    "en": "> じむしょは さんがいです。 [audio](media:d519c03acf25a1a82cb7ad0f)\n> *jimusho wa sangai desu*\n> — The office is on the third floor."
+   }
+  },
+  {
+   "id": "v43-kaijou",
+   "unit": "v43",
+   "front": "かいじょう [audio](media:ea2aa05de7a26d7db1cee627)",
+   "hint": "会場 · kaijou",
+   "back": {
+    "ru": "место проведения, зал",
+    "en": "venue"
+   },
+   "extra": {
+    "ru": "> コンサートの かいじょうは ひろいです。 [audio](media:ae76b8a95543de003f36e211)\n> *konsaato no kaijou wa hiroi desu*\n> — Концертный зал просторный.",
+    "en": "> コンサートの かいじょうは ひろいです。 [audio](media:ae76b8a95543de003f36e211)\n> *konsaato no kaijou wa hiroi desu*\n> — The concert venue is big."
+   }
+  },
+  {
+   "id": "v43-tenrankai",
+   "unit": "v43",
+   "front": "てんらんかい [audio](media:bc54156a38858245149712cc)",
+   "hint": "展覧会 · tenrankai",
+   "back": {
+    "ru": "выставка",
+    "en": "exhibition"
+   },
+   "extra": {
+    "ru": "> しゃしんの てんらんかいに いきました。 [audio](media:b1f374bf412a9c51097b9842)\n> *shashin no tenrankai ni ikimashita*\n> — Сходил на фотовыставку.",
+    "en": "> しゃしんの てんらんかいに いきました。 [audio](media:b1f374bf412a9c51097b9842)\n> *shashin no tenrankai ni ikimashita*\n> — I went to a photo exhibition."
+   }
+  },
+  {
+   "id": "v43-konsaato",
+   "unit": "v43",
+   "front": "コンサート [audio](media:577fa2f04743dc252f58a699)",
+   "hint": "konsaato",
+   "back": {
+    "ru": "концерт",
+    "en": "concert"
+   },
+   "extra": {
+    "ru": "> らいしゅう コンサートが あります。 [audio](media:b1c2d5b5654975bf6e3d5788)\n> *raishuu konsaato ga arimasu*\n> — На следующей неделе концерт.",
+    "en": "> らいしゅう コンサートが あります。 [audio](media:b1c2d5b5654975bf6e3d5788)\n> *raishuu konsaato ga arimasu*\n> — Theres a concert next week."
+   }
+  },
+  {
+   "id": "v43-tokoya",
+   "unit": "v43",
+   "front": "とこや [audio](media:775eeafcd91bdfd850695210)",
+   "hint": "床屋 · tokoya",
+   "back": {
+    "ru": "парикмахерская (мужская)",
+    "en": "barber"
+   },
+   "extra": {
+    "ru": "> とこやで かみを きりました。 [audio](media:acfdf45860cbcd989f508d33)\n> *tokoya de kami o kirimashita*\n> — Подстригся в парикмахерской.",
+    "en": "> とこやで かみを きりました。 [audio](media:acfdf45860cbcd989f508d33)\n> *tokoya de kami o kirimashita*\n> — I had my hair cut at the barbers."
+   }
+  },
+  {
+   "id": "v43-haisha",
+   "unit": "v43",
+   "front": "はいしゃ [audio](media:6a147c50bee927111f2f14b8)",
+   "hint": "歯医者 · haisha",
+   "back": {
+    "ru": "стоматолог",
+    "en": "dentist"
+   },
+   "extra": {
+    "ru": "> はが いたいので はいしゃに いきます。 [audio](media:a2e1128a7c88ed4283593a52)\n> *ha ga itai node haisha ni ikimasu*\n> — Болит зуб — иду к стоматологу.",
+    "en": "> はが いたいので はいしゃに いきます。 [audio](media:a2e1128a7c88ed4283593a52)\n> *ha ga itai node haisha ni ikimasu*\n> — My tooth hurts, so Im going to the dentist."
+   }
+  },
+  {
+   "id": "v43-norikaeru",
+   "unit": "v43",
+   "front": "のりかえる [audio](media:1358a3ad9258fbd3a6cf9076)",
+   "hint": "乗り換える · norikaeru",
+   "back": {
+    "ru": "делать пересадку",
+    "en": "change trains"
+   },
+   "extra": {
+    "ru": "> つぎの えきで のりかえて ください。 [audio](media:4f9364d39052a26f6767122a)\n> *tsugi no eki de norikaete kudasai*\n> — Пересядьте на следующей станции.",
+    "en": "> つぎの えきで のりかえて ください。 [audio](media:4f9364d39052a26f6767122a)\n> *tsugi no eki de norikaete kudasai*\n> — Please change at the next station."
+   }
+  },
+  {
+   "id": "v43-tooru",
+   "unit": "v43",
+   "front": "とおる [audio](media:3786086fc1e6cd4133e64a93)",
+   "hint": "通る · tooru",
+   "back": {
+    "ru": "проходить, проезжать",
+    "en": "pass through"
+   },
+   "extra": {
+    "ru": "> この みちを とおって ください。 [audio](media:0040646b9c064be26a7f459e)\n> *kono michi o tootte kudasai*\n> — Пройдите по этой дороге.",
+    "en": "> この みちを とおって ください。 [audio](media:0040646b9c064be26a7f459e)\n> *kono michi o tootte kudasai*\n> — Please go along this road."
+   }
+  },
+  {
+   "id": "v44-keikaku",
+   "unit": "v44",
+   "front": "けいかく [audio](media:978c94a79d15a2c7ef69fcb2)",
+   "hint": "計画 · keikaku",
+   "back": {
+    "ru": "план",
+    "en": "plan"
+   },
+   "extra": {
+    "ru": "> なつやすみの けいかくを たてました。 [audio](media:746aa6c65e363a44b15471d9)\n> *natsuyasumi no keikaku o tatemashita*\n> — Составил план на летние каникулы.",
+    "en": "> なつやすみの けいかくを たてました。 [audio](media:746aa6c65e363a44b15471d9)\n> *natsuyasumi no keikaku o tatemashita*\n> — I made plans for the summer holidays."
+   }
+  },
+  {
+   "id": "v44-keiken",
+   "unit": "v44",
+   "front": "けいけん [audio](media:9080f9a61c96ece29a8eb022)",
+   "hint": "経験 · keiken",
+   "back": {
+    "ru": "опыт",
+    "en": "experience"
+   },
+   "extra": {
+    "ru": "> にほんで はたらいた けいけんが あります。 [audio](media:f45c9fe3ee585556b4296584)\n> *nihon de hataraita keiken ga arimasu*\n> — У меня есть опыт работы в Японии.",
+    "en": "> にほんで はたらいた けいけんが あります。 [audio](media:f45c9fe3ee585556b4296584)\n> *nihon de hataraita keiken ga arimasu*\n> — I have experience working in Japan."
+   }
+  },
+  {
+   "id": "v44-shuppatsu",
+   "unit": "v44",
+   "front": "しゅっぱつ [audio](media:dd87b32fb380e0002df3070b)",
+   "hint": "出発 · shuppatsu",
+   "back": {
+    "ru": "отправление",
+    "en": "departure"
+   },
+   "extra": {
+    "ru": "> あさ はちじに しゅっぱつ します。 [audio](media:1ce116a788c7bbf34995eaad)\n> *asa hachiji ni shuppatsu shimasu*\n> — Отправляемся в восемь утра.",
+    "en": "> あさ はちじに しゅっぱつ します。 [audio](media:1ce116a788c7bbf34995eaad)\n> *asa hachiji ni shuppatsu shimasu*\n> — We depart at eight in the morning."
+   }
+  },
+  {
+   "id": "v44-shusseki",
+   "unit": "v44",
+   "front": "しゅっせき [audio](media:34b953b8ec47caf55a705f5d)",
+   "hint": "出席 · shusseki",
+   "back": {
+    "ru": "присутствие",
+    "en": "attendance"
+   },
+   "extra": {
+    "ru": "> かいぎに しゅっせき しました。 [audio](media:a8e677e0ed555239650667d0)\n> *kaigi ni shusseki shimashita*\n> — Присутствовал на совещании.",
+    "en": "> かいぎに しゅっせき しました。 [audio](media:a8e677e0ed555239650667d0)\n> *kaigi ni shusseki shimashita*\n> — I attended the meeting."
+   }
+  },
+  {
+   "id": "v44-shitaku",
+   "unit": "v44",
+   "front": "したく [audio](media:ef06824a792e60d4304e8919)",
+   "hint": "支度 · shitaku",
+   "back": {
+    "ru": "сборы, подготовка",
+    "en": "preparations"
+   },
+   "extra": {
+    "ru": "> はやく したくを して ください。 [audio](media:4b9f41fcab3a4dfd0fdd7fa9)\n> *hayaku shitaku o shite kudasai*\n> — Собирайтесь скорее.",
+    "en": "> はやく したくを して ください。 [audio](media:4b9f41fcab3a4dfd0fdd7fa9)\n> *hayaku shitaku o shite kudasai*\n> — Please get ready quickly."
+   }
+  },
+  {
+   "id": "v44-youi",
+   "unit": "v44",
+   "front": "ようい [audio](media:f7cc97d5febe28b06f01a4d2)",
+   "hint": "用意 · youi",
+   "back": {
+    "ru": "подготовка",
+    "en": "preparation"
+   },
+   "extra": {
+    "ru": "> ばんごはんの よういが できました。 [audio](media:4573ebed96d60fd294f447db)\n> *bangohan no youi ga dekimashita*\n> — Ужин готов.",
+    "en": "> ばんごはんの よういが できました。 [audio](media:4573ebed96d60fd294f447db)\n> *bangohan no youi ga dekimashita*\n> — Dinner is ready."
+   }
+  },
+  {
+   "id": "v44-yoshuu",
+   "unit": "v44",
+   "front": "よしゅう [audio](media:a239c674d9ed75bdc164d997)",
+   "hint": "予習 · yoshuu",
+   "back": {
+    "ru": "подготовка к уроку",
+    "en": "preparing for class"
+   },
+   "extra": {
+    "ru": "> あしたの よしゅうを しましょう。 [audio](media:1af7e8d88089a28174d26297)\n> *ashita no yoshuu o shimashou*\n> — Давайте подготовимся к завтрашнему уроку.",
+    "en": "> あしたの よしゅうを しましょう。 [audio](media:1af7e8d88089a28174d26297)\n> *ashita no yoshuu o shimashou*\n> — Lets prepare for tomorrows class."
+   }
+  },
+  {
+   "id": "v44-fukushuu",
+   "unit": "v44",
+   "front": "ふくしゅう [audio](media:a79786f67b648e3d6ebd3032)",
+   "hint": "復習 · fukushuu",
+   "back": {
+    "ru": "повторение пройденного",
+    "en": "review"
+   },
+   "extra": {
+    "ru": "> ならった ことを ふくしゅう します。 [audio](media:e13e5abf2219a2b80b237ad1)\n> *naratta koto o fukushuu shimasu*\n> — Повторяю пройденное.",
+    "en": "> ならった ことを ふくしゅう します。 [audio](media:e13e5abf2219a2b80b237ad1)\n> *naratta koto o fukushuu shimasu*\n> — I review what I learned."
+   }
+  },
+  {
+   "id": "v44-bunpou",
+   "unit": "v44",
+   "front": "ぶんぽう [audio](media:770be5ab7097ebd7fea0deec)",
+   "hint": "文法 · bunpou",
+   "back": {
+    "ru": "грамматика",
+    "en": "grammar"
+   },
+   "extra": {
+    "ru": "> にほんごの ぶんぽうは おもしろいです。 [audio](media:b7d6ebc119d58f0b76faf8e3)\n> *nihongo no bunpou wa omoshiroi desu*\n> — Японская грамматика интересная.",
+    "en": "> にほんごの ぶんぽうは おもしろいです。 [audio](media:b7d6ebc119d58f0b76faf8e3)\n> *nihongo no bunpou wa omoshiroi desu*\n> — Japanese grammar is interesting."
+   }
+  },
+  {
+   "id": "v44-honyaku",
+   "unit": "v44",
+   "front": "ほんやく [audio](media:940a66ca60fdc03a931a8eb8)",
+   "hint": "翻訳 · honyaku",
+   "back": {
+    "ru": "перевод (письменный)",
+    "en": "translation"
+   },
+   "extra": {
+    "ru": "> この ぶんを ほんやく して ください。 [audio](media:13f1d1b56fcd000deeb27abd)\n> *kono bun o honyaku shite kudasai*\n> — Переведите это предложение.",
+    "en": "> この ぶんを ほんやく して ください。 [audio](media:13f1d1b56fcd000deeb27abd)\n> *kono bun o honyaku shite kudasai*\n> — Please translate this sentence."
+   }
+  },
+  {
+   "id": "v44-eikaiwa",
+   "unit": "v44",
+   "front": "えいかいわ [audio](media:72f7d2e833aab315cd109ff2)",
+   "hint": "英会話 · eikaiwa",
+   "back": {
+    "ru": "английская разговорная практика",
+    "en": "English conversation"
+   },
+   "extra": {
+    "ru": "> えいかいわの きょうしつに かよって います。 [audio](media:7349a92b521d30bf5c9cfeb4)\n> *eikaiwa no kyoushitsu ni kayotte imasu*\n> — Хожу на курсы английского.",
+    "en": "> えいかいわの きょうしつに かよって います。 [audio](media:7349a92b521d30bf5c9cfeb4)\n> *eikaiwa no kyoushitsu ni kayotte imasu*\n> — I go to an English conversation school."
+   }
+  },
+  {
+   "id": "v44-suugaku",
+   "unit": "v44",
+   "front": "すうがく [audio](media:652d645c43ecd652631e741b)",
+   "hint": "数学 · suugaku",
+   "back": {
+    "ru": "математика",
+    "en": "mathematics"
+   },
+   "extra": {
+    "ru": "> すうがくは にがてです。 [audio](media:31d0aed4542648ff0672c16b)\n> *suugaku wa nigate desu*\n> — Математика мне не даётся.",
+    "en": "> すうがくは にがてです。 [audio](media:31d0aed4542648ff0672c16b)\n> *suugaku wa nigate desu*\n> — Im bad at maths."
+   }
+  },
+  {
+   "id": "v44-igaku",
+   "unit": "v44",
+   "front": "いがく [audio](media:6723b1b70fd10a25115619d5)",
+   "hint": "医学 · igaku",
+   "back": {
+    "ru": "медицина (наука)",
+    "en": "medicine"
+   },
+   "extra": {
+    "ru": "> だいがくで いがくを べんきょう して います。 [audio](media:0bbfa9ce9dea232beccfd9b2)\n> *daigaku de igaku o benkyou shite imasu*\n> — Изучаю медицину в университете.",
+    "en": "> だいがくで いがくを べんきょう して います。 [audio](media:0bbfa9ce9dea232beccfd9b2)\n> *daigaku de igaku o benkyou shite imasu*\n> — I study medicine at university."
+   }
+  },
+  {
+   "id": "v44-bungaku",
+   "unit": "v44",
+   "front": "ぶんがく [audio](media:2961ebf749913d3a985ddba3)",
+   "hint": "文学 · bungaku",
+   "back": {
+    "ru": "литература",
+    "en": "literature"
+   },
+   "extra": {
+    "ru": "> にほんの ぶんがくが すきです。 [audio](media:3a0d3621a9e57521fbbc9227)\n> *nihon no bungaku ga suki desu*\n> — Люблю японскую литературу.",
+    "en": "> にほんの ぶんがくが すきです。 [audio](media:3a0d3621a9e57521fbbc9227)\n> *nihon no bungaku ga suki desu*\n> — I like Japanese literature."
+   }
+  },
+  {
+   "id": "v44-shousetsu",
+   "unit": "v44",
+   "front": "しょうせつ [audio](media:f50584dbc2707b2afaff03e0)",
+   "hint": "小説 · shousetsu",
+   "back": {
+    "ru": "роман",
+    "en": "novel"
+   },
+   "extra": {
+    "ru": "> ねる まえに しょうせつを よみます。 [audio](media:082c9473f0a03325a32b8fbb)\n> *neru mae ni shousetsu o yomimasu*\n> — Перед сном читаю роман.",
+    "en": "> ねる まえに しょうせつを よみます。 [audio](media:082c9473f0a03325a32b8fbb)\n> *neru mae ni shousetsu o yomimasu*\n> — I read a novel before bed."
+   }
+  },
+  {
+   "id": "v44-kenkyuushitsu",
+   "unit": "v44",
+   "front": "けんきゅうしつ [audio](media:1eb3554194b3e52bdcf62aa0)",
+   "hint": "研究室 · kenkyuushitsu",
+   "back": {
+    "ru": "лаборатория, кабинет",
+    "en": "lab, research room"
+   },
+   "extra": {
+    "ru": "> せんせいは けんきゅうしつに います。 [audio](media:6b0476e07262722fca763a7c)\n> *sensei wa kenkyuushitsu ni imasu*\n> — Преподаватель в кабинете.",
+    "en": "> せんせいは けんきゅうしつに います。 [audio](media:6b0476e07262722fca763a7c)\n> *sensei wa kenkyuushitsu ni imasu*\n> — The professor is in the lab."
+   }
+  },
+  {
+   "id": "v44-daigakusei",
+   "unit": "v44",
+   "front": "だいがくせい [audio](media:5c76567ffddfdf1000961993)",
+   "hint": "大学生 · daigakusei",
+   "back": {
+    "ru": "студент университета",
+    "en": "university student"
+   },
+   "extra": {
+    "ru": "> あねは だいがくせいです。 [audio](media:7c7a0f4222aad8af115ecb96)\n> *ane wa daigakusei desu*\n> — Сестра — студентка.",
+    "en": "> あねは だいがくせいです。 [audio](media:7c7a0f4222aad8af115ecb96)\n> *ane wa daigakusei desu*\n> — My sister is a university student."
+   }
+  },
+  {
+   "id": "v44-koukousei",
+   "unit": "v44",
+   "front": "こうこうせい [audio](media:37fee16e3c6c1d452d4fab48)",
+   "hint": "高校生 · koukouse",
+   "back": {
+    "ru": "старшеклассник",
+    "en": "high school student"
+   },
+   "extra": {
+    "ru": "> こうこうせいの とき テニスを して いました。 [audio](media:d5712e1616288da23aa6b4d2)\n> *koukousei no toki tenisu o shite imashita*\n> — В старшей школе играл в теннис.",
+    "en": "> こうこうせいの とき テニスを して いました。 [audio](media:d5712e1616288da23aa6b4d2)\n> *koukousei no toki tenisu o shite imashita*\n> — I played tennis in high school."
+   }
+  },
+  {
+   "id": "v44-chuugakkou",
+   "unit": "v44",
+   "front": "ちゅうがっこう [audio](media:e33762a9fe7ccfb5d49ed12d)",
+   "hint": "中学校 · chuugakkou",
+   "back": {
+    "ru": "средняя школа",
+    "en": "junior high school"
+   },
+   "extra": {
+    "ru": "> おとうとは ちゅうがっこうに かよって います。 [audio](media:d76e0ca68ae1d38b91c3d008)\n> *otouto wa chuugakkou ni kayotte imasu*\n> — Младший брат ходит в среднюю школу.",
+    "en": "> おとうとは ちゅうがっこうに かよって います。 [audio](media:d76e0ca68ae1d38b91c3d008)\n> *otouto wa chuugakkou ni kayotte imasu*\n> — My brother goes to junior high."
+   }
+  },
+  {
+   "id": "v44-nyuugaku",
+   "unit": "v44",
+   "front": "にゅうがく [audio](media:441eedf7cf96747ce1aa6ff2)",
+   "hint": "入学 · nyuugaku",
+   "back": {
+    "ru": "поступление в школу/вуз",
+    "en": "entering school"
+   },
+   "extra": {
+    "ru": "> しがつに だいがくに にゅうがく します。 [audio](media:23d863cc66e96d4ab4352dc1)\n> *shigatsu ni daigaku ni nyuugaku shimasu*\n> — В апреле поступаю в университет.",
+    "en": "> しがつに だいがくに にゅうがく します。 [audio](media:23d863cc66e96d4ab4352dc1)\n> *shigatsu ni daigaku ni nyuugaku shimasu*\n> — I start university in April."
+   }
+  },
+  {
+   "id": "v44-jikyuu",
+   "unit": "v44",
+   "front": "じきゅう [audio](media:4eaa2a602ccd687cc5a20ef5)",
+   "hint": "時給 · jikyuu",
+   "back": {
+    "ru": "почасовая оплата",
+    "en": "hourly wage"
+   },
+   "extra": {
+    "ru": "> この アルバイトの じきゅうは せんえんです。 [audio](media:97eb9ac0a5bcf80c8070ed4d)\n> *kono arubaito no jikyuu wa senen desu*\n> — На этой подработке тысяча иен в час.",
+    "en": "> この アルバイトの じきゅうは せんえんです。 [audio](media:97eb9ac0a5bcf80c8070ed4d)\n> *kono arubaito no jikyuu wa senen desu*\n> — This part-time job pays 1,000 yen an hour."
+   }
+  },
+  {
+   "id": "v44-paato",
+   "unit": "v44",
+   "front": "パート [audio](media:e80ed6e3e7384b099bbfca33)",
+   "hint": "paato",
+   "back": {
+    "ru": "частичная занятость",
+    "en": "part-time work"
+   },
+   "extra": {
+    "ru": "> ははは スーパーで パートを して います。 [audio](media:d7e05038d3e4b5d3adbd06ec)\n> *haha wa suupaa de paato o shite imasu*\n> — Мама подрабатывает в супермаркете.",
+    "en": "> ははは スーパーで パートを して います。 [audio](media:d7e05038d3e4b5d3adbd06ec)\n> *haha wa suupaa de paato o shite imasu*\n> — My mother works part-time at a supermarket."
+   }
+  },
+  {
+   "id": "v44-tekisuto",
+   "unit": "v44",
+   "front": "テキスト [audio](media:fbde4f7cf31cf451a6d477de)",
+   "hint": "tekisuto",
+   "back": {
+    "ru": "учебник",
+    "en": "textbook"
+   },
+   "extra": {
+    "ru": "> テキストの じゅうページを みて ください。 [audio](media:40ecbbc81a037c4bbbfeaadd)\n> *tekisuto no juupeeji o mite kudasai*\n> — Откройте учебник на десятой странице.",
+    "en": "> テキストの じゅうページを みて ください。 [audio](media:40ecbbc81a037c4bbbfeaadd)\n> *tekisuto no juupeeji o mite kudasai*\n> — Look at page ten of the textbook."
+   }
+  },
+  {
+   "id": "v44-shoushi",
+   "unit": "v44",
+   "front": "しょうち [audio](media:dfcedf1a09072fcbc1d51b28)",
+   "hint": "承知 · shouchi",
+   "back": {
+    "ru": "понимание, согласие (вежл.)",
+    "en": "understanding (polite)"
+   },
+   "extra": {
+    "ru": "> はい、しょうち しました。 [audio](media:4a3f3bfc60bc8f971853d157)\n> *hai shouchi shimashita*\n> — Да, понял (вежливо).",
+    "en": "> はい、しょうち しました。 [audio](media:4a3f3bfc60bc8f971853d157)\n> *hai shouchi shimashita*\n> — Yes, certainly."
+   }
+  },
+  {
+   "id": "v45-shakai",
+   "unit": "v45",
+   "front": "しゃかい [audio](media:c3641305dcb1b01e078d3e24)",
+   "hint": "社会 · shakai",
+   "back": {
+    "ru": "общество",
+    "en": "society"
+   },
+   "extra": {
+    "ru": "> しゃかいの ために はたらきたいです。 [audio](media:d39d6fb702c16a61c549aa73)\n> *shakai no tame ni hatarakitai desu*\n> — Хочу работать на благо общества.",
+    "en": "> しゃかいの ために はたらきたいです。 [audio](media:d39d6fb702c16a61c549aa73)\n> *shakai no tame ni hatarakitai desu*\n> — I want to work for society."
+   }
+  },
+  {
+   "id": "v45-seiji",
+   "unit": "v45",
+   "front": "せいじ [audio](media:5a30a6683f3f02c35170e905)",
+   "hint": "政治 · seiji",
+   "back": {
+    "ru": "политика",
+    "en": "politics"
+   },
+   "extra": {
+    "ru": "> せいじの ニュースを よく みます。 [audio](media:66d0b31c233a30cd85345fce)\n> *seiji no nyuusu o yoku mimasu*\n> — Часто смотрю политические новости.",
+    "en": "> せいじの ニュースを よく みます。 [audio](media:66d0b31c233a30cd85345fce)\n> *seiji no nyuusu o yoku mimasu*\n> — I often watch political news."
+   }
+  },
+  {
+   "id": "v45-sekai",
+   "unit": "v45",
+   "front": "せかい [audio](media:de55c1285e681e586d481e8f)",
+   "hint": "世界 · sekai",
+   "back": {
+    "ru": "мир (весь свет)",
+    "en": "world"
+   },
+   "extra": {
+    "ru": "> せかいを りょこう したいです。 [audio](media:32f4a1c9ee6372f52ec888c7)\n> *sekai o ryokou shitai desu*\n> — Хочу путешествовать по миру.",
+    "en": "> せかいを りょこう したいです。 [audio](media:32f4a1c9ee6372f52ec888c7)\n> *sekai o ryokou shitai desu*\n> — I want to travel the world."
+   }
+  },
+  {
+   "id": "v45-kokusai",
+   "unit": "v45",
+   "front": "こくさい [audio](media:8f0fe8f577cbd0b1417b5f92)",
+   "hint": "国際 · kokusai",
+   "back": {
+    "ru": "международный",
+    "en": "international"
+   },
+   "extra": {
+    "ru": "> こくさい かいぎが ひらかれました。 [audio](media:6f86773470f33a579cdc964c)\n> *kokusai kaigi ga hirakaremashita*\n> — Прошла международная конференция.",
+    "en": "> こくさい かいぎが ひらかれました。 [audio](media:6f86773470f33a579cdc964c)\n> *kokusai kaigi ga hirakaremashita*\n> — An international conference was held."
+   }
+  },
+  {
+   "id": "v45-jidai",
+   "unit": "v45",
+   "front": "じだい [audio](media:f48ba6f2a2196066add6991c)",
+   "hint": "時代 · jidai",
+   "back": {
+    "ru": "эпоха",
+    "en": "era, age"
+   },
+   "extra": {
+    "ru": "> いまは スマホの じだいです。 [audio](media:9027f7cbe3b865a6c6f55b11)\n> *ima wa sumaho no jidai desu*\n> — Сейчас эпоха смартфонов.",
+    "en": "> いまは スマホの じだいです。 [audio](media:9027f7cbe3b865a6c6f55b11)\n> *ima wa sumaho no jidai desu*\n> — This is the age of smartphones."
+   }
+  },
+  {
+   "id": "v45-jinkou",
+   "unit": "v45",
+   "front": "じんこう [audio](media:5339088f1a68d730dc50a99e)",
+   "hint": "人口 · jinkou",
+   "back": {
+    "ru": "население",
+    "en": "population"
+   },
+   "extra": {
+    "ru": "> とうきょうの じんこうは おおいです。 [audio](media:931559e9b8c9f9fd2d50d881)\n> *toukyou no jinkou wa ooi desu*\n> — В Токио большое население.",
+    "en": "> とうきょうの じんこうは おおいです。 [audio](media:931559e9b8c9f9fd2d50d881)\n> *toukyou no jinkou wa ooi desu*\n> — Tokyo has a large population."
+   }
+  },
+  {
+   "id": "v45-sangyou",
+   "unit": "v45",
+   "front": "さんぎょう [audio](media:c8af180180594f1859979318)",
+   "hint": "産業 · sangyou",
+   "back": {
+    "ru": "промышленность",
+    "en": "industry"
+   },
+   "extra": {
+    "ru": "> この まちの さんぎょうは なんですか。 [audio](media:b6c9cd2a2ad9c05bbf87d706)\n> *kono machi no sangyou wa nan desu ka*\n> — Какая промышленность в этом городе?",
+    "en": "> この まちの さんぎょうは なんですか。 [audio](media:b6c9cd2a2ad9c05bbf87d706)\n> *kono machi no sangyou wa nan desu ka*\n> — What is this towns industry?"
+   }
+  },
+  {
+   "id": "v45-kougyou",
+   "unit": "v45",
+   "front": "こうぎょう [audio](media:b7f7c1ff86df733f892aa46c)",
+   "hint": "工業 · kougyou",
+   "back": {
+    "ru": "промышленность (обрабатывающая)",
+    "en": "manufacturing"
+   },
+   "extra": {
+    "ru": "> ここは こうぎょうが さかんです。 [audio](media:e126dadfceef228284aaf6a8)\n> *koko wa kougyou ga sakan desu*\n> — Здесь развита промышленность.",
+    "en": "> ここは こうぎょうが さかんです。 [audio](media:e126dadfceef228284aaf6a8)\n> *koko wa kougyou ga sakan desu*\n> — Manufacturing thrives here."
+   }
+  },
+  {
+   "id": "v45-seisan",
+   "unit": "v45",
+   "front": "せいさん [audio](media:67b1ad707d61ac152921f23f)",
+   "hint": "生産 · seisan",
+   "back": {
+    "ru": "производство",
+    "en": "production"
+   },
+   "extra": {
+    "ru": "> くるまの せいさんが ふえました。 [audio](media:04da1142cce321b58cc82f9a)\n> *kuruma no seisan ga fuemashita*\n> — Производство машин выросло.",
+    "en": "> くるまの せいさんが ふえました。 [audio](media:04da1142cce321b58cc82f9a)\n> *kuruma no seisan ga fuemashita*\n> — Car production increased."
+   }
+  },
+  {
+   "id": "v45-yunyuu",
+   "unit": "v45",
+   "front": "ゆにゅう [audio](media:ead0cedf97910d839bd621c8)",
+   "hint": "輸入 · yunyuu",
+   "back": {
+    "ru": "импорт",
+    "en": "import"
+   },
+   "extra": {
+    "ru": "> にほんは こむぎを ゆにゅう して います。 [audio](media:7aae0365727a31835661c948)\n> *nihon wa komugi o yunyuu shite imasu*\n> — Япония импортирует пшеницу.",
+    "en": "> にほんは こむぎを ゆにゅう して います。 [audio](media:7aae0365727a31835661c948)\n> *nihon wa komugi o yunyuu shite imasu*\n> — Japan imports wheat."
+   }
+  },
+  {
+   "id": "v45-houritsu",
+   "unit": "v45",
+   "front": "ほうりつ [audio](media:d9ef2860a791e260d24a3e74)",
+   "hint": "法律 · houritsu",
+   "back": {
+    "ru": "закон",
+    "en": "law"
+   },
+   "extra": {
+    "ru": "> あには ほうりつを べんきょう して います。 [audio](media:f613c9614b13a8b9f3db2f07)\n> *ani wa houritsu o benkyou shite imasu*\n> — Брат изучает право.",
+    "en": "> あには ほうりつを べんきょう して います。 [audio](media:f613c9614b13a8b9f3db2f07)\n> *ani wa houritsu o benkyou shite imasu*\n> — My brother studies law."
+   }
+  },
+  {
+   "id": "v45-jiyuu",
+   "unit": "v45",
+   "front": "じゆう [audio](media:7ed774fa33c255f0fedfe89f)",
+   "hint": "自由 · jiyuu",
+   "back": {
+    "ru": "свобода; свободный",
+    "en": "freedom; free"
+   },
+   "extra": {
+    "ru": "> あしたは じゆうに すごして ください。 [audio](media:8307aecc3dfeec857b4d0036)\n> *ashita wa jiyuu ni sugoshite kudasai*\n> — Завтра свободное время.",
+    "en": "> あしたは じゆうに すごして ください。 [audio](media:8307aecc3dfeec857b4d0036)\n> *ashita wa jiyuu ni sugoshite kudasai*\n> — Spend tomorrow as you like."
+   }
+  },
+  {
+   "id": "v45-anzen",
+   "unit": "v45",
+   "front": "あんぜん [audio](media:2eadec656ef9f0c37addb382)",
+   "hint": "安全 · anzen",
+   "back": {
+    "ru": "безопасность; безопасный",
+    "en": "safety; safe"
+   },
+   "extra": {
+    "ru": "> にほんは あんぜんな くにです。 [audio](media:6fcc9fad053e0eba3b2bcda3)\n> *nihon wa anzenna kuni desu*\n> — Япония — безопасная страна.",
+    "en": "> にほんは あんぜんな くにです。 [audio](media:6fcc9fad053e0eba3b2bcda3)\n> *nihon wa anzenna kuni desu*\n> — Japan is a safe country."
+   }
+  },
+  {
+   "id": "v45-kaji",
+   "unit": "v45",
+   "front": "かじ [audio](media:4d33486a0b20f800a24924de)",
+   "hint": "火事 · kaji",
+   "back": {
+    "ru": "пожар",
+    "en": "fire"
+   },
+   "extra": {
+    "ru": "> ゆうべ ちかくで かじが ありました。 [audio](media:0076b771fbc5870735d4604c)\n> *yuube chikaku de kaji ga arimashita*\n> — Вчера вечером рядом был пожар.",
+    "en": "> ゆうべ ちかくで かじが ありました。 [audio](media:0076b771fbc5870735d4604c)\n> *yuube chikaku de kaji ga arimashita*\n> — There was a fire nearby last night."
+   }
+  },
+  {
+   "id": "v45-koshou",
+   "unit": "v45",
+   "front": "こしょう [audio](media:03b31560b580d99c1b40db7e)",
+   "hint": "故障 · koshou",
+   "back": {
+    "ru": "поломка",
+    "en": "breakdown"
+   },
+   "extra": {
+    "ru": "> エレベーターが こしょう して います。 [audio](media:e5199aad4bec89a9397977ce)\n> *erebeetaa ga koshou shite imasu*\n> — Лифт сломан.",
+    "en": "> エレベーターが こしょう して います。 [audio](media:e5199aad4bec89a9397977ce)\n> *erebeetaa ga koshou shite imasu*\n> — The lift is out of order."
+   }
+  },
+  {
+   "id": "v45-saikin",
+   "unit": "v45",
+   "front": "さいきん [audio](media:080367d4edca8f9903fdc7a7)",
+   "hint": "最近 · saikin",
+   "back": {
+    "ru": "в последнее время",
+    "en": "recently"
+   },
+   "extra": {
+    "ru": "> さいきん いそがしいです。 [audio](media:f797aabd2a5cefa6531724b4)\n> *saikin isogashii desu*\n> — В последнее время я занят.",
+    "en": "> さいきん いそがしいです。 [audio](media:f797aabd2a5cefa6531724b4)\n> *saikin isogashii desu*\n> — Ive been busy lately."
+   }
+  },
+  {
+   "id": "v45-saisho",
+   "unit": "v45",
+   "front": "さいしょ [audio](media:ab65af6ca6358b1fe5ff2370)",
+   "hint": "最初 · saisho",
+   "back": {
+    "ru": "самое начало, первый",
+    "en": "first, beginning"
+   },
+   "extra": {
+    "ru": "> さいしょは むずかしかったです。 [audio](media:60f4c8c64d014b5ba51ab6e8)\n> *saisho wa muzukashikatta desu*\n> — Сначала было трудно.",
+    "en": "> さいしょは むずかしかったです。 [audio](media:60f4c8c64d014b5ba51ab6e8)\n> *saisho wa muzukashikatta desu*\n> — It was hard at first."
+   }
+  },
+  {
+   "id": "v45-saigo",
+   "unit": "v45",
+   "front": "さいご [audio](media:04ff3017bfe3b75723a04ae7)",
+   "hint": "最後 · saigo",
+   "back": {
+    "ru": "последний, конец",
+    "en": "last, end"
+   },
+   "extra": {
+    "ru": "> さいごまで がんばりましょう。 [audio](media:baf09bdf20b520eaa7ef0925)\n> *saigo made ganbarimashou*\n> — Давайте держаться до конца.",
+    "en": "> さいごまで がんばりましょう。 [audio](media:baf09bdf20b520eaa7ef0925)\n> *saigo made ganbarimashou*\n> — Lets keep going to the end."
+   }
+  },
+  {
+   "id": "v45-konogoro",
+   "unit": "v45",
+   "front": "このごろ [audio](media:f9ba8ba0dd02371f2ed4e5d6)",
+   "hint": "この頃 · konogoro",
+   "back": {
+    "ru": "в эти дни",
+    "en": "these days"
+   },
+   "extra": {
+    "ru": "> このごろ よく ねむれません。 [audio](media:e191b35983094f80144e3787)\n> *konogoro yoku nemuremasen*\n> — В последнее время плохо сплю.",
+    "en": "> このごろ よく ねむれません。 [audio](media:e191b35983094f80144e3787)\n> *konogoro yoku nemuremasen*\n> — I cant sleep well these days."
+   }
+  },
+  {
+   "id": "v45-konoaida",
+   "unit": "v45",
+   "front": "このあいだ [audio](media:0d280bc0be8ca263d592888b)",
+   "hint": "この間 · konoaida",
+   "back": {
+    "ru": "на днях",
+    "en": "the other day"
+   },
+   "extra": {
+    "ru": "> このあいだ ありがとう ございました。 [audio](media:3182e927c670539893a50fee)\n> *konoaida arigatou gozaimashita*\n> — Спасибо за тот раз.",
+    "en": "> このあいだ ありがとう ございました。 [audio](media:3182e927c670539893a50fee)\n> *konoaida arigatou gozaimashita*\n> — Thank you for the other day."
+   }
+  },
+  {
+   "id": "v45-kondo",
+   "unit": "v45",
+   "front": "こんど [audio](media:0eadf192186c4d029a244c08)",
+   "hint": "今度 · kondo",
+   "back": {
+    "ru": "в следующий раз; на этот раз",
+    "en": "next time; this time"
+   },
+   "extra": {
+    "ru": "> こんど いっしょに のみに いきましょう。 [audio](media:fbb8f899aebcc01cc61d11a4)\n> *kondo issho ni nomi ni ikimashou*\n> — В следующий раз давайте сходим выпить.",
+    "en": "> こんど いっしょに のみに いきましょう。 [audio](media:fbb8f899aebcc01cc61d11a4)\n> *kondo issho ni nomi ni ikimashou*\n> — Lets go for a drink together next time."
+   }
+  },
+  {
+   "id": "v45-konya",
+   "unit": "v45",
+   "front": "こんや [audio](media:8cf959176d53dd9e98117c4d)",
+   "hint": "今夜 · konya",
+   "back": {
+    "ru": "сегодня ночью",
+    "en": "tonight"
+   },
+   "extra": {
+    "ru": "> こんやは つきが きれいです。 [audio](media:fa3f80cdb6179754c1ad55a4)\n> *konya wa tsuki ga kirei desu*\n> — Сегодня ночью красивая луна.",
+    "en": "> こんやは つきが きれいです。 [audio](media:fa3f80cdb6179754c1ad55a4)\n> *konya wa tsuki ga kirei desu*\n> — The moon is beautiful tonight."
+   }
+  },
+  {
+   "id": "v45-saraigetsu",
+   "unit": "v45",
+   "front": "さらいげつ [audio](media:f485b4738d1107057cbfabd0)",
+   "hint": "再来月 · saraigetsu",
+   "back": {
+    "ru": "через месяц",
+    "en": "the month after next"
+   },
+   "extra": {
+    "ru": "> さらいげつ ひっこします。 [audio](media:db6da9318545cd6a4a9bcc0f)\n> *saraigetsu hikkoshimasu*\n> — Через месяц переезжаю.",
+    "en": "> さらいげつ ひっこします。 [audio](media:db6da9318545cd6a4a9bcc0f)\n> *saraigetsu hikkoshimasu*\n> — Im moving the month after next."
+   }
+  },
+  {
+   "id": "v45-shougatsu",
+   "unit": "v45",
+   "front": "しょうがつ [audio](media:f542d34ec9ce8562d0f8e2f4)",
+   "hint": "正月 · shougatsu",
+   "back": {
+    "ru": "Новый год (праздники)",
+    "en": "New Year"
+   },
+   "extra": {
+    "ru": "> しょうがつは かぞくと すごします。 [audio](media:afa3509126fb4529e968affd)\n> *shougatsu wa kazoku to sugoshimasu*\n> — Новый год провожу с семьёй.",
+    "en": "> しょうがつは かぞくと すごします。 [audio](media:afa3509126fb4529e968affd)\n> *shougatsu wa kazoku to sugoshimasu*\n> — I spend New Year with my family."
+   }
+  },
+  {
+   "id": "v45-omatsuri",
+   "unit": "v45",
+   "front": "おまつり [audio](media:2795e44bd2432d106991a3a8)",
+   "hint": "お祭り · omatsuri",
+   "back": {
+    "ru": "праздник, фестиваль",
+    "en": "festival"
+   },
+   "extra": {
+    "ru": "> なつの おまつりで はなびを みました。 [audio](media:3371c557d32403156c475482)\n> *natsu no omatsuri de hanabi o mimashita*\n> — На летнем фестивале смотрел фейерверк.",
+    "en": "> なつの おまつりで はなびを みました。 [audio](media:3371c557d32403156c475482)\n> *natsu no omatsuri de hanabi o mimashita*\n> — I watched fireworks at the summer festival."
+   }
+  },
+  {
+   "id": "v46-atsumeru",
+   "unit": "v46",
+   "front": "あつめる [audio](media:ab1380a385989608920f0752)",
+   "hint": "集める · atsumeru",
+   "back": {
+    "ru": "собирать",
+    "en": "collect"
+   },
+   "extra": {
+    "ru": "> きってを あつめて います。 [audio](media:f3292a5017dd4fcae17ea522)\n> *kitte o atsumete imasu*\n> — Я собираю марки.",
+    "en": "> きってを あつめて います。 [audio](media:f3292a5017dd4fcae17ea522)\n> *kitte o atsumete imasu*\n> — I collect stamps."
+   }
+  },
+  {
+   "id": "v46-okosu",
+   "unit": "v46",
+   "front": "おこす [audio](media:e7270da461e0af688613909f)",
+   "hint": "起こす · okosu",
+   "back": {
+    "ru": "будить; вызывать",
+    "en": "wake someone; cause"
+   },
+   "extra": {
+    "ru": "> あした ろくじに おこして ください。 [audio](media:6082b4dd2d63b25508efc90f)\n> *ashita rokuji ni okoshite kudasai*\n> — Разбудите меня завтра в шесть.",
+    "en": "> あした ろくじに おこして ください。 [audio](media:6082b4dd2d63b25508efc90f)\n> *ashita rokuji ni okoshite kudasai*\n> — Please wake me at six tomorrow."
+   }
+  },
+  {
+   "id": "v46-otosu",
+   "unit": "v46",
+   "front": "おとす [audio](media:90401fa6b86bba4940a117dc)",
+   "hint": "落とす · otosu",
+   "back": {
+    "ru": "ронять, терять",
+    "en": "drop, lose"
+   },
+   "extra": {
+    "ru": "> さいふを おとして しまいました。 [audio](media:e387e21fd002bcfc420d1df7)\n> *saifu o otoshite shimaimashita*\n> — Я потерял кошелёк.",
+    "en": "> さいふを おとして しまいました。 [audio](media:e387e21fd002bcfc420d1df7)\n> *saifu o otoshite shimaimashita*\n> — I dropped my wallet."
+   }
+  },
+  {
+   "id": "v46-kowasu",
+   "unit": "v46",
+   "front": "こわす [audio](media:4cffb95ce9bfbeb068cdc809)",
+   "hint": "壊す · kowasu",
+   "back": {
+    "ru": "ломать",
+    "en": "break"
+   },
+   "extra": {
+    "ru": "> おもちゃを こわさないで。 [audio](media:2355661ca5440b7cdd05e047)\n> *omocha o kowasanaide*\n> — Не ломай игрушку.",
+    "en": "> おもちゃを こわさないで。 [audio](media:2355661ca5440b7cdd05e047)\n> *omocha o kowasanaide*\n> — Dont break the toy."
+   }
+  },
+  {
+   "id": "v46-wareru",
+   "unit": "v46",
+   "front": "われる [audio](media:55964f84a93ce018bc169113)",
+   "hint": "割れる · wareru",
+   "back": {
+    "ru": "разбиваться",
+    "en": "break, crack"
+   },
+   "extra": {
+    "ru": "> さらが われました。 [audio](media:006c9366eebffdad4c824f4e)\n> *sara ga waremashita*\n> — Тарелка разбилась.",
+    "en": "> さらが われました。 [audio](media:006c9366eebffdad4c824f4e)\n> *sara ga waremashita*\n> — The plate broke."
+   }
+  },
+  {
+   "id": "v46-oreru",
+   "unit": "v46",
+   "front": "おれる [audio](media:57604a34983ae06a6608aa51)",
+   "hint": "折れる · oreru",
+   "back": {
+    "ru": "ломаться (о палке, кости)",
+    "en": "snap, break"
+   },
+   "extra": {
+    "ru": "> かぜで えだが おれました。 [audio](media:97d0b6228615b3b561bf663a)\n> *kaze de eda ga oremashita*\n> — От ветра сломалась ветка.",
+    "en": "> かぜで えだが おれました。 [audio](media:97d0b6228615b3b561bf663a)\n> *kaze de eda ga oremashita*\n> — A branch snapped in the wind."
+   }
+  },
+  {
+   "id": "v46-nureru",
+   "unit": "v46",
+   "front": "ぬれる [audio](media:151366ec24ba5e973e4366ea)",
+   "hint": "濡れる · nureru",
+   "back": {
+    "ru": "намокать",
+    "en": "get wet"
+   },
+   "extra": {
+    "ru": "> あめで ふくが ぬれました。 [audio](media:85b32861041c0af976e7ae1c)\n> *ame de fuku ga nuremashita*\n> — Одежда промокла под дождём.",
+    "en": "> あめで ふくが ぬれました。 [audio](media:85b32861041c0af976e7ae1c)\n> *ame de fuku ga nuremashita*\n> — My clothes got wet in the rain."
+   }
+  },
+  {
+   "id": "v46-nuru",
+   "unit": "v46",
+   "front": "ぬる [audio](media:97a98950c03a4528020c1bd0)",
+   "hint": "塗る · nuru",
+   "back": {
+    "ru": "мазать, красить",
+    "en": "spread, paint"
+   },
+   "extra": {
+    "ru": "> かべを しろく ぬりました。 [audio](media:abf6e7ba2ccaf911c64f950a)\n> *kabe o shiroku nurimashita*\n> — Покрасил стену в белый.",
+    "en": "> かべを しろく ぬりました。 [audio](media:abf6e7ba2ccaf911c64f950a)\n> *kabe o shiroku nurimashita*\n> — I painted the wall white."
+   }
+  },
+  {
+   "id": "v46-hakobu",
+   "unit": "v46",
+   "front": "はこぶ [audio](media:212a8da24d6aaae2374586c6)",
+   "hint": "運ぶ · hakobu",
+   "back": {
+    "ru": "переносить, везти",
+    "en": "carry"
+   },
+   "extra": {
+    "ru": "> にもつを へやまで はこびます。 [audio](media:57790930fe5c571cb076014c)\n> *nimotsu o heya made hakobimasu*\n> — Отнесу багаж в комнату.",
+    "en": "> にもつを へやまで はこびます。 [audio](media:57790930fe5c571cb076014c)\n> *nimotsu o heya made hakobimasu*\n> — Ill carry the luggage to the room."
+   }
+  },
+  {
+   "id": "v46-todokeru",
+   "unit": "v46",
+   "front": "とどける [audio](media:e013064f272e56e1caeb3bc8)",
+   "hint": "届ける · todokeru",
+   "back": {
+    "ru": "доставлять",
+    "en": "deliver"
+   },
+   "extra": {
+    "ru": "> この てがみを とどけて ください。 [audio](media:712971e6b3862bfa96d92f6a)\n> *kono tegami o todokete kudasai*\n> — Доставьте это письмо, пожалуйста.",
+    "en": "> この てがみを とどけて ください。 [audio](media:712971e6b3862bfa96d92f6a)\n> *kono tegami o todokete kudasai*\n> — Please deliver this letter."
+   }
+  },
+  {
+   "id": "v46-torikaeru",
+   "unit": "v46",
+   "front": "とりかえる [audio](media:04048da3ded4f71cdcc4f64c)",
+   "hint": "取り替える · torikaeru",
+   "back": {
+    "ru": "заменять",
+    "en": "exchange, replace"
+   },
+   "extra": {
+    "ru": "> でんちを とりかえました。 [audio](media:a56815713a30c0430ff594b1)\n> *denchi o torikaemashita*\n> — Заменил батарейку.",
+    "en": "> でんちを とりかえました。 [audio](media:a56815713a30c0430ff594b1)\n> *denchi o torikaemashita*\n> — I replaced the battery."
+   }
+  },
+  {
+   "id": "v46-tsukamaeru",
+   "unit": "v46",
+   "front": "つかまえる [audio](media:0bafb4b7d674945b847af74f)",
+   "hint": "捕まえる · tsukamaeru",
+   "back": {
+    "ru": "ловить",
+    "en": "catch"
+   },
+   "extra": {
+    "ru": "> けいさつが どろぼうを つかまえました。 [audio](media:9ccc88410972a2c7f05ebb0e)\n> *keisatsu ga dorobou o tsukamaemashita*\n> — Полиция поймала вора.",
+    "en": "> けいさつが どろぼうを つかまえました。 [audio](media:9ccc88410972a2c7f05ebb0e)\n> *keisatsu ga dorobou o tsukamaemashita*\n> — The police caught the thief."
+   }
+  },
+  {
+   "id": "v46-tsureru",
+   "unit": "v46",
+   "front": "つれる [audio](media:7441b6ffb4ed163c74e8039c)",
+   "hint": "連れる · tsureru",
+   "back": {
+    "ru": "брать с собой (кого-то)",
+    "en": "take along"
+   },
+   "extra": {
+    "ru": "> こどもを こうえんに つれて いきます。 [audio](media:3284676da3ebce2fda39c8e7)\n> *kodomo o kouen ni tsurete ikimasu*\n> — Веду ребёнка в парк.",
+    "en": "> こどもを こうえんに つれて いきます。 [audio](media:3284676da3ebce2fda39c8e7)\n> *kodomo o kouen ni tsurete ikimasu*\n> — Im taking my child to the park."
+   }
+  },
+  {
+   "id": "v46-mukaeru",
+   "unit": "v46",
+   "front": "むかえる [audio](media:7bc4133c35a5cc58340bae58)",
+   "hint": "迎える · mukaeru",
+   "back": {
+    "ru": "встречать",
+    "en": "meet, welcome"
+   },
+   "extra": {
+    "ru": "> {jk|｜駅《えき》まで｜迎《むか》えに｜行《い》きます。|えきまで むかえに いきます。} [audio](media:0289558ba47626e116d8bf39)\n> *eki made mukae ni ikimasu*\n> — Встречу вас на станции.",
+    "en": "> {jk|｜駅《えき》まで｜迎《むか》えに｜行《い》きます。|えきまで むかえに いきます。} [audio](media:0289558ba47626e116d8bf39)\n> *eki made mukae ni ikimasu*\n> — Ill come to meet you at the station."
+   }
+  },
+  {
+   "id": "v46-mukau",
+   "unit": "v46",
+   "front": "むかう [audio](media:23236cf8f030da8252a8c3b1)",
+   "hint": "向かう · mukau",
+   "back": {
+    "ru": "направляться",
+    "en": "head toward"
+   },
+   "extra": {
+    "ru": "> いま えきに むかって います。 [audio](media:817e105988f82c4b55350348)\n> *ima eki ni mukatte imasu*\n> — Сейчас иду к станции.",
+    "en": "> いま えきに むかって います。 [audio](media:817e105988f82c4b55350348)\n> *ima eki ni mukatte imasu*\n> — Im heading to the station now."
+   }
+  },
+  {
+   "id": "v46-mawaru",
+   "unit": "v46",
+   "front": "まわる [audio](media:c98f81d108a992188fc67a85)",
+   "hint": "回る · mawaru",
+   "back": {
+    "ru": "вращаться; обходить",
+    "en": "turn; go around"
+   },
+   "extra": {
+    "ru": "> ちきゅうは まわって います。 [audio](media:869bd858794f48033de567dd)\n> *chikyuu wa mawatte imasu*\n> — Земля вращается.",
+    "en": "> ちきゅうは まわって います。 [audio](media:869bd858794f48033de567dd)\n> *chikyuu wa mawatte imasu*\n> — The earth turns."
+   }
+  },
+  {
+   "id": "v46-mitsukeru",
+   "unit": "v46",
+   "front": "みつける [audio](media:52c948549948dc48cd437830)",
+   "hint": "見つける · mitsukeru",
+   "back": {
+    "ru": "находить",
+    "en": "find"
+   },
+   "extra": {
+    "ru": "> いい みせを みつけました。 [audio](media:c9977db38ebab280e4fc79b1)\n> *ii mise o mitsukemashita*\n> — Нашёл хороший магазин.",
+    "en": "> いい みせを みつけました。 [audio](media:c9977db38ebab280e4fc79b1)\n> *ii mise o mitsukemashita*\n> — I found a good shop."
+   }
+  },
+  {
+   "id": "v46-mitsukaru",
+   "unit": "v46",
+   "front": "みつかる [audio](media:39d2ac697592c5e2681d3f68)",
+   "hint": "見つかる · mitsukaru",
+   "back": {
+    "ru": "находиться (быть найденным)",
+    "en": "be found"
+   },
+   "extra": {
+    "ru": "> なくした かぎが みつかりました。 [audio](media:22498066a2489244e342182c)\n> *nakushita kagi ga mitsukarimashita*\n> — Потерянный ключ нашёлся.",
+    "en": "> なくした かぎが みつかりました。 [audio](media:22498066a2489244e342182c)\n> *nakushita kagi ga mitsukarimashita*\n> — The lost key was found."
+   }
+  },
+  {
+   "id": "v46-sagaru",
+   "unit": "v46",
+   "front": "さがる [audio](media:394ddc1fd3ba3d1cf079f94a)",
+   "hint": "下がる · sagaru",
+   "back": {
+    "ru": "опускаться",
+    "en": "go down"
+   },
+   "extra": {
+    "ru": "> ねつが さがりました。 [audio](media:35ad5d4520efa041ece1931a)\n> *netsu ga sagarimashita*\n> — Температура спала.",
+    "en": "> ねつが さがりました。 [audio](media:35ad5d4520efa041ece1931a)\n> *netsu ga sagarimashita*\n> — My fever went down."
+   }
+  },
+  {
+   "id": "v46-sageru",
+   "unit": "v46",
+   "front": "さげる [audio](media:896e42778e74a296dcee0e2f)",
+   "hint": "下げる · sageru",
+   "back": {
+    "ru": "опускать, снижать",
+    "en": "lower"
+   },
+   "extra": {
+    "ru": "> ねだんを さげて ください。 [audio](media:28c00f5d11dbdefdd9e08140)\n> *nedan o sagete kudasai*\n> — Снизьте цену, пожалуйста.",
+    "en": "> ねだんを さげて ください。 [audio](media:28c00f5d11dbdefdd9e08140)\n> *nedan o sagete kudasai*\n> — Please lower the price."
+   }
+  },
+  {
+   "id": "v46-agaru",
+   "unit": "v46",
+   "front": "あがる [audio](media:08365f4e835574751f18f1fb)",
+   "hint": "上がる · agaru",
+   "back": {
+    "ru": "подниматься",
+    "en": "go up, rise"
+   },
+   "extra": {
+    "ru": "> ガソリンの ねだんが あがりました。 [audio](media:cb4fb8d05bb28dd57fb411b0)\n> *gasorin no nedan ga agarimashita*\n> — Бензин подорожал.",
+    "en": "> ガソリンの ねだんが あがりました。 [audio](media:cb4fb8d05bb28dd57fb411b0)\n> *gasorin no nedan ga agarimashita*\n> — Petrol prices went up."
+   }
+  },
+  {
+   "id": "v46-nokoru",
+   "unit": "v46",
+   "front": "のこる [audio](media:055d7730e3ffa1d066fceb84)",
+   "hint": "残る · nokoru",
+   "back": {
+    "ru": "оставаться",
+    "en": "remain"
+   },
+   "extra": {
+    "ru": "> ケーキが すこし のこって います。 [audio](media:093054cfc893239aaed4ca18)\n> *keeki ga sukoshi nokotte imasu*\n> — Немного торта осталось.",
+    "en": "> ケーキが すこし のこって います。 [audio](media:093054cfc893239aaed4ca18)\n> *keeki ga sukoshi nokotte imasu*\n> — A little cake is left."
+   }
+  },
+  {
+   "id": "v46-tsuzuku",
+   "unit": "v46",
+   "front": "つづく [audio](media:0b460b0cbc8e0dc66d8db926)",
+   "hint": "続く · tsuzuku",
+   "back": {
+    "ru": "продолжаться",
+    "en": "continue"
+   },
+   "extra": {
+    "ru": "> あめが みっか つづいて います。 [audio](media:6c0d4b85fe61afc8bc671370)\n> *ame ga mikka tsuzuite imasu*\n> — Дождь идёт уже три дня.",
+    "en": "> あめが みっか つづいて います。 [audio](media:6c0d4b85fe61afc8bc671370)\n> *ame ga mikka tsuzuite imasu*\n> — It has been raining for three days."
+   }
+  },
+  {
+   "id": "v46-tsuzukeru",
+   "unit": "v46",
+   "front": "つづける [audio](media:482a284b2d65a3eb45901100)",
+   "hint": "続ける · tsuzukeru",
+   "back": {
+    "ru": "продолжать",
+    "en": "keep doing"
+   },
+   "extra": {
+    "ru": "> にほんごの べんきょうを つづけます。 [audio](media:5954721fdf17a5d0f326397f)\n> *nihongo no benkyou o tsuzukemasu*\n> — Продолжу учить японский.",
+    "en": "> にほんごの べんきょうを つづけます。 [audio](media:5954721fdf17a5d0f326397f)\n> *nihongo no benkyou o tsuzukemasu*\n> — Ill keep studying Japanese."
+   }
+  },
+  {
+   "id": "v46-hajimeru",
+   "unit": "v46",
+   "front": "はじめる [audio](media:2fb6e6736bcd9cdbb59a99aa)",
+   "hint": "始める · hajimeru",
+   "back": {
+    "ru": "начинать",
+    "en": "begin"
+   },
+   "extra": {
+    "ru": "> あたらしい しごとを はじめました。 [audio](media:c4e42f28f9fd7af564cdbcca)\n> *atarashii shigoto o hajimemashita*\n> — Начал новую работу.",
+    "en": "> あたらしい しごとを はじめました。 [audio](media:c4e42f28f9fd7af564cdbcca)\n> *atarashii shigoto o hajimemashita*\n> — I started a new job."
+   }
+  },
+  {
+   "id": "v47-utsukushii",
+   "unit": "v47",
+   "front": "うつくしい [audio](media:c3c5a2465ae7209cf8fad4f2)",
+   "hint": "美しい · utsukushii",
+   "back": {
+    "ru": "прекрасный",
+    "en": "beautiful"
+   },
+   "extra": {
+    "ru": "> ふじさんは うつくしいです。 [audio](media:be3fd09ba8ba9037d582330c)\n> *fujisan wa utsukushii desu*\n> — Фудзи прекрасна.",
+    "en": "> ふじさんは うつくしいです。 [audio](media:be3fd09ba8ba9037d582330c)\n> *fujisan wa utsukushii desu*\n> — Mt Fuji is beautiful."
+   }
+  },
+  {
+   "id": "v47-mezurashii",
+   "unit": "v47",
+   "front": "めずらしい [audio](media:1c584a8339bc81641df64cd5)",
+   "hint": "珍しい · mezurashii",
+   "back": {
+    "ru": "редкий, необычный",
+    "en": "rare, unusual"
+   },
+   "extra": {
+    "ru": "> この とりは めずらしいです。 [audio](media:0c16b7eb67ad7fda6b8857cc)\n> *kono tori wa mezurashii desu*\n> — Эта птица редкая.",
+    "en": "> この とりは めずらしいです。 [audio](media:0c16b7eb67ad7fda6b8857cc)\n> *kono tori wa mezurashii desu*\n> — This bird is rare."
+   }
+  },
+  {
+   "id": "v47-kibishii",
+   "unit": "v47",
+   "front": "きびしい [audio](media:f5a67122636b0da66f31809c)",
+   "hint": "厳しい · kibishii",
+   "back": {
+    "ru": "строгий, суровый",
+    "en": "strict, severe"
+   },
+   "extra": {
+    "ru": "> あの せんせいは きびしいです。 [audio](media:8f1e239d025bc98ca532eac5)\n> *ano sensei wa kibishii desu*\n> — Тот учитель строгий.",
+    "en": "> あの せんせいは きびしいです。 [audio](media:8f1e239d025bc98ca532eac5)\n> *ano sensei wa kibishii desu*\n> — That teacher is strict."
+   }
+  },
+  {
+   "id": "v47-yawarakai",
+   "unit": "v47",
+   "front": "やわらかい [audio](media:aaaa62d4d054ddae75e86eeb)",
+   "hint": "柔らかい · yawarakai",
+   "back": {
+    "ru": "мягкий",
+    "en": "soft"
+   },
+   "extra": {
+    "ru": "> この パンは やわらかいです。 [audio](media:df9c620fd98984c0100fe449)\n> *kono pan wa yawarakai desu*\n> — Этот хлеб мягкий.",
+    "en": "> この パンは やわらかいです。 [audio](media:df9c620fd98984c0100fe449)\n> *kono pan wa yawarakai desu*\n> — This bread is soft."
+   }
+  },
+  {
+   "id": "v47-katai",
+   "unit": "v47",
+   "front": "かたい [audio](media:1bea283a9f01846d6809a2b3)",
+   "hint": "堅い · katai",
+   "back": {
+    "ru": "твёрдый, жёсткий",
+    "en": "hard, firm"
+   },
+   "extra": {
+    "ru": "> この にくは かたいです。 [audio](media:1078d13dc6661ed52b963071)\n> *kono niku wa katai desu*\n> — Это мясо жёсткое.",
+    "en": "> この にくは かたいです。 [audio](media:1078d13dc6661ed52b963071)\n> *kono niku wa katai desu*\n> — This meat is tough."
+   }
+  },
+  {
+   "id": "v47-nigai",
+   "unit": "v47",
+   "front": "にがい [audio](media:08cee9cc8a38629d95a2d095)",
+   "hint": "苦い · nigai",
+   "back": {
+    "ru": "горький",
+    "en": "bitter"
+   },
+   "extra": {
+    "ru": "> この くすりは にがいです。 [audio](media:5b0dc7d24ae526a705a5083a)\n> *kono kusuri wa nigai desu*\n> — Это лекарство горькое.",
+    "en": "> この くすりは にがいです。 [audio](media:5b0dc7d24ae526a705a5083a)\n> *kono kusuri wa nigai desu*\n> — This medicine is bitter."
+   }
+  },
+  {
+   "id": "v47-okashii",
+   "unit": "v47",
+   "front": "おかしい [audio](media:d40c27d2e9adcf1371b0c0f6)",
+   "hint": "okashii",
+   "back": {
+    "ru": "смешной; странный",
+    "en": "funny; strange"
+   },
+   "extra": {
+    "ru": "> この きかいは ちょっと おかしいです。 [audio](media:d92d52b0a1442e01af79732d)\n> *kono kikai wa chotto okashii desu*\n> — С этим аппаратом что-то не так.",
+    "en": "> この きかいは ちょっと おかしいです。 [audio](media:d92d52b0a1442e01af79732d)\n> *kono kikai wa chotto okashii desu*\n> — Theres something wrong with this machine."
+   }
+  },
+  {
+   "id": "v47-sugoi",
+   "unit": "v47",
+   "front": "すごい [audio](media:383ebbfb5ba647476cf7f32b)",
+   "hint": "sugoi",
+   "back": {
+    "ru": "потрясающий",
+    "en": "amazing"
+   },
+   "extra": {
+    "ru": "> すごい ひとですね。 [audio](media:49e3a9912f437ffaed5b491c)\n> *sugoi hito desu ne*\n> — Сколько народу!",
+    "en": "> すごい ひとですね。 [audio](media:49e3a9912f437ffaed5b491c)\n> *sugoi hito desu ne*\n> — What a crowd!"
+   }
+  },
+  {
+   "id": "v47-subarashii",
+   "unit": "v47",
+   "front": "すばらしい [audio](media:3310d72fd5d3927c7d4b0f59)",
+   "hint": "subarashii",
+   "back": {
+    "ru": "замечательный",
+    "en": "wonderful"
+   },
+   "extra": {
+    "ru": "> すばらしい えいがでした。 [audio](media:adc35422174b0fef8de43e0b)\n> *subarashii eiga deshita*\n> — Это был замечательный фильм.",
+    "en": "> すばらしい えいがでした。 [audio](media:adc35422174b0fef8de43e0b)\n> *subarashii eiga deshita*\n> — It was a wonderful film."
+   }
+  },
+  {
+   "id": "v47-umai",
+   "unit": "v47",
+   "front": "うまい [audio](media:5a4d8da7e130ff79887d48a5)",
+   "hint": "umai",
+   "back": {
+    "ru": "вкусный; умелый (разг.)",
+    "en": "tasty; skilful (casual)"
+   },
+   "extra": {
+    "ru": "> この ラーメン、うまい。 [audio](media:4aa7dec05f77f0a2145806b0)\n> *kono raamen umai*\n> — Этот рамен — объедение.",
+    "en": "> この ラーメン、うまい。 [audio](media:4aa7dec05f77f0a2145806b0)\n> *kono raamen umai*\n> — This ramen is great."
+   }
+  },
+  {
+   "id": "v47-nesshin",
+   "unit": "v47",
+   "front": "ねっしん [audio](media:6cc1f8e19f7929224bf46e59)",
+   "hint": "熱心 · nesshin",
+   "back": {
+    "ru": "усердный",
+    "en": "eager, keen"
+   },
+   "extra": {
+    "ru": "> かれは ねっしんに べんきょう します。 [audio](media:f609a7006fee472c57a41f65)\n> *kare wa nesshin ni benkyou shimasu*\n> — Он усердно учится.",
+    "en": "> かれは ねっしんに べんきょう します。 [audio](media:f609a7006fee472c57a41f65)\n> *kare wa nesshin ni benkyou shimasu*\n> — He studies hard."
+   }
+  },
+  {
+   "id": "v47-teinei",
+   "unit": "v47",
+   "front": "ていねい [audio](media:9728ae42e99757a3e74447f1)",
+   "hint": "丁寧 · teinei",
+   "back": {
+    "ru": "вежливый, аккуратный",
+    "en": "polite, careful"
+   },
+   "extra": {
+    "ru": "> ていねいに かいて ください。 [audio](media:b4bb5e4405a9ebe200ff4a71)\n> *teinei ni kaite kudasai*\n> — Пишите аккуратно.",
+    "en": "> ていねいに かいて ください。 [audio](media:b4bb5e4405a9ebe200ff4a71)\n> *teinei ni kaite kudasai*\n> — Please write carefully."
+   }
+  },
+  {
+   "id": "v47-sakan",
+   "unit": "v47",
+   "front": "さかん [audio](media:cf96543780ad2de87aa3a07c)",
+   "hint": "盛ん · sakan",
+   "back": {
+    "ru": "процветающий, популярный",
+    "en": "thriving, popular"
+   },
+   "extra": {
+    "ru": "> この くには サッカーが さかんです。 [audio](media:061407af43287249a0366abb)\n> *kono kuni wa sakkaa ga sakan desu*\n> — В этой стране популярен футбол.",
+    "en": "> この くには サッカーが さかんです。 [audio](media:061407af43287249a0366abb)\n> *kono kuni wa sakkaa ga sakan desu*\n> — Football is popular in this country."
+   }
+  },
+  {
+   "id": "v47-daiji",
+   "unit": "v47",
+   "front": "だいじ [audio](media:7a8817b646b6dd06db2062b4)",
+   "hint": "大事 · daiji",
+   "back": {
+    "ru": "важный",
+    "en": "important"
+   },
+   "extra": {
+    "ru": "> だいじな しゃしんを なくしました。 [audio](media:231761a9d32ce6ca44ba8545)\n> *daijina shashin o nakushimashita*\n> — Потерял важную фотографию.",
+    "en": "> だいじな しゃしんを なくしました。 [audio](media:231761a9d32ce6ca44ba8545)\n> *daijina shashin o nakushimashita*\n> — I lost an important photo."
+   }
+  },
+  {
+   "id": "v47-juubun",
+   "unit": "v47",
+   "front": "じゅうぶん [audio](media:9dfe02132c6170530342c147)",
+   "hint": "十分 · juubun",
+   "back": {
+    "ru": "достаточно",
+    "en": "enough"
+   },
+   "extra": {
+    "ru": "> じかんは じゅうぶん あります。 [audio](media:f43465d2179fc9d4b0cd6421)\n> *jikan wa juubun arimasu*\n> — Времени достаточно.",
+    "en": "> じかんは じゅうぶん あります。 [audio](media:f43465d2179fc9d4b0cd6421)\n> *jikan wa juubun arimasu*\n> — There is plenty of time."
+   }
+  },
+  {
+   "id": "v47-dame",
+   "unit": "v47",
+   "front": "だめ [audio](media:f854adc0d016afcbcf95828a)",
+   "hint": "駄目 · dame",
+   "back": {
+    "ru": "нельзя; бесполезно",
+    "en": "no good"
+   },
+   "extra": {
+    "ru": "> ここで たばこを すっては だめです。 [audio](media:a942e53b92f78c2f9f6a47a0)\n> *koko de tabako o sutte wa dame desu*\n> — Здесь курить нельзя.",
+    "en": "> ここで たばこを すっては だめです。 [audio](media:a942e53b92f78c2f9f6a47a0)\n> *koko de tabako o sutte wa dame desu*\n> — You cant smoke here."
+   }
+  },
+  {
+   "id": "v47-guai",
+   "unit": "v47",
+   "front": "ぐあい [audio](media:e48a066e361a06d717bd3480)",
+   "hint": "具合 · guai",
+   "back": {
+    "ru": "самочувствие; состояние",
+    "en": "condition"
+   },
+   "extra": {
+    "ru": "> ぐあいは どうですか。 [audio](media:91480834930beb9e24a622fd)\n> *guai wa dou desu ka*\n> — Как самочувствие?",
+    "en": "> ぐあいは どうですか。 [audio](media:91480834930beb9e24a622fd)\n> *guai wa dou desu ka*\n> — How are you feeling?"
+   }
+  },
+  {
+   "id": "v47-tanoshimi",
+   "unit": "v47",
+   "front": "たのしみ [audio](media:79a73b685db07436108e6935)",
+   "hint": "楽しみ · tanoshimi",
+   "back": {
+    "ru": "радостное ожидание",
+    "en": "something to look forward to"
+   },
+   "extra": {
+    "ru": "> りょこうが たのしみです。 [audio](media:7b9439c03d58618f21a29d83)\n> *ryokou ga tanoshimi desu*\n> — Жду не дождусь поездки.",
+    "en": "> りょこうが たのしみです。 [audio](media:7b9439c03d58618f21a29d83)\n> *ryokou ga tanoshimi desu*\n> — Im looking forward to the trip."
+   }
+  },
+  {
+   "id": "v47-tanoshimu",
+   "unit": "v47",
+   "front": "たのしむ [audio](media:6166469f8ad35fba3617c6e8)",
+   "hint": "楽しむ · tanoshimu",
+   "back": {
+    "ru": "наслаждаться",
+    "en": "enjoy"
+   },
+   "extra": {
+    "ru": "> やすみを たのしんで ください。 [audio](media:c819df37d33bfba6643471d4)\n> *yasumi o tanoshinde kudasai*\n> — Наслаждайтесь отдыхом.",
+    "en": "> やすみを たのしんで ください。 [audio](media:c819df37d33bfba6643471d4)\n> *yasumi o tanoshinde kudasai*\n> — Enjoy your holiday."
+   }
+  },
+  {
+   "id": "v47-nemuru",
+   "unit": "v47",
+   "front": "ねむる [audio](media:3998a86cc97f1dd6811a879a)",
+   "hint": "眠る · nemuru",
+   "back": {
+    "ru": "спать, засыпать",
+    "en": "sleep"
+   },
+   "extra": {
+    "ru": "> あかちゃんが よく ねむって います。 [audio](media:7b64ca4cf459d1d0b71d1eed)\n> *akachan ga yoku nemutte imasu*\n> — Малыш крепко спит.",
+    "en": "> あかちゃんが よく ねむって います。 [audio](media:7b64ca4cf459d1d0b71d1eed)\n> *akachan ga yoku nemutte imasu*\n> — The baby is sleeping soundly."
+   }
+  },
+  {
+   "id": "v47-niru",
+   "unit": "v47",
+   "front": "にる [audio](media:b2b0e79a08433acccbd912de)",
+   "hint": "似る · niru",
+   "back": {
+    "ru": "быть похожим",
+    "en": "resemble"
+   },
+   "extra": {
+    "ru": "> {jk|｜娘《むすめ》は｜母《はは》に｜似《に》ています。|むすめは ははに にて います。} [audio](media:b5176137e29fb54592a34c43)\n> *musume wa haha ni nite imasu*\n> — Дочь похожа на маму.",
+    "en": "> {jk|｜娘《むすめ》は｜母《はは》に｜似《に》ています。|むすめは ははに にて います。} [audio](media:b5176137e29fb54592a34c43)\n> *musume wa haha ni nite imasu*\n> — My daughter looks like her mother."
+   }
+  },
+  {
+   "id": "v47-odoroku",
+   "unit": "v47",
+   "front": "おどろく [audio](media:3d98063d6b205b820fef9552)",
+   "hint": "驚く · odoroku",
+   "back": {
+    "ru": "удивляться",
+    "en": "be surprised"
+   },
+   "extra": {
+    "ru": "> {jk|そのニュースに｜驚《おどろ》きました。|その ニュースに おどろきました。} [audio](media:0b141cd8cb413d6359f825f7)\n> *sono nyuusu ni odorokimashita*\n> — Я удивился этой новости.",
+    "en": "> {jk|そのニュースに｜驚《おどろ》きました。|その ニュースに おどろきました。} [audio](media:0b141cd8cb413d6359f825f7)\n> *sono nyuusu ni odorokimashita*\n> — I was surprised by the news."
+   }
+  },
+  {
+   "id": "v47-bikkuri",
+   "unit": "v47",
+   "front": "びっくり [audio](media:f21b98472b552fa5dca1d674)",
+   "hint": "bikkuri",
+   "back": {
+    "ru": "испуг, изумление",
+    "en": "surprise, startle"
+   },
+   "extra": {
+    "ru": "> おおきな おとに びっくり しました。 [audio](media:e80a5d356dd3a80307da1bb4)\n> *ookina oto ni bikkuri shimashita*\n> — Испугался громкого звука.",
+    "en": "> おおきな おとに びっくり しました。 [audio](media:e80a5d356dd3a80307da1bb4)\n> *ookina oto ni bikkuri shimashita*\n> — I was startled by the loud noise."
+   }
+  },
+  {
+   "id": "v47-sawagu",
+   "unit": "v47",
+   "front": "さわぐ [audio](media:c448f1e9780a749089bda248)",
+   "hint": "騒ぐ · sawagu",
+   "back": {
+    "ru": "шуметь",
+    "en": "make noise"
+   },
+   "extra": {
+    "ru": "> よる おそく さわがないで ください。 [audio](media:1a55ab3f85e6ec9e04222394)\n> *yoru osoku sawaganaide kudasai*\n> — Не шумите поздно вечером.",
+    "en": "> よる おそく さわがないで ください。 [audio](media:1a55ab3f85e6ec9e04222394)\n> *yoru osoku sawaganaide kudasai*\n> — Please dont make noise late at night."
+   }
+  },
+  {
+   "id": "v47-kamau",
+   "unit": "v47",
+   "front": "かまう [audio](media:8ae635e51e8f932d9acc19ec)",
+   "hint": "構う · kamau",
+   "back": {
+    "ru": "беспокоиться, быть против",
+    "en": "mind, care"
+   },
+   "extra": {
+    "ru": "> わたしは かまいません。 [audio](media:62e96f2749d28188f58d3724)\n> *watashi wa kamaimasen*\n> — Я не против.",
+    "en": "> わたしは かまいません。 [audio](media:62e96f2749d28188f58d3724)\n> *watashi wa kamaimasen*\n> — I dont mind."
+   }
+  },
+  {
+   "id": "v48-sarada",
+   "unit": "v48",
+   "front": "サラダ [audio](media:9a2985b7e7d5fd27cc40bc76)",
+   "hint": "sarada",
+   "back": {
+    "ru": "салат",
+    "en": "salad"
+   },
+   "extra": {
+    "ru": "> あさは サラダを たべます。 [audio](media:fe00f7d092d2e1e3c6410027)\n> *asa wa sarada o tabemasu*\n> — Утром ем салат.",
+    "en": "> あさは サラダを たべます。 [audio](media:fe00f7d092d2e1e3c6410027)\n> *asa wa sarada o tabemasu*\n> — I eat salad in the morning."
+   }
+  },
+  {
+   "id": "v48-sandoicchi",
+   "unit": "v48",
+   "front": "サンドイッチ [audio](media:b26e673ea1d4014256c16b42)",
+   "hint": "sandoicchi",
+   "back": {
+    "ru": "сэндвич",
+    "en": "sandwich"
+   },
+   "extra": {
+    "ru": "> ひるごはんに サンドイッチを つくりました。 [audio](media:ea59636a25bb7f620309e41c)\n> *hirugohan ni sandoicchi o tsukurimashita*\n> — Сделал сэндвич на обед.",
+    "en": "> ひるごはんに サンドイッチを つくりました。 [audio](media:ea59636a25bb7f620309e41c)\n> *hirugohan ni sandoicchi o tsukurimashita*\n> — I made a sandwich for lunch."
+   }
+  },
+  {
+   "id": "v48-suteeki",
+   "unit": "v48",
+   "front": "ステーキ [audio](media:4bae83a28649a6da0fe0381c)",
+   "hint": "suteeki",
+   "back": {
+    "ru": "стейк",
+    "en": "steak"
+   },
+   "extra": {
+    "ru": "> たんじょうびに ステーキを たべました。 [audio](media:8550ecbc98da6434f19dcb9a)\n> *tanjoubi ni suteeki o tabemashita*\n> — На день рождения ел стейк.",
+    "en": "> たんじょうびに ステーキを たべました。 [audio](media:8550ecbc98da6434f19dcb9a)\n> *tanjoubi ni suteeki o tabemashita*\n> — I had steak on my birthday."
+   }
+  },
+  {
+   "id": "v48-jamu",
+   "unit": "v48",
+   "front": "ジャム [audio](media:0911df73a7ff608030a818f6)",
+   "hint": "jamu",
+   "back": {
+    "ru": "джем",
+    "en": "jam"
+   },
+   "extra": {
+    "ru": "> パンに ジャムを ぬります。 [audio](media:f01280b54155ba350ef227c5)\n> *pan ni jamu o nurimasu*\n> — Мажу хлеб джемом.",
+    "en": "> パンに ジャムを ぬります。 [audio](media:f01280b54155ba350ef227c5)\n> *pan ni jamu o nurimasu*\n> — I spread jam on bread."
+   }
+  },
+  {
+   "id": "v48-miso",
+   "unit": "v48",
+   "front": "みそ [audio](media:89a489d88cab2a9ca370861e)",
+   "hint": "味噌 · miso",
+   "back": {
+    "ru": "мисо",
+    "en": "miso"
+   },
+   "extra": {
+    "ru": "> みそしるを つくりましょう。 [audio](media:259510d0779f0561a1813a7f)\n> *misoshiru o tsukurimashou*\n> — Давайте сварим мисо-суп.",
+    "en": "> みそしるを つくりましょう。 [audio](media:259510d0779f0561a1813a7f)\n> *misoshiru o tsukurimashou*\n> — Lets make miso soup."
+   }
+  },
+  {
+   "id": "v48-budou",
+   "unit": "v48",
+   "front": "ぶどう [audio](media:4c3b9eb862fbb51b9a509a4b)",
+   "hint": "葡萄 · budou",
+   "back": {
+    "ru": "виноград",
+    "en": "grapes"
+   },
+   "extra": {
+    "ru": "> あきは ぶどうが おいしいです。 [audio](media:833cade4e07222fd0f8a18d2)\n> *aki wa budou ga oishii desu*\n> — Осенью виноград вкусный.",
+    "en": "> あきは ぶどうが おいしいです。 [audio](media:833cade4e07222fd0f8a18d2)\n> *aki wa budou ga oishii desu*\n> — Grapes are delicious in autumn."
+   }
+  },
+  {
+   "id": "v48-keeki",
+   "unit": "v48",
+   "front": "ケーキ [audio](media:3cb1c6f5968f1e8e3a56ba4b)",
+   "hint": "keeki",
+   "back": {
+    "ru": "торт, пирожное",
+    "en": "cake"
+   },
+   "extra": {
+    "ru": "> たんじょうびの ケーキを かいました。 [audio](media:68de14a2d1152037393bcd4f)\n> *tanjoubi no keeki o kaimashita*\n> — Купил торт на день рождения.",
+    "en": "> たんじょうびの ケーキを かいました。 [audio](media:68de14a2d1152037393bcd4f)\n> *tanjoubi no keeki o kaimashita*\n> — I bought a birthday cake."
+   }
+  },
+  {
+   "id": "v48-gochisou",
+   "unit": "v48",
+   "front": "ごちそう [audio](media:7a453cacf6f0844db58a9085)",
+   "hint": "ご馳走 · gochisou",
+   "back": {
+    "ru": "угощение",
+    "en": "feast, treat"
+   },
+   "extra": {
+    "ru": "> ごちそうさまでした。 [audio](media:9cdbb7d05e3903e32b485778)\n> *gochisousama deshita*\n> — Спасибо за угощение (после еды).",
+    "en": "> ごちそうさまでした。 [audio](media:9cdbb7d05e3903e32b485778)\n> *gochisousama deshita*\n> — Thank you for the meal."
+   }
+  },
+  {
+   "id": "v48-shokuryouhin",
+   "unit": "v48",
+   "front": "しょくりょうひん [audio](media:943b96ace36c3cf6c2516b06)",
+   "hint": "食料品 · shokuryouhin",
+   "back": {
+    "ru": "продукты",
+    "en": "groceries"
+   },
+   "extra": {
+    "ru": "> しょくりょうひんは ちかに あります。 [audio](media:bfc248af32e4b4609e201cef)\n> *shokuryouhin wa chika ni arimasu*\n> — Продукты на цокольном этаже.",
+    "en": "> しょくりょうひんは ちかに あります。 [audio](media:bfc248af32e4b4609e201cef)\n> *shokuryouhin wa chika ni arimasu*\n> — Groceries are in the basement."
+   }
+  },
+  {
+   "id": "v48-otsuri",
+   "unit": "v48",
+   "front": "おつり [audio](media:8ff1c682fac355d5349136bd)",
+   "hint": "お釣り · otsuri",
+   "back": {
+    "ru": "сдача",
+    "en": "change (money)"
+   },
+   "extra": {
+    "ru": "> おつりを わすれないで ください。 [audio](media:2cface4d0e4b2c220f2d4b73)\n> *otsuri o wasurenaide kudasai*\n> — Не забудьте сдачу.",
+    "en": "> おつりを わすれないで ください。 [audio](media:2cface4d0e4b2c220f2d4b73)\n> *otsuri o wasurenaide kudasai*\n> — Dont forget your change."
+   }
+  },
+  {
+   "id": "v48-baagen",
+   "unit": "v48",
+   "front": "バーゲン [audio](media:200cc6cc1be67a64212eb2df)",
+   "hint": "baagen",
+   "back": {
+    "ru": "распродажа",
+    "en": "sale"
+   },
+   "extra": {
+    "ru": "> デパートで バーゲンを やって います。 [audio](media:8f6954168f7632d7539dfc2f)\n> *depaato de baagen o yatte imasu*\n> — В универмаге распродажа.",
+    "en": "> デパートで バーゲンを やって います。 [audio](media:8f6954168f7632d7539dfc2f)\n> *depaato de baagen o yatte imasu*\n> — Theres a sale at the department store."
+   }
+  },
+  {
+   "id": "v48-reji",
+   "unit": "v48",
+   "front": "レジ [audio](media:764e7f64af1ede9972602fd6)",
+   "hint": "reji",
+   "back": {
+    "ru": "касса",
+    "en": "checkout"
+   },
+   "extra": {
+    "ru": "> レジで おかねを はらって ください。 [audio](media:ef3ac881e1f5a56066b8d1f9)\n> *reji de okane o haratte kudasai*\n> — Оплатите на кассе.",
+    "en": "> レジで おかねを はらって ください。 [audio](media:ef3ac881e1f5a56066b8d1f9)\n> *reji de okane o haratte kudasai*\n> — Please pay at the checkout."
+   }
+  },
+  {
+   "id": "v48-okurimono",
+   "unit": "v48",
+   "front": "おくりもの [audio](media:b3a7f4327eb7b3fa6c39058b)",
+   "hint": "贈り物 · okurimono",
+   "back": {
+    "ru": "подарок",
+    "en": "gift"
+   },
+   "extra": {
+    "ru": "> ははの ひの おくりものを えらびました。 [audio](media:21c57a88fd70cab1cf510f33)\n> *haha no hi no okurimono o erabimashita*\n> — Выбрал подарок на День матери.",
+    "en": "> ははの ひの おくりものを えらびました。 [audio](media:21c57a88fd70cab1cf510f33)\n> *haha no hi no okurimono o erabimashita*\n> — I chose a gift for Mothers Day."
+   }
+  },
+  {
+   "id": "v48-akusesarii",
+   "unit": "v48",
+   "front": "アクセサリー [audio](media:aa9e2d23626a97ddf409e129)",
+   "hint": "akusesarii",
+   "back": {
+    "ru": "украшения",
+    "en": "accessories"
+   },
+   "extra": {
+    "ru": "> かのじょは アクセサリーが すきです。 [audio](media:d5d1c39b646a1fc1d03ce2c6)\n> *kanojo wa akusesarii ga suki desu*\n> — Она любит украшения.",
+    "en": "> かのじょは アクセサリーが すきです。 [audio](media:d5d1c39b646a1fc1d03ce2c6)\n> *kanojo wa akusesarii ga suki desu*\n> — She likes accessories."
+   }
+  },
+  {
+   "id": "v48-suutsukeesu",
+   "unit": "v48",
+   "front": "スーツケース [audio](media:4adc58c706439118aa02f81b)",
+   "hint": "suutsukeesu",
+   "back": {
+    "ru": "чемодан",
+    "en": "suitcase"
+   },
+   "extra": {
+    "ru": "> スーツケースに ふくを いれました。 [audio](media:36d12cef5614312319b172cc)\n> *suutsukeesu ni fuku o iremashita*\n> — Сложил одежду в чемодан.",
+    "en": "> スーツケースに ふくを いれました。 [audio](media:36d12cef5614312319b172cc)\n> *suutsukeesu ni fuku o iremashita*\n> — I packed clothes into my suitcase."
+   }
+  },
+  {
+   "id": "v48-suutsu",
+   "unit": "v48",
+   "front": "スーツ [audio](media:840af20b3160fdea2f656178)",
+   "hint": "suutsu",
+   "back": {
+    "ru": "костюм",
+    "en": "suit"
+   },
+   "extra": {
+    "ru": "> めんせつに スーツで いきます。 [audio](media:60a1c57b32c022ffa50f6101)\n> *mensetsu ni suutsu de ikimasu*\n> — На собеседование иду в костюме.",
+    "en": "> めんせつに スーツで いきます。 [audio](media:60a1c57b32c022ffa50f6101)\n> *mensetsu ni suutsu de ikimasu*\n> — Im wearing a suit to the interview."
+   }
+  },
+  {
+   "id": "v48-sandaru",
+   "unit": "v48",
+   "front": "サンダル [audio](media:72caecbec87a32732a7dd174)",
+   "hint": "sandaru",
+   "back": {
+    "ru": "сандалии",
+    "en": "sandals"
+   },
+   "extra": {
+    "ru": "> うみへ サンダルで いきました。 [audio](media:11ec688c7c0b7968442b8bcd)\n> *umi e sandaru de ikimashita*\n> — Пошёл на море в сандалиях.",
+    "en": "> うみへ サンダルで いきました。 [audio](media:11ec688c7c0b7968442b8bcd)\n> *umi e sandaru de ikimashita*\n> — I went to the beach in sandals."
+   }
+  },
+  {
+   "id": "v48-odori",
+   "unit": "v48",
+   "front": "おどり [audio](media:1c3a0de53882459d0553b75b)",
+   "hint": "踊り · odori",
+   "back": {
+    "ru": "танец",
+    "en": "dance"
+   },
+   "extra": {
+    "ru": "> にほんの おどりを ならいたいです。 [audio](media:2e939e7d3490e3358466abc5)\n> *nihon no odori o naraitai desu*\n> — Хочу научиться японскому танцу.",
+    "en": "> にほんの おどりを ならいたいです。 [audio](media:2e939e7d3490e3358466abc5)\n> *nihon no odori o naraitai desu*\n> — I want to learn Japanese dance."
+   }
+  },
+  {
+   "id": "v48-odoru",
+   "unit": "v48",
+   "front": "おどる [audio](media:6bafa55e6bb564d13eafc3cc)",
+   "hint": "踊る · odoru",
+   "back": {
+    "ru": "танцевать",
+    "en": "dance"
+   },
+   "extra": {
+    "ru": "> パーティーで おどりました。 [audio](media:53a2cbfa80695638af3d74c1)\n> *paatii de odorimashita*\n> — Танцевал на вечеринке.",
+    "en": "> パーティーで おどりました。 [audio](media:53a2cbfa80695638af3d74c1)\n> *paatii de odorimashita*\n> — I danced at the party."
+   }
+  },
+  {
+   "id": "v48-suiei",
+   "unit": "v48",
+   "front": "すいえい [audio](media:39c133b683b283f6ea5f11eb)",
+   "hint": "水泳 · suiei",
+   "back": {
+    "ru": "плавание",
+    "en": "swimming"
+   },
+   "extra": {
+    "ru": "> しゅみは すいえいです。 [audio](media:3c7e57470270db7373c6a4bd)\n> *shumi wa suiei desu*\n> — Моё хобби — плавание.",
+    "en": "> しゅみは すいえいです。 [audio](media:3c7e57470270db7373c6a4bd)\n> *shumi wa suiei desu*\n> — My hobby is swimming."
+   }
+  },
+  {
+   "id": "v48-juudou",
+   "unit": "v48",
+   "front": "じゅうどう [audio](media:58f8359cabdf0d6c37ec3bb1)",
+   "hint": "柔道 · juudou",
+   "back": {
+    "ru": "дзюдо",
+    "en": "judo"
+   },
+   "extra": {
+    "ru": "> こどもの ころ じゅうどうを ならいました。 [audio](media:2df551ce002e7ecf51163c35)\n> *kodomo no koro juudou o naraimashita*\n> — В детстве занимался дзюдо.",
+    "en": "> こどもの ころ じゅうどうを ならいました。 [audio](media:2df551ce002e7ecf51163c35)\n> *kodomo no koro juudou o naraimashita*\n> — I learned judo as a child."
+   }
+  },
+  {
+   "id": "v48-tsuru",
+   "unit": "v48",
+   "front": "つる [audio](media:a592abdbe13f57dbfbd87254)",
+   "hint": "釣る · tsuru",
+   "back": {
+    "ru": "ловить (рыбу)",
+    "en": "fish, catch"
+   },
+   "extra": {
+    "ru": "> かわで さかなを つりました。 [audio](media:28d180ce1e2637ed006e2138)\n> *kawa de sakana o tsurimashita*\n> — Наловил рыбы в реке.",
+    "en": "> かわで さかなを つりました。 [audio](media:28d180ce1e2637ed006e2138)\n> *kawa de sakana o tsurimashita*\n> — I caught fish in the river."
+   }
+  },
+  {
+   "id": "v48-hanami",
+   "unit": "v48",
+   "front": "はなみ [audio](media:dac4f7e72af41a54d4e669cb)",
+   "hint": "花見 · hanami",
+   "back": {
+    "ru": "любование сакурой",
+    "en": "cherry-blossom viewing"
+   },
+   "extra": {
+    "ru": "> こうえんで はなみを しました。 [audio](media:ec069cd630a81118fa16a9fe)\n> *kouen de hanami o shimashita*\n> — Любовались сакурой в парке.",
+    "en": "> こうえんで はなみを しました。 [audio](media:ec069cd630a81118fa16a9fe)\n> *kouen de hanami o shimashita*\n> — We viewed the cherry blossoms in the park."
+   }
+  },
+  {
+   "id": "v48-bangumi",
+   "unit": "v48",
+   "front": "ばんぐみ [audio](media:a3340c16f8b469f6bf827e19)",
+   "hint": "番組 · bangumi",
+   "back": {
+    "ru": "телепрограмма",
+    "en": "TV programme"
+   },
+   "extra": {
+    "ru": "> すきな ばんぐみは なんですか。 [audio](media:94bfa7fb72a4767a0d75c02f)\n> *sukina bangumi wa nan desu ka*\n> — Какая у вас любимая передача?",
+    "en": "> すきな ばんぐみは なんですか。 [audio](media:94bfa7fb72a4767a0d75c02f)\n> *sukina bangumi wa nan desu ka*\n> — Whats your favourite programme?"
+   }
+  },
+  {
+   "id": "v49-eda",
+   "unit": "v49",
+   "front": "えだ [audio](media:103b6a913d17982dad826749)",
+   "hint": "枝 · eda",
+   "back": {
+    "ru": "ветка",
+    "en": "branch"
+   },
+   "extra": {
+    "ru": "> さくらの えだに はなが さいて います。 [audio](media:7c268c04bccf54da7dab7aae)\n> *sakura no eda ni hana ga saite imasu*\n> — На ветке сакуры распустились цветы.",
+    "en": "> さくらの えだに はなが さいて います。 [audio](media:7c268c04bccf54da7dab7aae)\n> *sakura no eda ni hana ga saite imasu*\n> — Blossoms are out on the cherry branch."
+   }
+  },
+  {
+   "id": "v49-kotori",
+   "unit": "v49",
+   "front": "ことり [audio](media:4f1cc6b1f04398debad8a0c4)",
+   "hint": "小鳥 · kotori",
+   "back": {
+    "ru": "птичка",
+    "en": "little bird"
+   },
+   "extra": {
+    "ru": "> まど の そとで ことりが ないて います。 [audio](media:7b612a22e3d24bfefce8a4ca)\n> *mado no soto de kotori ga naite imasu*\n> — За окном поёт птичка.",
+    "en": "> まど の そとで ことりが ないて います。 [audio](media:7b612a22e3d24bfefce8a4ca)\n> *mado no soto de kotori ga naite imasu*\n> — A little bird is singing outside the window."
+   }
+  },
+  {
+   "id": "v49-mushi",
+   "unit": "v49",
+   "front": "むし [audio](media:fdcb6b7814189cfea11852a8)",
+   "hint": "虫 · mushi",
+   "back": {
+    "ru": "насекомое",
+    "en": "insect"
+   },
+   "extra": {
+    "ru": "> なつは むしが おおいです。 [audio](media:51951ab37ab912f4131ab30e)\n> *natsu wa mushi ga ooi desu*\n> — Летом много насекомых.",
+    "en": "> なつは むしが おおいです。 [audio](media:51951ab37ab912f4131ab30e)\n> *natsu wa mushi ga ooi desu*\n> — There are lots of insects in summer."
+   }
+  },
+  {
+   "id": "v49-ueru",
+   "unit": "v49",
+   "front": "うえる [audio](media:60e2d4efa64594f156e53d95)",
+   "hint": "植える · ueru",
+   "back": {
+    "ru": "сажать (растения)",
+    "en": "plant"
+   },
+   "extra": {
+    "ru": "> にわに きを うえました。 [audio](media:f10b8b66eb8578d6d73078f8)\n> *niwa ni ki o uemashita*\n> — Посадил дерево в саду.",
+    "en": "> にわに きを うえました。 [audio](media:f10b8b66eb8578d6d73078f8)\n> *niwa ni ki o uemashita*\n> — I planted a tree in the garden."
+   }
+  },
+  {
+   "id": "v49-sodateru",
+   "unit": "v49",
+   "front": "そだてる [audio](media:f56d9fae42eba875cf9489f1)",
+   "hint": "育てる · sodateru",
+   "back": {
+    "ru": "растить, выращивать",
+    "en": "raise, grow"
+   },
+   "extra": {
+    "ru": "> ベランダで やさいを そだてて います。 [audio](media:153def5846e13b416ce37143)\n> *beranda de yasai o sodatete imasu*\n> — Выращиваю овощи на балконе.",
+    "en": "> ベランダで やさいを そだてて います。 [audio](media:153def5846e13b416ce37143)\n> *beranda de yasai o sodatete imasu*\n> — I grow vegetables on the balcony."
+   }
+  },
+  {
+   "id": "v49-ude",
+   "unit": "v49",
+   "front": "うで [audio](media:75fab7140155d8718e10144c)",
+   "hint": "腕 · ude",
+   "back": {
+    "ru": "рука (от плеча до кисти)",
+    "en": "arm"
+   },
+   "extra": {
+    "ru": "> うでが いたいです。 [audio](media:89ef447afe85905c6c1fd367)\n> *ude ga itai desu*\n> — Болит рука.",
+    "en": "> うでが いたいです。 [audio](media:89ef447afe85905c6c1fd367)\n> *ude ga itai desu*\n> — My arm hurts."
+   }
+  },
+  {
+   "id": "v49-tsume",
+   "unit": "v49",
+   "front": "つめ [audio](media:22ae4f81ea733c53749fd905)",
+   "hint": "爪 · tsume",
+   "back": {
+    "ru": "ноготь",
+    "en": "nail"
+   },
+   "extra": {
+    "ru": "> つめを きりました。 [audio](media:2d260fe0c3dd75aec0bdad56)\n> *tsume o kirimashita*\n> — Подстриг ногти.",
+    "en": "> つめを きりました。 [audio](media:2d260fe0c3dd75aec0bdad56)\n> *tsume o kirimashita*\n> — I cut my nails."
+   }
+  },
+  {
+   "id": "v49-nyuuin",
+   "unit": "v49",
+   "front": "にゅういん [audio](media:e31f7203bec3b97315c57707)",
+   "hint": "入院 · nyuuin",
+   "back": {
+    "ru": "госпитализация",
+    "en": "hospitalisation"
+   },
+   "extra": {
+    "ru": "> そふは にゅういん して います。 [audio](media:4d0178adcaac747ece6f7885)\n> *sofu wa nyuuin shite imasu*\n> — Дедушка в больнице.",
+    "en": "> そふは にゅういん して います。 [audio](media:4d0178adcaac747ece6f7885)\n> *sofu wa nyuuin shite imasu*\n> — My grandfather is in hospital."
+   }
+  },
+  {
+   "id": "v49-hieru",
+   "unit": "v49",
+   "front": "ひえる [audio](media:27272336d8f30facd4ddc5f7)",
+   "hint": "冷える · hieru",
+   "back": {
+    "ru": "остывать, охлаждаться",
+    "en": "get cold"
+   },
+   "extra": {
+    "ru": "> ビールが よく ひえて います。 [audio](media:a9050ab2dfef57687b9cb914)\n> *biiru ga yoku hiete imasu*\n> — Пиво хорошо охладилось.",
+    "en": "> ビールが よく ひえて います。 [audio](media:a9050ab2dfef57687b9cb914)\n> *biiru ga yoku hiete imasu*\n> — The beer is nicely chilled."
+   }
+  },
+  {
+   "id": "v49-kawaku",
+   "unit": "v49",
+   "front": "かわく [audio](media:6cf8f50da20938b46f78b8ca)",
+   "hint": "乾く · kawaku",
+   "back": {
+    "ru": "сохнуть",
+    "en": "dry"
+   },
+   "extra": {
+    "ru": "> せんたくものが かわきました。 [audio](media:3a31be923b3f42287d66a787)\n> *sentakumono ga kawakimashita*\n> — Бельё высохло.",
+    "en": "> せんたくものが かわきました。 [audio](media:3a31be923b3f42287d66a787)\n> *sentakumono ga kawakimashita*\n> — The laundry is dry."
+   }
+  },
+  {
+   "id": "v49-yamu",
+   "unit": "v49",
+   "front": "やむ [audio](media:df524f697e52663f7095760f)",
+   "hint": "止む · yamu",
+   "back": {
+    "ru": "прекращаться (о дожде)",
+    "en": "stop (rain)"
+   },
+   "extra": {
+    "ru": "> あめが やみました。 [audio](media:ddeb606efd2d0bb6cae96544)\n> *ame ga yamimashita*\n> — Дождь прекратился.",
+    "en": "> あめが やみました。 [audio](media:ddeb606efd2d0bb6cae96544)\n> *ame ga yamimashita*\n> — The rain stopped."
+   }
+  },
+  {
+   "id": "v49-yureru",
+   "unit": "v49",
+   "front": "ゆれる [audio](media:9f55a58c5d1bba4c4ee4878f)",
+   "hint": "揺れる · yureru",
+   "back": {
+    "ru": "качаться, трястись",
+    "en": "shake, sway"
+   },
+   "extra": {
+    "ru": "> じしんで いえが ゆれました。 [audio](media:461d1beabb51a4053bea4471)\n> *jishin de ie ga yuremashita*\n> — От землетрясения дом трясло.",
+    "en": "> じしんで いえが ゆれました。 [audio](media:461d1beabb51a4053bea4471)\n> *jishin de ie ga yuremashita*\n> — The house shook in the earthquake."
+   }
+  },
+  {
+   "id": "v49-wakasu",
+   "unit": "v49",
+   "front": "わかす [audio](media:51e0ecfa449b6d07ee4c1991)",
+   "hint": "沸かす · wakasu",
+   "back": {
+    "ru": "кипятить",
+    "en": "boil"
+   },
+   "extra": {
+    "ru": "> おゆを わかして ください。 [audio](media:ce0b4b806c88e5ff5e56df72)\n> *oyu o wakashite kudasai*\n> — Вскипятите воду, пожалуйста.",
+    "en": "> おゆを わかして ください。 [audio](media:ce0b4b806c88e5ff5e56df72)\n> *oyu o wakashite kudasai*\n> — Please boil some water."
+   }
+  },
+  {
+   "id": "v49-waku",
+   "unit": "v49",
+   "front": "わく [audio](media:cc4018520420ad2e29ec48e0)",
+   "hint": "沸く · waku",
+   "back": {
+    "ru": "закипать",
+    "en": "come to a boil"
+   },
+   "extra": {
+    "ru": "> おゆが わきました。 [audio](media:65a69141913b5b0cfaed3518)\n> *oyu ga wakimashita*\n> — Вода закипела.",
+    "en": "> おゆが わきました。 [audio](media:65a69141913b5b0cfaed3518)\n> *oyu ga wakimashita*\n> — The water has boiled."
+   }
+  },
+  {
+   "id": "v49-yakeru",
+   "unit": "v49",
+   "front": "やける [audio](media:a696e91ae7f4b1815bed4f87)",
+   "hint": "焼ける · yakeru",
+   "back": {
+    "ru": "печься, загорать",
+    "en": "be baked, burn"
+   },
+   "extra": {
+    "ru": "> パンが やけました。 [audio](media:f7fe2035b077ed1ad7562633)\n> *pan ga yakemashita*\n> — Хлеб испёкся.",
+    "en": "> パンが やけました。 [audio](media:f7fe2035b077ed1ad7562633)\n> *pan ga yakemashita*\n> — The bread is baked."
+   }
+  },
+  {
+   "id": "v49-hikoujou",
+   "unit": "v49",
+   "front": "ひこうじょう [audio](media:780a0103d3727a321d2ff7f8)",
+   "hint": "飛行場 · hikoujou",
+   "back": {
+    "ru": "аэродром",
+    "en": "airfield"
+   },
+   "extra": {
+    "ru": "> ひこうじょうまで バスで いきます。 [audio](media:91c905d2eef42d4d8d25989c)\n> *hikoujou made basu de ikimasu*\n> — До аэродрома еду на автобусе.",
+    "en": "> ひこうじょうまで バスで いきます。 [audio](media:91c905d2eef42d4d8d25989c)\n> *hikoujou made basu de ikimasu*\n> — I take a bus to the airfield."
+   }
+  },
+  {
+   "id": "v49-suberu",
+   "unit": "v49",
+   "front": "すべる [audio](media:0558fe449238212755480a1b)",
+   "hint": "滑る · suberu",
+   "back": {
+    "ru": "скользить",
+    "en": "slip, slide"
+   },
+   "extra": {
+    "ru": "> ゆきの みちは すべります。 [audio](media:c70ad14996f715a43592c088)\n> *yuki no michi wa suberimasu*\n> — На снежной дороге скользко.",
+    "en": "> ゆきの みちは すべります。 [audio](media:c70ad14996f715a43592c088)\n> *yuki no michi wa suberimasu*\n> — Snowy roads are slippery."
+   }
+  },
+  {
+   "id": "v49-hirou",
+   "unit": "v49",
+   "front": "ひろう [audio](media:87d84d0ad5c86047cb1781d5)",
+   "hint": "拾う · hirou",
+   "back": {
+    "ru": "подбирать",
+    "en": "pick up"
+   },
+   "extra": {
+    "ru": "> みちで さいふを ひろいました。 [audio](media:027f33469eacea9f9fb27710)\n> *michi de saifu o hiroimashita*\n> — Подобрал на улице кошелёк.",
+    "en": "> みちで さいふを ひろいました。 [audio](media:027f33469eacea9f9fb27710)\n> *michi de saifu o hiroimashita*\n> — I picked up a wallet in the street."
+   }
+  },
+  {
+   "id": "v49-jikan2",
+   "unit": "v49",
+   "front": "ばあい [audio](media:31bb759595647377df23c735)",
+   "hint": "場合 · baai",
+   "back": {
+    "ru": "случай",
+    "en": "case, situation"
+   },
+   "extra": {
+    "ru": "> あめの ばあいは ちゅうしです。 [audio](media:04371cd04b98c96d2eb09642)\n> *ame no baai wa chuushi desu*\n> — В случае дождя — отмена.",
+    "en": "> あめの ばあいは ちゅうしです。 [audio](media:04371cd04b98c96d2eb09642)\n> *ame no baai wa chuushi desu*\n> — In case of rain, its cancelled."
+   }
+  },
+  {
+   "id": "v49-basho",
+   "unit": "v49",
+   "front": "ばしょ [audio](media:98b78edd968930dffe0ea7dc)",
+   "hint": "場所 · basho",
+   "back": {
+    "ru": "место",
+    "en": "place"
+   },
+   "extra": {
+    "ru": "> あつまる ばしょは どこですか。 [audio](media:7904a9128b573e753b36b92f)\n> *atsumaru basho wa doko desu ka*\n> — Где место сбора?",
+    "en": "> あつまる ばしょは どこですか。 [audio](media:7904a9128b573e753b36b92f)\n> *atsumaru basho wa doko desu ka*\n> — Where is the meeting place?"
+   }
+  },
+  {
+   "id": "v49-tsugou",
+   "unit": "v49",
+   "front": "つごう [audio](media:38d0a826a6a9b0a1962a7c71)",
+   "hint": "都合 · tsugou",
+   "back": {
+    "ru": "удобство, обстоятельства",
+    "en": "convenience"
+   },
+   "extra": {
+    "ru": "> あしたの つごうは どうですか。 [audio](media:dac55eca8c03834fed017ac0)\n> *ashita no tsugou wa dou desu ka*\n> — Как вам завтра удобно?",
+    "en": "> あしたの つごうは どうですか。 [audio](media:dac55eca8c03834fed017ac0)\n> *ashita no tsugou wa dou desu ka*\n> — Does tomorrow suit you?"
+   }
+  },
+  {
+   "id": "v49-wake",
+   "unit": "v49",
+   "front": "わけ [audio](media:61bf57ffd295ce178968acb4)",
+   "hint": "訳 · wake",
+   "back": {
+    "ru": "причина, смысл",
+    "en": "reason, meaning"
+   },
+   "extra": {
+    "ru": "> おくれた わけを はなして ください。 [audio](media:a5a7713c95ce657005fec67e)\n> *okureta wake o hanashite kudasai*\n> — Расскажите, почему опоздали.",
+    "en": "> おくれた わけを はなして ください。 [audio](media:a5a7713c95ce657005fec67e)\n> *okureta wake o hanashite kudasai*\n> — Tell me why you were late."
+   }
+  },
+  {
+   "id": "v49-wariai",
+   "unit": "v49",
+   "front": "わりあい [audio](media:de113903e5b5851a2778405d)",
+   "hint": "割合 · wariai",
+   "back": {
+    "ru": "доля; сравнительно",
+    "en": "ratio; relatively"
+   },
+   "extra": {
+    "ru": "> きょうは わりあい あたたかいです。 [audio](media:7c7fbb5ff7842dd4a480937e)\n> *kyou wa wariai atatakai desu*\n> — Сегодня сравнительно тепло.",
+    "en": "> きょうは わりあい あたたかいです。 [audio](media:7c7fbb5ff7842dd4a480937e)\n> *kyou wa wariai atatakai desu*\n> — Its relatively warm today."
+   }
+  },
+  {
+   "id": "v50-dakara",
+   "unit": "v50",
+   "front": "だから [audio](media:4a2559a9c7f81e2a2f733369)",
+   "hint": "dakara",
+   "back": {
+    "ru": "поэтому",
+    "en": "so, therefore"
+   },
+   "extra": {
+    "ru": "> あめだ。だから いえに いる。 [audio](media:6cc7e5a67f4ab993fadb09c0)\n> *ame da dakara ie ni iru*\n> — Дождь. Поэтому сижу дома.",
+    "en": "> あめだ。だから いえに いる。 [audio](media:6cc7e5a67f4ab993fadb09c0)\n> *ame da dakara ie ni iru*\n> — Its raining. So Im staying in."
+   }
+  },
+  {
+   "id": "v50-sorede",
+   "unit": "v50",
+   "front": "それで [audio](media:629339f0f9b6b5ccdd418c60)",
+   "hint": "sorede",
+   "back": {
+    "ru": "и поэтому, и вот",
+    "en": "and so"
+   },
+   "extra": {
+    "ru": "> ねつが でました。それで やすみました。 [audio](media:b3a48d6024cba0432a9c2840)\n> *netsu ga demashita sorede yasumimashita*\n> — Поднялась температура, и я взял выходной.",
+    "en": "> ねつが でました。それで やすみました。 [audio](media:b3a48d6024cba0432a9c2840)\n> *netsu ga demashita sorede yasumimashita*\n> — I had a fever, so I took the day off."
+   }
+  },
+  {
+   "id": "v50-soreni",
+   "unit": "v50",
+   "front": "それに [audio](media:33116ca9d1fcd5e64488ccad)",
+   "hint": "soreni",
+   "back": {
+    "ru": "к тому же",
+    "en": "besides"
+   },
+   "extra": {
+    "ru": "> やすいです。それに おいしいです。 [audio](media:c55f6dcad63af5ece4e3bcd1)\n> *yasui desu soreni oishii desu*\n> — Дёшево. К тому же вкусно.",
+    "en": "> やすいです。それに おいしいです。 [audio](media:c55f6dcad63af5ece4e3bcd1)\n> *yasui desu soreni oishii desu*\n> — Its cheap. And its tasty too."
+   }
+  },
+  {
+   "id": "v50-suruto",
+   "unit": "v50",
+   "front": "すると [audio](media:6691815fd8281306092e9955)",
+   "hint": "suruto",
+   "back": {
+    "ru": "и тогда",
+    "en": "and then"
+   },
+   "extra": {
+    "ru": "> ボタンを おしました。すると ドアが あきました。 [audio](media:6129922b0148873a440ed3d3)\n> *botan o oshimashita suruto doa ga akimashita*\n> — Нажал кнопку — и дверь открылась.",
+    "en": "> ボタンを おしました。すると ドアが あきました。 [audio](media:6129922b0148873a440ed3d3)\n> *botan o oshimashita suruto doa ga akimashita*\n> — I pressed the button, and the door opened."
+   }
+  },
+  {
+   "id": "v50-keredo",
+   "unit": "v50",
+   "front": "けれど [audio](media:f7eadfb494123c7619274b9e)",
+   "hint": "keredo",
+   "back": {
+    "ru": "но, хотя",
+    "en": "but, although"
+   },
+   "extra": {
+    "ru": "> たかいけれど かいます。 [audio](media:be728db24ea359372f1eacaf)\n> *takai keredo kaimasu*\n> — Дорого, но куплю.",
+    "en": "> たかいけれど かいます。 [audio](media:be728db24ea359372f1eacaf)\n> *takai keredo kaimasu*\n> — Its expensive, but Ill buy it."
+   }
+  },
+  {
+   "id": "v50-mochiron",
+   "unit": "v50",
+   "front": "もちろん [audio](media:1ce1bc990ecc349a9942584f)",
+   "hint": "mochiron",
+   "back": {
+    "ru": "конечно",
+    "en": "of course"
+   },
+   "extra": {
+    "ru": "> もちろん てつだいます。 [audio](media:08ddde32196d479f2bce50e3)\n> *mochiron tetsudaimasu*\n> — Конечно, помогу.",
+    "en": "> もちろん てつだいます。 [audio](media:08ddde32196d479f2bce50e3)\n> *mochiron tetsudaimasu*\n> — Of course Ill help."
+   }
+  },
+  {
+   "id": "v50-zehi",
+   "unit": "v50",
+   "front": "ぜひ [audio](media:be8117024a8c049139a6201c)",
+   "hint": "是非 · zehi",
+   "back": {
+    "ru": "обязательно",
+    "en": "by all means"
+   },
+   "extra": {
+    "ru": "> ぜひ あそびに きて ください。 [audio](media:d2307eb46b423c20755c142c)\n> *zehi asobi ni kite kudasai*\n> — Обязательно приходите в гости.",
+    "en": "> ぜひ あそびに きて ください。 [audio](media:d2307eb46b423c20755c142c)\n> *zehi asobi ni kite kudasai*\n> — Please do come and visit."
+   }
+  },
+  {
+   "id": "v50-kesshite",
+   "unit": "v50",
+   "front": "けっして [audio](media:ae94924c31defae8f6a2e836)",
+   "hint": "決して · kesshite",
+   "back": {
+    "ru": "ни в коем случае (+ отриц.)",
+    "en": "never (+ negative)"
+   },
+   "extra": {
+    "ru": "> けっして わすれません。 [audio](media:5953fbf7d7de2dc6eee3f9e1)\n> *kesshite wasuremasen*\n> — Никогда не забуду.",
+    "en": "> けっして わすれません。 [audio](media:5953fbf7d7de2dc6eee3f9e1)\n> *kesshite wasuremasen*\n> — I will never forget."
+   }
+  },
+  {
+   "id": "v50-chittomo",
+   "unit": "v50",
+   "front": "ちっとも [audio](media:644757e1fd74845228979a38)",
+   "hint": "chittomo",
+   "back": {
+    "ru": "нисколько (+ отриц.)",
+    "en": "not at all"
+   },
+   "extra": {
+    "ru": "> ちっとも わかりません。 [audio](media:0320b4e5660aa4b2b06ab770)\n> *chittomo wakarimasen*\n> — Совсем ничего не понимаю.",
+    "en": "> ちっとも わかりません。 [audio](media:0320b4e5660aa4b2b06ab770)\n> *chittomo wakarimasen*\n> — I dont understand at all."
+   }
+  },
+  {
+   "id": "v50-nakanaka",
+   "unit": "v50",
+   "front": "なかなか [audio](media:c656dc558f4a0fdfa45ba233)",
+   "hint": "nakanaka",
+   "back": {
+    "ru": "довольно; никак (+ отриц.)",
+    "en": "quite; not easily"
+   },
+   "extra": {
+    "ru": "> バスが なかなか きません。 [audio](media:be2c98e2213a561432ab1503)\n> *basu ga nakanaka kimasen*\n> — Автобус всё никак не приходит.",
+    "en": "> バスが なかなか きません。 [audio](media:be2c98e2213a561432ab1503)\n> *basu ga nakanaka kimasen*\n> — The bus just wont come."
+   }
+  },
+  {
+   "id": "v50-naruhodo",
+   "unit": "v50",
+   "front": "なるほど [audio](media:c389e082adefaa8094f5c5c9)",
+   "hint": "naruhodo",
+   "back": {
+    "ru": "вот оно что, понятно",
+    "en": "I see"
+   },
+   "extra": {
+    "ru": "> なるほど、よく わかりました。 [audio](media:1fc0193f83ab1b5dd959a9db)\n> *naruhodo yoku wakarimashita*\n> — Вот как, теперь понятно.",
+    "en": "> なるほど、よく わかりました。 [audio](media:1fc0193f83ab1b5dd959a9db)\n> *naruhodo yoku wakarimashita*\n> — I see, that makes sense."
+   }
+  },
+  {
+   "id": "v50-narubeku",
+   "unit": "v50",
+   "front": "なるべく [audio](media:05f0db25ed01a27346603ba3)",
+   "hint": "narubeku",
+   "back": {
+    "ru": "по возможности",
+    "en": "as much as possible"
+   },
+   "extra": {
+    "ru": "> なるべく はやく きて ください。 [audio](media:87ee1f0cadf1df25b9c8ff95)\n> *narubeku hayaku kite kudasai*\n> — Приходите как можно скорее.",
+    "en": "> なるべく はやく きて ください。 [audio](media:87ee1f0cadf1df25b9c8ff95)\n> *narubeku hayaku kite kudasai*\n> — Please come as soon as you can."
+   }
+  },
+  {
+   "id": "v50-dekirudake",
+   "unit": "v50",
+   "front": "できるだけ [audio](media:49b0708f6973fda350263e41)",
+   "hint": "dekirudake",
+   "back": {
+    "ru": "насколько возможно",
+    "en": "as far as possible"
+   },
+   "extra": {
+    "ru": "> できるだけ まいにち べんきょう します。 [audio](media:94233f269c452933e6a7dcb3)\n> *dekirudake mainichi benkyou shimasu*\n> — Стараюсь заниматься каждый день.",
+    "en": "> できるだけ まいにち べんきょう します。 [audio](media:94233f269c452933e6a7dcb3)\n> *dekirudake mainichi benkyou shimasu*\n> — I study every day as much as I can."
+   }
+  },
+  {
+   "id": "v50-sorosoro",
+   "unit": "v50",
+   "front": "そろそろ [audio](media:05fad6491f03359b3e3a46fa)",
+   "hint": "sorosoro",
+   "back": {
+    "ru": "пора уже",
+    "en": "its about time"
+   },
+   "extra": {
+    "ru": "> そろそろ かえりましょう。 [audio](media:f564b2ec400e6e8e49fe727d)\n> *sorosoro kaerimashou*\n> — Пора уже домой.",
+    "en": "> そろそろ かえりましょう。 [audio](media:f564b2ec400e6e8e49fe727d)\n> *sorosoro kaerimashou*\n> — Its about time we went home."
+   }
+  },
+  {
+   "id": "v50-tamani",
+   "unit": "v50",
+   "front": "たまに [audio](media:3ed5932eacf16931cd52f593)",
+   "hint": "tamani",
+   "back": {
+    "ru": "изредка",
+    "en": "occasionally"
+   },
+   "extra": {
+    "ru": "> たまに えいがを みます。 [audio](media:b4c522d2c317d01edfdf2f4e)\n> *tamani eiga o mimasu*\n> — Изредка смотрю фильмы.",
+    "en": "> たまに えいがを みます。 [audio](media:b4c522d2c317d01edfdf2f4e)\n> *tamani eiga o mimasu*\n> — I occasionally watch films."
+   }
+  },
+  {
+   "id": "v50-taitei",
+   "unit": "v50",
+   "front": "たいてい [audio](media:a9bf74926bcaab10e8584c86)",
+   "hint": "大抵 · taitei",
+   "back": {
+    "ru": "обычно, в основном",
+    "en": "usually"
+   },
+   "extra": {
+    "ru": "> にちようびは たいてい いえに います。 [audio](media:8c7b24affc4b2cb8ebc71a49)\n> *nichiyoubi wa taitei ie ni imasu*\n> — По воскресеньям обычно дома.",
+    "en": "> にちようびは たいてい いえに います。 [audio](media:8c7b24affc4b2cb8ebc71a49)\n> *nichiyoubi wa taitei ie ni imasu*\n> — Im usually home on Sundays."
+   }
+  },
+  {
+   "id": "v50-daibu",
+   "unit": "v50",
+   "front": "だいぶ [audio](media:06ec55da4e75a3430e5a2ea1)",
+   "hint": "大分 · daibu",
+   "back": {
+    "ru": "значительно",
+    "en": "considerably"
+   },
+   "extra": {
+    "ru": "> だいぶ あたたかく なりました。 [audio](media:62c250920e6347ab6b139e5e)\n> *daibu atatakaku narimashita*\n> — Стало заметно теплее.",
+    "en": "> だいぶ あたたかく なりました。 [audio](media:62c250920e6347ab6b139e5e)\n> *daibu atatakaku narimashita*\n> — Its got a lot warmer."
+   }
+  },
+  {
+   "id": "v50-zuibun",
+   "unit": "v50",
+   "front": "ずいぶん [audio](media:5195b60eaf47b40b2cc8ddf1)",
+   "hint": "随分 · zuibun",
+   "back": {
+    "ru": "очень, весьма",
+    "en": "very, quite"
+   },
+   "extra": {
+    "ru": "> ずいぶん じょうずに なりましたね。 [audio](media:0b3f8977ead05fb041feaf21)\n> *zuibun jouzu ni narimashita ne*\n> — Вы здорово научились!",
+    "en": "> ずいぶん じょうずに なりましたね。 [audio](media:0b3f8977ead05fb041feaf21)\n> *zuibun jouzu ni narimashita ne*\n> — Youve got really good!"
+   }
+  },
+  {
+   "id": "v50-sukkari",
+   "unit": "v50",
+   "front": "すっかり [audio](media:5697d91459aadd0d91872bdf)",
+   "hint": "sukkari",
+   "back": {
+    "ru": "полностью",
+    "en": "completely"
+   },
+   "extra": {
+    "ru": "> すっかり わすれて いました。 [audio](media:05bd3482237972ea7400a5bc)\n> *sukkari wasurete imashita*\n> — Совсем забыл.",
+    "en": "> すっかり わすれて いました。 [audio](media:05bd3482237972ea7400a5bc)\n> *sukkari wasurete imashita*\n> — I completely forgot."
+   }
+  },
+  {
+   "id": "v50-toutou",
+   "unit": "v50",
+   "front": "とうとう [audio](media:842182fc831242375dd50473)",
+   "hint": "toutou",
+   "back": {
+    "ru": "в конце концов",
+    "en": "finally, at last"
+   },
+   "extra": {
+    "ru": "> とうとう しけんに ごうかく しました。 [audio](media:75a192007d422884eab8317d)\n> *toutou shiken ni goukaku shimashita*\n> — Наконец сдал экзамен.",
+    "en": "> とうとう しけんに ごうかく しました。 [audio](media:75a192007d422884eab8317d)\n> *toutou shiken ni goukaku shimashita*\n> — I finally passed the exam."
+   }
+  },
+  {
+   "id": "v50-dondon",
+   "unit": "v50",
+   "front": "どんどん [audio](media:8e79f3b944c16322439e677c)",
+   "hint": "dondon",
+   "back": {
+    "ru": "быстро, всё больше",
+    "en": "rapidly, steadily"
+   },
+   "extra": {
+    "ru": "> にほんごが どんどん じょうずに なります。 [audio](media:ce3167b02c149307db50a7ba)\n> *nihongo ga dondon jouzu ni narimasu*\n> — Японский становится всё лучше.",
+    "en": "> にほんごが どんどん じょうずに なります。 [audio](media:ce3167b02c149307db50a7ba)\n> *nihongo ga dondon jouzu ni narimasu*\n> — My Japanese keeps getting better."
+   }
+  },
+  {
+   "id": "v50-shikkari",
+   "unit": "v50",
+   "front": "しっかり [audio](media:20a21ccb05061ff6ed6b092b)",
+   "hint": "shikkari",
+   "back": {
+    "ru": "крепко, как следует",
+    "en": "firmly, properly"
+   },
+   "extra": {
+    "ru": "> しっかり べんきょう しましょう。 [audio](media:54a7cf4b753071d1da353815)\n> *shikkari benkyou shimashou*\n> — Давайте учиться как следует.",
+    "en": "> しっかり べんきょう しましょう。 [audio](media:54a7cf4b753071d1da353815)\n> *shikkari benkyou shimashou*\n> — Lets study properly."
+   }
+  },
+  {
+   "id": "v50-shibaraku",
+   "unit": "v50",
+   "front": "しばらく [audio](media:65071a6f80b498b0acb98c57)",
+   "hint": "shibaraku",
+   "back": {
+    "ru": "некоторое время",
+    "en": "for a while"
+   },
+   "extra": {
+    "ru": "> しばらく おまち ください。 [audio](media:d0166a6de3c2da0c48b366b6)\n> *shibaraku omachi kudasai*\n> — Подождите немного.",
+    "en": "> しばらく おまち ください。 [audio](media:d0166a6de3c2da0c48b366b6)\n> *shibaraku omachi kudasai*\n> — Please wait a moment."
+   }
+  },
+  {
+   "id": "v50-tokuni",
+   "unit": "v50",
+   "front": "とくに [audio](media:78f8cc2304f719dfc7486577)",
+   "hint": "特に · toku ni",
+   "back": {
+    "ru": "особенно",
+    "en": "especially"
+   },
+   "extra": {
+    "ru": "> とくに すしが すきです。 [audio](media:8738bf1d0fd1a19277bb57b5)\n> *toku ni sushi ga suki desu*\n> — Особенно люблю суши.",
+    "en": "> とくに すしが すきです。 [audio](media:8738bf1d0fd1a19277bb57b5)\n> *toku ni sushi ga suki desu*\n> — I especially like sushi."
+   }
+  },
+  {
+   "id": "v50-mousugu",
+   "unit": "v50",
+   "front": "もうすぐ [audio](media:71831de0ea18534dd9a060d1)",
+   "hint": "mousugu",
+   "back": {
+    "ru": "скоро",
+    "en": "soon"
+   },
+   "extra": {
+    "ru": "> もうすぐ なつやすみです。 [audio](media:49149085ced929a7c67d4a1e)\n> *mousugu natsuyasumi desu*\n> — Скоро летние каникулы.",
+    "en": "> もうすぐ なつやすみです。 [audio](media:49149085ced929a7c67d4a1e)\n> *mousugu natsuyasumi desu*\n> — The summer holidays are coming soon."
+   }
+  },
+  {
    "id": "kj4-01-u4e3b",
    "unit": "kj4-01",
    "front": "主",
@@ -8145,8 +11575,8 @@
     "l26-miemasu",
     "l26-zenzen",
     "l29-wakariyasui",
-    "l31-nyuusu",
-    "l28-mada"
+    "l28-mada",
+    "l31-nyuusu"
    ]
   },
   {
@@ -8206,11 +11636,12 @@
     }
    ],
    "words": [
-    "l27-harimasu",
+    "v50-suruto",
     "l27-kabe",
+    "l27-harimasu",
     "l27-narabemasu",
-    "l27-kiemasu",
-    "l44-orimasu"
+    "l44-orimasu",
+    "l27-kiemasu"
    ]
   },
   {
@@ -8271,14 +11702,15 @@
    ],
    "words": [
     "l28-tsumori",
+    "v44-daigakusei",
     "l28-natsuyasumi",
     "l28-yotei",
+    "v50-suruto",
     "l44-orimasu",
-    "l28-shuushoku",
     "l28-shourai",
-    "l28-kimemasu",
-    "l28-mada",
-    "l28-kanarazu"
+    "l28-shuushoku",
+    "l28-kanarazu",
+    "l28-mada"
    ]
   },
   {
@@ -8338,14 +11770,16 @@
     }
    ],
    "words": [
-    "l44-orimasu",
     "l42-amai",
-    "l29-taijuu",
+    "l44-orimasu",
+    "v45-saikin",
     "l29-fuemasu",
-    "l46-hou",
+    "l29-taijuu",
+    "v50-suruto",
     "l29-undou",
-    "l29-setsumei",
-    "l29-wakariyasui"
+    "l46-hou",
+    "l29-wakariyasui",
+    "v46-hajimeru"
    ]
   },
   {
@@ -8409,8 +11843,9 @@
     "l30-yohou",
     "l44-orimasu",
     "l32-arubaito",
-    "l33-tomarimasu",
-    "l30-maniaimasu"
+    "v50-mousugu",
+    "l30-maniaimasu",
+    "l33-tomarimasu"
    ]
   },
   {
@@ -8470,9 +11905,10 @@
     }
    ],
    "words": [
-    "l35-okyakusan",
     "l48-hanashi",
     "l27-shimarimasu",
+    "l35-okyakusan",
+    "v50-suruto",
     "l44-orimasu",
     "l31-sabishii",
     "l31-nioi",
@@ -8536,6 +11972,8 @@
     }
    ],
    "words": [
+    "v50-suruto",
+    "v44-daigakusei",
     "l44-orimasu",
     "l32-kayoimasu",
     "l32-arubaito",
@@ -8600,9 +12038,10 @@
     }
    ],
    "words": [
-    "l30-okuremasu",
     "l33-jiko",
+    "l30-okuremasu",
     "l32-arubaito",
+    "v50-suruto",
     "l37-shinpai",
     "l36-shikarimasu",
     "l33-anshin"
@@ -8665,15 +12104,16 @@
     }
    ],
    "words": [
+    "v50-suruto",
     "l44-orimasu",
-    "l34-goukaku",
-    "l34-shiken",
     "l34-tango",
+    "l34-shiken",
+    "l34-goukaku",
     "l34-memo",
     "l34-apuri",
+    "v42-nikaidate",
     "l34-mezamashi",
-    "l34-nebou",
-    "l34-chokin"
+    "l34-nebou"
    ]
   },
   {
@@ -8799,7 +12239,8 @@
    "words": [
     "l36-fumimasu",
     "l36-nusumimasu",
-    "l36-homemasu"
+    "l36-homemasu",
+    "v44-chuugakkou"
    ]
   },
   {
@@ -8859,7 +12300,12 @@
     }
    ],
    "words": [
-    "l44-orimasu"
+    "v47-kibishii",
+    "v50-suruto",
+    "v42-piano",
+    "v44-daigakusei",
+    "l44-orimasu",
+    "v45-kondo"
    ]
   },
   {
@@ -8919,12 +12365,14 @@
     }
    ],
    "words": [
+    "v50-suruto",
     "l38-pasokon",
     "l47-osoku",
+    "v42-kesigomu",
     "l35-yarimasu",
-    "l26-dekimasu",
     "l29-wakariyasui",
-    "l37-jibun"
+    "l37-jibun",
+    "l26-dekimasu"
    ]
   },
   {
@@ -8984,6 +12432,7 @@
     }
    ],
    "words": [
+    "v50-suruto",
     "l39-shichaku",
     "l39-wasuremono"
    ]
@@ -9046,9 +12495,10 @@
    ],
    "words": [
     "l40-choudo",
-    "l40-sakki",
     "l30-tsukimasu",
+    "l40-sakki",
     "l40-kekkon",
+    "v50-suruto",
     "l35-oiwai"
    ]
   },
@@ -9112,8 +12562,8 @@
     "l41-eiga",
     "l29-wakariyasui",
     "l41-taitoru",
-    "l41-shirabemasu",
     "l41-imi",
+    "l41-shirabemasu",
     "l41-kotoba",
     "l45-tadashii"
    ]
@@ -9176,10 +12626,11 @@
    ],
    "words": [
     "l42-hayaoki",
-    "l44-orimasu",
+    "v50-suruto",
     "l42-amai",
-    "l32-arubaito",
+    "l44-orimasu",
     "l42-tabako",
+    "l32-arubaito",
     "l49-kamaimasen"
    ]
   },
@@ -9240,6 +12691,7 @@
     }
    ],
    "words": [
+    "v50-suruto",
     "l44-orimasu",
     "l43-shachou",
     "l42-kaigi",
@@ -9306,13 +12758,15 @@
     }
    ],
    "words": [
-    "l42-kaigi",
+    "v50-suruto",
     "l44-annai",
     "l35-okyakusan",
+    "l42-kaigi",
     "l44-moushimasu",
     "l44-nimotsu",
     "l36-homemasu",
-    "l35-kudasaimasu"
+    "l35-kudasaimasu",
+    "v47-teinei"
    ]
   },
   {
@@ -9372,8 +12826,8 @@
     }
    ],
    "words": [
-    "l44-orimasu",
     "l47-menkyo",
+    "l44-orimasu",
     "l32-kayoimasu",
     "l45-shingou",
     "l33-tomarimasu",
@@ -9500,12 +12954,14 @@
     }
    ],
    "words": [
-    "l47-shimekiri",
     "l47-repooto",
+    "l47-shimekiri",
     "l34-memo",
+    "v45-konoaida",
+    "v50-suruto",
+    "l47-todokimasu",
     "l44-orimasu",
     "l44-nimotsu",
-    "l47-todokimasu",
     "l30-rusu"
    ]
   },
@@ -9567,13 +13023,13 @@
    ],
    "words": [
     "l48-yume",
+    "l48-kumo",
     "l44-orimasu",
     "l32-aruite",
-    "l48-kumo",
     "l48-hoshi",
     "l48-hikarimasu",
-    "l41-eiga",
-    "l26-hanasemasu"
+    "l26-hanasemasu",
+    "l41-eiga"
    ]
   },
   {
@@ -9633,6 +13089,7 @@
     }
    ],
    "words": [
+    "v46-nureru",
     "l40-dekakemasu",
     "l49-kawari",
     "l45-hikimasu2",
@@ -9697,13 +13154,15 @@
     }
    ],
    "words": [
+    "v50-suruto",
     "l50-samuke",
+    "v45-saikin",
     "l45-hikimasu2",
     "l50-ki",
-    "l38-oshiemasu",
-    "l34-shiken",
-    "l35-itadakimasu",
     "l50-tanomimasu",
+    "l38-oshiemasu",
+    "l35-itadakimasu",
+    "l34-shiken",
     "l35-kudasaimasu"
    ]
   }
@@ -16242,6 +19701,17 @@
     "en": "I feel like we’ve met somewhere."
    },
    "au": " [audio](media:7042211d7ccf57968853f07f)"
+  },
+  {
+   "u": "v47",
+   "b": "そのニュース",
+   "a": "に",
+   "e": "｜驚《おどろ》きました。",
+   "tr": {
+    "ru": "Я удивился этой новости.",
+    "en": "I was surprised by the news."
+   },
+   "au": " [audio](media:0b141cd8cb413d6359f825f7)"
   }
  ],
  "build": [
@@ -21809,6 +25279,19 @@
     "en": "I feel like we’ve met somewhere."
    },
    "au": " [audio](media:7042211d7ccf57968853f07f)"
+  },
+  {
+   "u": "v47",
+   "ch": [
+    "その",
+    "ニュースに",
+    "｜驚《おどろ》きました。"
+   ],
+   "tr": {
+    "ru": "Я удивился этой новости.",
+    "en": "I was surprised by the news."
+   },
+   "au": " [audio](media:0b141cd8cb413d6359f825f7)"
   }
  ],
  "media": {
@@ -25406,6 +28889,1954 @@
    "d32ffc88552feb4d61d8875b": [
     12730029,
     37101
+   ],
+   "e65215c7d5c0788354bb84fc": [
+    12767130,
+    7725
+   ],
+   "f5cb6e7c38edc940d68c677e": [
+    12774855,
+    17325
+   ],
+   "e9e683c509813067af2a364c": [
+    12792180,
+    7149
+   ],
+   "ba534ed5e38ffadcfc76b74c": [
+    12799329,
+    6765
+   ],
+   "a17025a9e4d6bfa4bc1b8182": [
+    12806094,
+    17901
+   ],
+   "d4cfa9da56209a360cb2ff54": [
+    12823995,
+    6381
+   ],
+   "020f1a49de1fbdd59d7b57ee": [
+    12830376,
+    15405
+   ],
+   "18ab11b258771e2bb8e2901e": [
+    12845781,
+    5805
+   ],
+   "c798be9ea717617ecca49ba9": [
+    12851586,
+    13677
+   ],
+   "7c3a20d339fb8d6fc5779b56": [
+    12865263,
+    6957
+   ],
+   "15af0549c6d3e8b3b2be36b7": [
+    12872220,
+    13869
+   ],
+   "7c0f98e98e4ad6e60e385660": [
+    12886089,
+    7341
+   ],
+   "8f92a75a496e1cf58e27f508": [
+    12893430,
+    16365
+   ],
+   "130623e63946b293bc634ae3": [
+    12909795,
+    6957
+   ],
+   "07f2de6730d26edf5bbcec24": [
+    12916752,
+    14637
+   ],
+   "1f51f916e39eb5ec61b29996": [
+    12931389,
+    7725
+   ],
+   "1389df1c5a8c3eee4d10c27d": [
+    12939114,
+    17325
+   ],
+   "070d0df94cc364aa7efcccda": [
+    12956439,
+    5997
+   ],
+   "210b7023d37da5feefb76a45": [
+    12962436,
+    15021
+   ],
+   "126061dbe4213d7ea8c3b46c": [
+    12977457,
+    6765
+   ],
+   "cd5b2d31db532cc73697e731": [
+    12984222,
+    15405
+   ],
+   "8810386753aa728c92cb6a1e": [
+    12999627,
+    7149
+   ],
+   "7f63cc0ebd724141e6f48cf1": [
+    13006776,
+    16749
+   ],
+   "f11889c2f5363e066df613e0": [
+    13023525,
+    8109
+   ],
+   "44493f5bc9997c267d561bac": [
+    13031634,
+    15213
+   ],
+   "fd5fa490fcce36e2a23d239d": [
+    13046847,
+    6957
+   ],
+   "1f395068d84cfc3a1a804fe8": [
+    13053804,
+    14829
+   ],
+   "fb0abc56ed4048cc80d5d787": [
+    13068633,
+    8109
+   ],
+   "2dfb3ab94a68163fa6467fe6": [
+    13076742,
+    15789
+   ],
+   "5ccccdab64f1054daa06ff21": [
+    13092531,
+    7725
+   ],
+   "1de94be71b21b3bd64d39b1f": [
+    13100256,
+    19245
+   ],
+   "363062dbebca73c6c6581674": [
+    13119501,
+    7917
+   ],
+   "fcb05c78dfd428fb1f68f2cf": [
+    13127418,
+    21165
+   ],
+   "c3bd3bb1b21f99df54c366c4": [
+    13148583,
+    8493
+   ],
+   "ee83f0e83ee8b010ada9d4b6": [
+    13157076,
+    21357
+   ],
+   "3ba083c44f6686802d32f719": [
+    13178433,
+    6573
+   ],
+   "e97980a4c48b472ab338abb1": [
+    13185006,
+    14445
+   ],
+   "c2b212fda7e8639173237ce1": [
+    13199451,
+    6573
+   ],
+   "dc916851cde9d82dc3c890ef": [
+    13206024,
+    13677
+   ],
+   "5004ea32b867f118cda3a0c7": [
+    13219701,
+    7533
+   ],
+   "d3ef5457f12c38560c62a84d": [
+    13227234,
+    15405
+   ],
+   "fb552b384e8053cc1a6c8f28": [
+    13242639,
+    6381
+   ],
+   "0076a28af5ee2eaabf3e259c": [
+    13249020,
+    16365
+   ],
+   "987b033f63ecc20c8ce52460": [
+    13265385,
+    7725
+   ],
+   "4d8e1ef2466edde391d75b67": [
+    13273110,
+    19245
+   ],
+   "c3eec27ed8b65fe6f9fdda51": [
+    13292355,
+    5805
+   ],
+   "162552d0744625633a146892": [
+    13298160,
+    9261
+   ],
+   "80a788990a7e1c54aeebf83f": [
+    13307421,
+    7149
+   ],
+   "ecb7ca5fb9ffeec68b3d7d65": [
+    13314570,
+    14829
+   ],
+   "576e502d3c586f01b9dea52a": [
+    13329399,
+    6957
+   ],
+   "30d1ec1cdc0497e5a65cecca": [
+    13336356,
+    17709
+   ],
+   "67966d1352a6d16a4e37bcb2": [
+    13354065,
+    6957
+   ],
+   "876820793e239e01b90ea6e7": [
+    13361022,
+    13677
+   ],
+   "5b26b8afbeb42be14c65c206": [
+    13374699,
+    6189
+   ],
+   "14a84950cd285e4ef361235a": [
+    13380888,
+    13101
+   ],
+   "dbc600cc1459b2c22049ca1f": [
+    13393989,
+    7533
+   ],
+   "f2e933d77ca25c1b729a5480": [
+    13401522,
+    15597
+   ],
+   "ca12fce3a7b837bc50f27084": [
+    13417119,
+    5805
+   ],
+   "68cb2346a31cd30fd68bfe87": [
+    13422924,
+    16173
+   ],
+   "a0ab8a7b48e89ad26de30456": [
+    13439097,
+    6189
+   ],
+   "354ed1587453caf80e91f23c": [
+    13445286,
+    16365
+   ],
+   "96e72bc6d2bb7d68eaa0a0f9": [
+    13461651,
+    6957
+   ],
+   "3762a6c0444b445b662c3885": [
+    13468608,
+    15405
+   ],
+   "84d1d6dc4f8b287d895e3cdb": [
+    13484013,
+    8493
+   ],
+   "64d77770310381ed654fda02": [
+    13492506,
+    17517
+   ],
+   "aa5ef2e60d146ea6afdb4917": [
+    13510023,
+    7725
+   ],
+   "9f63d29657d01a73c8dd3ed5": [
+    13517748,
+    16365
+   ],
+   "2085ad97bc5f11299030b8df": [
+    13534113,
+    5997
+   ],
+   "15bf04829e97f215fb669008": [
+    13540110,
+    17709
+   ],
+   "3f7c3673827e9b15fb4561af": [
+    13557819,
+    6957
+   ],
+   "6566e4181999eea17597f05b": [
+    13564776,
+    16941
+   ],
+   "2f75f57ae4ccdf0c08585292": [
+    13581717,
+    7149
+   ],
+   "c5531d75bd44b3abc3e15995": [
+    13588866,
+    16749
+   ],
+   "d980ee687ae1b4a976528904": [
+    13605615,
+    6957
+   ],
+   "af7be40c2ce0259bf0738297": [
+    13612572,
+    15405
+   ],
+   "befa55021801970fed6b2249": [
+    13627977,
+    5613
+   ],
+   "fed6c94b37ceab57768eb293": [
+    13633590,
+    15213
+   ],
+   "3ecc9ade4bd0737f53b1278e": [
+    13648803,
+    6381
+   ],
+   "e2149f9888523219259d8128": [
+    13655184,
+    15405
+   ],
+   "e6c89798e32f90732b8cc56c": [
+    13670589,
+    7149
+   ],
+   "c5c1be2bc76f9bdd06571f47": [
+    13677738,
+    16941
+   ],
+   "91e6e655312413d32d41dca1": [
+    13694679,
+    8877
+   ],
+   "3308d60d01156f3a2b45f64c": [
+    13703556,
+    16941
+   ],
+   "ecbbfec4ba16715a08589fbc": [
+    13720497,
+    6573
+   ],
+   "9dc01f73f4763a5a39efd244": [
+    13727070,
+    17901
+   ],
+   "5cee9cb798aff728c5923bf7": [
+    13744971,
+    7725
+   ],
+   "83853ae8ce90dcb4181f23a0": [
+    13752696,
+    15021
+   ],
+   "58947985cf4f078bb98a2728": [
+    13767717,
+    6573
+   ],
+   "32fffa049045c07c4c568b44": [
+    13774290,
+    20397
+   ],
+   "58bdfa62c16ddb55f9b588a4": [
+    13794687,
+    7917
+   ],
+   "a6e344f97bc7a18d3e10813b": [
+    13802604,
+    17133
+   ],
+   "e4c463ea48042aae5a1066b0": [
+    13819737,
+    6957
+   ],
+   "e25df9fd7fc65edf0288f9b4": [
+    13826694,
+    13101
+   ],
+   "604a4599f9824a6896d2a962": [
+    13839795,
+    7341
+   ],
+   "827e9e49ab4fcc1d2a3398c8": [
+    13847136,
+    16173
+   ],
+   "d3923484aedd82788dc9c8fa": [
+    13863309,
+    6957
+   ],
+   "b6b873e3f3226eb391bb7570": [
+    13870266,
+    14637
+   ],
+   "61ea847641332aaca9c947b5": [
+    13884903,
+    7533
+   ],
+   "65333968940394f1b47612ad": [
+    13892436,
+    18477
+   ],
+   "32e00b87bb7d0cfce32dce25": [
+    13910913,
+    7341
+   ],
+   "be05e447a4cd4c9a9ab2dac4": [
+    13918254,
+    15789
+   ],
+   "74b0e2a91b501b24a87c4fc2": [
+    13934043,
+    6957
+   ],
+   "8b71146afdd83100acc20ae0": [
+    13941000,
+    19821
+   ],
+   "55cc2ddb92ce4aee94824638": [
+    13960821,
+    7149
+   ],
+   "a6cea5dcfb28120fa7e66e70": [
+    13967970,
+    15789
+   ],
+   "9ad0cafc212c9ab65832006c": [
+    13983759,
+    7533
+   ],
+   "a5fe090a8ed5bd648e89d98b": [
+    13991292,
+    19245
+   ],
+   "53a09731e91c15f25a0c6fe9": [
+    14010537,
+    8301
+   ],
+   "7294379e92a2cfba4c2f4574": [
+    14018838,
+    15789
+   ],
+   "c0b84a7a5b2072e83715cff2": [
+    14034627,
+    10989
+   ],
+   "cd830e364820054de50eccd4": [
+    14045616,
+    20781
+   ],
+   "7919d6d5dc7f19d461279142": [
+    14066397,
+    5229
+   ],
+   "948464c04aaa32992ee8fbed": [
+    14071626,
+    20781
+   ],
+   "93bdc5a71df432ad380c4a2c": [
+    14092407,
+    6189
+   ],
+   "079d1c2f27076becd01f8ee8": [
+    14098596,
+    16173
+   ],
+   "0be55f829b38a0fe510d12bd": [
+    14114769,
+    6381
+   ],
+   "557adcae124d72d0e36e409d": [
+    14121150,
+    13677
+   ],
+   "3ee89ea398a85ad466364f20": [
+    14134827,
+    7341
+   ],
+   "de20fa99abb909e0d0f8b1d7": [
+    14142168,
+    19245
+   ],
+   "6c9e1954a1a3b7783e87ae9c": [
+    14161413,
+    7149
+   ],
+   "313d5d4e87a3c5460da6f7cc": [
+    14168562,
+    14253
+   ],
+   "f27cfb27e4e4a86eda977233": [
+    14182815,
+    7341
+   ],
+   "89fea0847390de56e10f3af8": [
+    14190156,
+    15405
+   ],
+   "552596a25d9750867b6b756c": [
+    14205561,
+    6189
+   ],
+   "b157453053ec585fa9ca1e2f": [
+    14211750,
+    15021
+   ],
+   "1a0560278a0ffabf360510a1": [
+    14226771,
+    8685
+   ],
+   "94184acb7d5822cd7e955acc": [
+    14235456,
+    16749
+   ],
+   "b5f4a8ed40f9f5bad1384b1b": [
+    14252205,
+    6381
+   ],
+   "3c8dacea6ee242948369404f": [
+    14258586,
+    16557
+   ],
+   "f5e3fc714a93f7ba599fcdd6": [
+    14275143,
+    7149
+   ],
+   "855c9c5a2f65d00ac3a20d92": [
+    14282292,
+    17325
+   ],
+   "89e4197176ff6729b7743b59": [
+    14299617,
+    6957
+   ],
+   "d519c03acf25a1a82cb7ad0f": [
+    14306574,
+    13869
+   ],
+   "ea2aa05de7a26d7db1cee627": [
+    14320443,
+    7341
+   ],
+   "ae76b8a95543de003f36e211": [
+    14327784,
+    18669
+   ],
+   "bc54156a38858245149712cc": [
+    14346453,
+    8877
+   ],
+   "b1f374bf412a9c51097b9842": [
+    14355330,
+    18477
+   ],
+   "577fa2f04743dc252f58a699": [
+    14373807,
+    8109
+   ],
+   "b1c2d5b5654975bf6e3d5788": [
+    14381916,
+    16365
+   ],
+   "775eeafcd91bdfd850695210": [
+    14398281,
+    6765
+   ],
+   "acfdf45860cbcd989f508d33": [
+    14405046,
+    14637
+   ],
+   "6a147c50bee927111f2f14b8": [
+    14419683,
+    6957
+   ],
+   "a2e1128a7c88ed4283593a52": [
+    14426640,
+    17325
+   ],
+   "1358a3ad9258fbd3a6cf9076": [
+    14443965,
+    7917
+   ],
+   "4f9364d39052a26f6767122a": [
+    14451882,
+    18285
+   ],
+   "3786086fc1e6cd4133e64a93": [
+    14470167,
+    6189
+   ],
+   "0040646b9c064be26a7f459e": [
+    14476356,
+    15789
+   ],
+   "978c94a79d15a2c7ef69fcb2": [
+    14492145,
+    7341
+   ],
+   "746aa6c65e363a44b15471d9": [
+    14499486,
+    18861
+   ],
+   "9080f9a61c96ece29a8eb022": [
+    14518347,
+    7149
+   ],
+   "f45c9fe3ee585556b4296584": [
+    14525496,
+    19821
+   ],
+   "dd87b32fb380e0002df3070b": [
+    14545317,
+    8109
+   ],
+   "1ce116a788c7bbf34995eaad": [
+    14553426,
+    15789
+   ],
+   "34b953b8ec47caf55a705f5d": [
+    14569215,
+    8301
+   ],
+   "a8e677e0ed555239650667d0": [
+    14577516,
+    14445
+   ],
+   "ef06824a792e60d4304e8919": [
+    14591961,
+    6765
+   ],
+   "4b9f41fcab3a4dfd0fdd7fa9": [
+    14598726,
+    15405
+   ],
+   "f7cc97d5febe28b06f01a4d2": [
+    14614131,
+    6765
+   ],
+   "4573ebed96d60fd294f447db": [
+    14620896,
+    16557
+   ],
+   "a239c674d9ed75bdc164d997": [
+    14637453,
+    6573
+   ],
+   "1af7e8d88089a28174d26297": [
+    14644026,
+    14253
+   ],
+   "a79786f67b648e3d6ebd3032": [
+    14658279,
+    7149
+   ],
+   "e13e5abf2219a2b80b237ad1": [
+    14665428,
+    16173
+   ],
+   "770be5ab7097ebd7fea0deec": [
+    14681601,
+    7149
+   ],
+   "b7d6ebc119d58f0b76faf8e3": [
+    14688750,
+    19629
+   ],
+   "940a66ca60fdc03a931a8eb8": [
+    14708379,
+    7341
+   ],
+   "13f1d1b56fcd000deeb27abd": [
+    14715720,
+    17325
+   ],
+   "72f7d2e833aab315cd109ff2": [
+    14733045,
+    8301
+   ],
+   "7349a92b521d30bf5c9cfeb4": [
+    14741346,
+    20589
+   ],
+   "652d645c43ecd652631e741b": [
+    14761935,
+    7725
+   ],
+   "31d0aed4542648ff0672c16b": [
+    14769660,
+    13869
+   ],
+   "6723b1b70fd10a25115619d5": [
+    14783529,
+    6573
+   ],
+   "0bbfa9ce9dea232beccfd9b2": [
+    14790102,
+    19821
+   ],
+   "2961ebf749913d3a985ddba3": [
+    14809923,
+    7341
+   ],
+   "3a0d3621a9e57521fbbc9227": [
+    14817264,
+    16173
+   ],
+   "f50584dbc2707b2afaff03e0": [
+    14833437,
+    8301
+   ],
+   "082c9473f0a03325a32b8fbb": [
+    14841738,
+    16941
+   ],
+   "1eb3554194b3e52bdcf62aa0": [
+    14858679,
+    9261
+   ],
+   "6b0476e07262722fca763a7c": [
+    14867940,
+    17901
+   ],
+   "5c76567ffddfdf1000961993": [
+    14885841,
+    8877
+   ],
+   "7c7a0f4222aad8af115ecb96": [
+    14894718,
+    13869
+   ],
+   "37fee16e3c6c1d452d4fab48": [
+    14908587,
+    9261
+   ],
+   "d5712e1616288da23aa6b4d2": [
+    14917848,
+    20397
+   ],
+   "e33762a9fe7ccfb5d49ed12d": [
+    14938245,
+    8877
+   ],
+   "d76e0ca68ae1d38b91c3d008": [
+    14947122,
+    21357
+   ],
+   "441eedf7cf96747ce1aa6ff2": [
+    14968479,
+    7533
+   ],
+   "23d863cc66e96d4ab4352dc1": [
+    14976012,
+    19245
+   ],
+   "4eaa2a602ccd687cc5a20ef5": [
+    14995257,
+    6381
+   ],
+   "97eb9ac0a5bcf80c8070ed4d": [
+    15001638,
+    20013
+   ],
+   "e80ed6e3e7384b099bbfca33": [
+    15021651,
+    6765
+   ],
+   "d7e05038d3e4b5d3adbd06ec": [
+    15028416,
+    19821
+   ],
+   "fbde4f7cf31cf451a6d477de": [
+    15048237,
+    7341
+   ],
+   "40ecbbc81a037c4bbbfeaadd": [
+    15055578,
+    19245
+   ],
+   "dfcedf1a09072fcbc1d51b28": [
+    15074823,
+    7149
+   ],
+   "4a3f3bfc60bc8f971853d157": [
+    15081972,
+    14637
+   ],
+   "c3641305dcb1b01e078d3e24": [
+    15096609,
+    7341
+   ],
+   "d39d6fb702c16a61c549aa73": [
+    15103950,
+    18285
+   ],
+   "5a30a6683f3f02c35170e905": [
+    15122235,
+    7341
+   ],
+   "66d0b31c233a30cd85345fce": [
+    15129576,
+    16365
+   ],
+   "de55c1285e681e586d481e8f": [
+    15145941,
+    6957
+   ],
+   "32f4a1c9ee6372f52ec888c7": [
+    15152898,
+    15021
+   ],
+   "8f0fe8f577cbd0b1417b5f92": [
+    15167919,
+    7149
+   ],
+   "6f86773470f33a579cdc964c": [
+    15175068,
+    17325
+   ],
+   "f48ba6f2a2196066add6991c": [
+    15192393,
+    6189
+   ],
+   "9027f7cbe3b865a6c6f55b11": [
+    15198582,
+    15213
+   ],
+   "5339088f1a68d730dc50a99e": [
+    15213795,
+    7149
+   ],
+   "931559e9b8c9f9fd2d50d881": [
+    15220944,
+    17517
+   ],
+   "c8af180180594f1859979318": [
+    15238461,
+    7341
+   ],
+   "b6c9cd2a2ad9c05bbf87d706": [
+    15245802,
+    17709
+   ],
+   "b7f7c1ff86df733f892aa46c": [
+    15263511,
+    7149
+   ],
+   "e126dadfceef228284aaf6a8": [
+    15270660,
+    15981
+   ],
+   "67b1ad707d61ac152921f23f": [
+    15286641,
+    7533
+   ],
+   "04da1142cce321b58cc82f9a": [
+    15294174,
+    16365
+   ],
+   "ead0cedf97910d839bd621c8": [
+    15310539,
+    6381
+   ],
+   "7aae0365727a31835661c948": [
+    15316920,
+    18861
+   ],
+   "d9ef2860a791e260d24a3e74": [
+    15335781,
+    7149
+   ],
+   "f613c9614b13a8b9f3db2f07": [
+    15342930,
+    19053
+   ],
+   "7ed774fa33c255f0fedfe89f": [
+    15361983,
+    5997
+   ],
+   "8307aecc3dfeec857b4d0036": [
+    15367980,
+    18669
+   ],
+   "2eadec656ef9f0c37addb382": [
+    15386649,
+    6957
+   ],
+   "6fcc9fad053e0eba3b2bcda3": [
+    15393606,
+    15789
+   ],
+   "4d33486a0b20f800a24924de": [
+    15409395,
+    6189
+   ],
+   "0076b771fbc5870735d4604c": [
+    15415584,
+    17133
+   ],
+   "03b31560b580d99c1b40db7e": [
+    15432717,
+    6765
+   ],
+   "e5199aad4bec89a9397977ce": [
+    15439482,
+    17325
+   ],
+   "080367d4edca8f9903fdc7a7": [
+    15456807,
+    7725
+   ],
+   "f797aabd2a5cefa6531724b4": [
+    15464532,
+    14637
+   ],
+   "ab65af6ca6358b1fe5ff2370": [
+    15479169,
+    7341
+   ],
+   "60f4c8c64d014b5ba51ab6e8": [
+    15486510,
+    16557
+   ],
+   "04ff3017bfe3b75723a04ae7": [
+    15503067,
+    6957
+   ],
+   "baf09bdf20b520eaa7ef0925": [
+    15510024,
+    15021
+   ],
+   "f9ba8ba0dd02371f2ed4e5d6": [
+    15525045,
+    7341
+   ],
+   "e191b35983094f80144e3787": [
+    15532386,
+    14637
+   ],
+   "0d280bc0be8ca263d592888b": [
+    15547023,
+    7917
+   ],
+   "3182e927c670539893a50fee": [
+    15554940,
+    17517
+   ],
+   "0eadf192186c4d029a244c08": [
+    15572457,
+    6189
+   ],
+   "fbb8f899aebcc01cc61d11a4": [
+    15578646,
+    16749
+   ],
+   "8cf959176d53dd9e98117c4d": [
+    15595395,
+    6381
+   ],
+   "fa3f80cdb6179754c1ad55a4": [
+    15601776,
+    15405
+   ],
+   "f485b4738d1107057cbfabd0": [
+    15617181,
+    8877
+   ],
+   "db6da9318545cd6a4a9bcc0f": [
+    15626058,
+    14445
+   ],
+   "f542d34ec9ce8562d0f8e2f4": [
+    15640503,
+    7917
+   ],
+   "afa3509126fb4529e968affd": [
+    15648420,
+    17901
+   ],
+   "2795e44bd2432d106991a3a8": [
+    15666321,
+    6957
+   ],
+   "3371c557d32403156c475482": [
+    15673278,
+    18477
+   ],
+   "ab1380a385989608920f0752": [
+    15691755,
+    7149
+   ],
+   "f3292a5017dd4fcae17ea522": [
+    15698904,
+    13869
+   ],
+   "e7270da461e0af688613909f": [
+    15712773,
+    6573
+   ],
+   "6082b4dd2d63b25508efc90f": [
+    15719346,
+    16941
+   ],
+   "90401fa6b86bba4940a117dc": [
+    15736287,
+    6573
+   ],
+   "e387e21fd002bcfc420d1df7": [
+    15742860,
+    16173
+   ],
+   "4cffb95ce9bfbeb068cdc809": [
+    15759033,
+    6957
+   ],
+   "2355661ca5440b7cdd05e047": [
+    15765990,
+    12909
+   ],
+   "55964f84a93ce018bc169113": [
+    15778899,
+    5805
+   ],
+   "006c9366eebffdad4c824f4e": [
+    15784704,
+    11373
+   ],
+   "57604a34983ae06a6608aa51": [
+    15796077,
+    5613
+   ],
+   "97d0b6228615b3b561bf663a": [
+    15801690,
+    13677
+   ],
+   "151366ec24ba5e973e4366ea": [
+    15815367,
+    6189
+   ],
+   "85b32861041c0af976e7ae1c": [
+    15821556,
+    13485
+   ],
+   "97a98950c03a4528020c1bd0": [
+    15835041,
+    5037
+   ],
+   "abf6e7ba2ccaf911c64f950a": [
+    15840078,
+    13677
+   ],
+   "212a8da24d6aaae2374586c6": [
+    15853755,
+    6765
+   ],
+   "57790930fe5c571cb076014c": [
+    15860520,
+    16557
+   ],
+   "e013064f272e56e1caeb3bc8": [
+    15877077,
+    7149
+   ],
+   "712971e6b3862bfa96d92f6a": [
+    15884226,
+    16941
+   ],
+   "04048da3ded4f71cdcc4f64c": [
+    15901167,
+    7725
+   ],
+   "a56815713a30c0430ff594b1": [
+    15908892,
+    13293
+   ],
+   "0bafb4b7d674945b847af74f": [
+    15922185,
+    7917
+   ],
+   "9ccc88410972a2c7f05ebb0e": [
+    15930102,
+    18861
+   ],
+   "7441b6ffb4ed163c74e8039c": [
+    15948963,
+    6381
+   ],
+   "3284676da3ebce2fda39c8e7": [
+    15955344,
+    17901
+   ],
+   "7bc4133c35a5cc58340bae58": [
+    15973245,
+    7149
+   ],
+   "23236cf8f030da8252a8c3b1": [
+    15980394,
+    6765
+   ],
+   "817e105988f82c4b55350348": [
+    15987159,
+    14445
+   ],
+   "c98f81d108a992188fc67a85": [
+    16001604,
+    6381
+   ],
+   "869bd858794f48033de567dd": [
+    16007985,
+    14061
+   ],
+   "52c948549948dc48cd437830": [
+    16022046,
+    6957
+   ],
+   "c9977db38ebab280e4fc79b1": [
+    16029003,
+    13293
+   ],
+   "39d2ac697592c5e2681d3f68": [
+    16042296,
+    7149
+   ],
+   "22498066a2489244e342182c": [
+    16049445,
+    16749
+   ],
+   "394ddc1fd3ba3d1cf079f94a": [
+    16066194,
+    6765
+   ],
+   "35ad5d4520efa041ece1931a": [
+    16072959,
+    12141
+   ],
+   "896e42778e74a296dcee0e2f": [
+    16085100,
+    6573
+   ],
+   "28c00f5d11dbdefdd9e08140": [
+    16091673,
+    14061
+   ],
+   "08365f4e835574751f18f1fb": [
+    16105734,
+    5997
+   ],
+   "cb4fb8d05bb28dd57fb411b0": [
+    16111731,
+    16749
+   ],
+   "055d7730e3ffa1d066fceb84": [
+    16128480,
+    6189
+   ],
+   "093054cfc893239aaed4ca18": [
+    16134669,
+    16557
+   ],
+   "0b460b0cbc8e0dc66d8db926": [
+    16151226,
+    7149
+   ],
+   "6c0d4b85fe61afc8bc671370": [
+    16158375,
+    15405
+   ],
+   "482a284b2d65a3eb45901100": [
+    16173780,
+    7341
+   ],
+   "5954721fdf17a5d0f326397f": [
+    16181121,
+    18093
+   ],
+   "2fb6e6736bcd9cdbb59a99aa": [
+    16199214,
+    7341
+   ],
+   "c4e42f28f9fd7af564cdbcca": [
+    16206555,
+    17325
+   ],
+   "c3c5a2465ae7209cf8fad4f2": [
+    16223880,
+    8109
+   ],
+   "be3fd09ba8ba9037d582330c": [
+    16231989,
+    15597
+   ],
+   "1c584a8339bc81641df64cd5": [
+    16247586,
+    8493
+   ],
+   "0c16b7eb67ad7fda6b8857cc": [
+    16256079,
+    15597
+   ],
+   "f5a67122636b0da66f31809c": [
+    16271676,
+    7725
+   ],
+   "8f1e239d025bc98ca532eac5": [
+    16279401,
+    16365
+   ],
+   "aaaa62d4d054ddae75e86eeb": [
+    16295766,
+    8109
+   ],
+   "df9c620fd98984c0100fe449": [
+    16303875,
+    15405
+   ],
+   "1bea283a9f01846d6809a2b3": [
+    16319280,
+    6573
+   ],
+   "1078d13dc6661ed52b963071": [
+    16325853,
+    13485
+   ],
+   "08cee9cc8a38629d95a2d095": [
+    16339338,
+    6573
+   ],
+   "5b0dc7d24ae526a705a5083a": [
+    16345911,
+    14445
+   ],
+   "d40c27d2e9adcf1371b0c0f6": [
+    16360356,
+    7533
+   ],
+   "d92d52b0a1442e01af79732d": [
+    16367889,
+    18093
+   ],
+   "383ebbfb5ba647476cf7f32b": [
+    16385982,
+    6957
+   ],
+   "49e3a9912f437ffaed5b491c": [
+    16392939,
+    11373
+   ],
+   "3310d72fd5d3927c7d4b0f59": [
+    16404312,
+    9069
+   ],
+   "adc35422174b0fef8de43e0b": [
+    16413381,
+    13101
+   ],
+   "5a4d8da7e130ff79887d48a5": [
+    16426482,
+    5997
+   ],
+   "4aa7dec05f77f0a2145806b0": [
+    16432479,
+    15597
+   ],
+   "6cc1f8e19f7929224bf46e59": [
+    16448076,
+    6957
+   ],
+   "f609a7006fee472c57a41f65": [
+    16455033,
+    17133
+   ],
+   "9728ae42e99757a3e74447f1": [
+    16472166,
+    7725
+   ],
+   "b4bb5e4405a9ebe200ff4a71": [
+    16479891,
+    14637
+   ],
+   "cf96543780ad2de87aa3a07c": [
+    16494528,
+    6765
+   ],
+   "061407af43287249a0366abb": [
+    16501293,
+    17901
+   ],
+   "7a8817b646b6dd06db2062b4": [
+    16519194,
+    6573
+   ],
+   "231761a9d32ce6ca44ba8545": [
+    16525767,
+    15981
+   ],
+   "9dfe02132c6170530342c147": [
+    16541748,
+    6957
+   ],
+   "f43465d2179fc9d4b0cd6421": [
+    16548705,
+    15213
+   ],
+   "f854adc0d016afcbcf95828a": [
+    16563918,
+    5805
+   ],
+   "a942e53b92f78c2f9f6a47a0": [
+    16569723,
+    18093
+   ],
+   "e48a066e361a06d717bd3480": [
+    16587816,
+    6189
+   ],
+   "91480834930beb9e24a622fd": [
+    16594005,
+    11949
+   ],
+   "79a73b685db07436108e6935": [
+    16605954,
+    7533
+   ],
+   "7b9439c03d58618f21a29d83": [
+    16613487,
+    13485
+   ],
+   "6166469f8ad35fba3617c6e8": [
+    16626972,
+    7533
+   ],
+   "c819df37d33bfba6643471d4": [
+    16634505,
+    16173
+   ],
+   "3998a86cc97f1dd6811a879a": [
+    16650678,
+    6189
+   ],
+   "7b64ca4cf459d1d0b71d1eed": [
+    16656867,
+    16173
+   ],
+   "b2b0e79a08433acccbd912de": [
+    16673040,
+    5421
+   ],
+   "3d98063d6b205b820fef9552": [
+    16678461,
+    6957
+   ],
+   "0b141cd8cb413d6359f825f7": [
+    16685418,
+    15405
+   ],
+   "f21b98472b552fa5dca1d674": [
+    16700823,
+    6957
+   ],
+   "e80a5d356dd3a80307da1bb4": [
+    16707780,
+    16749
+   ],
+   "c448f1e9780a749089bda248": [
+    16724529,
+    7149
+   ],
+   "1a55ab3f85e6ec9e04222394": [
+    16731678,
+    17709
+   ],
+   "8ae635e51e8f932d9acc19ec": [
+    16749387,
+    6381
+   ],
+   "62e96f2749d28188f58d3724": [
+    16755768,
+    13101
+   ],
+   "9a2985b7e7d5fd27cc40bc76": [
+    16768869,
+    6765
+   ],
+   "fe00f7d092d2e1e3c6410027": [
+    16775634,
+    14445
+   ],
+   "b26e673ea1d4014256c16b42": [
+    16790079,
+    9261
+   ],
+   "ea59636a25bb7f620309e41c": [
+    16799340,
+    20781
+   ],
+   "4bae83a28649a6da0fe0381c": [
+    16820121,
+    7341
+   ],
+   "8550ecbc98da6434f19dcb9a": [
+    16827462,
+    17901
+   ],
+   "0911df73a7ff608030a818f6": [
+    16845363,
+    5805
+   ],
+   "f01280b54155ba350ef227c5": [
+    16851168,
+    12909
+   ],
+   "89a489d88cab2a9ca370861e": [
+    16864077,
+    6189
+   ],
+   "259510d0779f0561a1813a7f": [
+    16870266,
+    14253
+   ],
+   "4c3b9eb862fbb51b9a509a4b": [
+    16884519,
+    6189
+   ],
+   "833cade4e07222fd0f8a18d2": [
+    16890708,
+    15981
+   ],
+   "3cb1c6f5968f1e8e3a56ba4b": [
+    16906689,
+    6765
+   ],
+   "68de14a2d1152037393bcd4f": [
+    16913454,
+    16749
+   ],
+   "7a453cacf6f0844db58a9085": [
+    16930203,
+    7533
+   ],
+   "9cdbb7d05e3903e32b485778": [
+    16937736,
+    11949
+   ],
+   "943b96ace36c3cf6c2516b06": [
+    16949685,
+    9261
+   ],
+   "bfc248af32e4b4609e201cef": [
+    16958946,
+    17133
+   ],
+   "8ff1c682fac355d5349136bd": [
+    16976079,
+    6189
+   ],
+   "2cface4d0e4b2c220f2d4b73": [
+    16982268,
+    16557
+   ],
+   "200cc6cc1be67a64212eb2df": [
+    16998825,
+    7149
+   ],
+   "8f6954168f7632d7539dfc2f": [
+    17005974,
+    17901
+   ],
+   "764e7f64af1ede9972602fd6": [
+    17023875,
+    5997
+   ],
+   "ef3ac881e1f5a56066b8d1f9": [
+    17029872,
+    17133
+   ],
+   "b3a7f4327eb7b3fa6c39058b": [
+    17047005,
+    7917
+   ],
+   "21c57a88fd70cab1cf510f33": [
+    17054922,
+    18285
+   ],
+   "aa9e2d23626a97ddf409e129": [
+    17073207,
+    8877
+   ],
+   "d5d1c39b646a1fc1d03ce2c6": [
+    17082084,
+    17517
+   ],
+   "4adc58c706439118aa02f81b": [
+    17099601,
+    9261
+   ],
+   "36d12cef5614312319b172cc": [
+    17108862,
+    17133
+   ],
+   "840af20b3160fdea2f656178": [
+    17125995,
+    6957
+   ],
+   "60a1c57b32c022ffa50f6101": [
+    17132952,
+    15789
+   ],
+   "72caecbec87a32732a7dd174": [
+    17148741,
+    6957
+   ],
+   "11ec688c7c0b7968442b8bcd": [
+    17155698,
+    14637
+   ],
+   "1c3a0de53882459d0553b75b": [
+    17170335,
+    5997
+   ],
+   "2e939e7d3490e3358466abc5": [
+    17176332,
+    16749
+   ],
+   "6bafa55e6bb564d13eafc3cc": [
+    17193081,
+    5805
+   ],
+   "53a2cbfa80695638af3d74c1": [
+    17198886,
+    13293
+   ],
+   "39c133b683b283f6ea5f11eb": [
+    17212179,
+    7341
+   ],
+   "3c7e57470270db7373c6a4bd": [
+    17219520,
+    13101
+   ],
+   "58f8359cabdf0d6c37ec3bb1": [
+    17232621,
+    6957
+   ],
+   "2df551ce002e7ecf51163c35": [
+    17239578,
+    17901
+   ],
+   "a592abdbe13f57dbfbd87254": [
+    17257479,
+    5613
+   ],
+   "28d180ce1e2637ed006e2138": [
+    17263092,
+    15021
+   ],
+   "dac4f7e72af41a54d4e669cb": [
+    17278113,
+    6765
+   ],
+   "ec069cd630a81118fa16a9fe": [
+    17284878,
+    15213
+   ],
+   "a3340c16f8b469f6bf827e19": [
+    17300091,
+    7341
+   ],
+   "94bfa7fb72a4767a0d75c02f": [
+    17307432,
+    15405
+   ],
+   "103b6a913d17982dad826749": [
+    17322837,
+    5229
+   ],
+   "7c268c04bccf54da7dab7aae": [
+    17328066,
+    19053
+   ],
+   "4f1cc6b1f04398debad8a0c4": [
+    17347119,
+    6765
+   ],
+   "7b612a22e3d24bfefce8a4ca": [
+    17353884,
+    18669
+   ],
+   "fdcb6b7814189cfea11852a8": [
+    17372553,
+    6189
+   ],
+   "51951ab37ab912f4131ab30e": [
+    17378742,
+    14637
+   ],
+   "60e2d4efa64594f156e53d95": [
+    17393379,
+    5805
+   ],
+   "f10b8b66eb8578d6d73078f8": [
+    17399184,
+    12525
+   ],
+   "f56d9fae42eba875cf9489f1": [
+    17411709,
+    7533
+   ],
+   "153def5846e13b416ce37143": [
+    17419242,
+    18285
+   ],
+   "75fab7140155d8718e10144c": [
+    17437527,
+    5229
+   ],
+   "89ef447afe85905c6c1fd367": [
+    17442756,
+    10989
+   ],
+   "22ae4f81ea733c53749fd905": [
+    17453745,
+    6189
+   ],
+   "2d260fe0c3dd75aec0bdad56": [
+    17459934,
+    11181
+   ],
+   "e31f7203bec3b97315c57707": [
+    17471115,
+    7341
+   ],
+   "4d0178adcaac747ece6f7885": [
+    17478456,
+    15405
+   ],
+   "27272336d8f30facd4ddc5f7": [
+    17493861,
+    6381
+   ],
+   "a9050ab2dfef57687b9cb914": [
+    17500242,
+    14637
+   ],
+   "6cf8f50da20938b46f78b8ca": [
+    17514879,
+    6957
+   ],
+   "3a31be923b3f42287d66a787": [
+    17521836,
+    15981
+   ],
+   "df524f697e52663f7095760f": [
+    17537817,
+    5805
+   ],
+   "ddeb606efd2d0bb6cae96544": [
+    17543622,
+    10797
+   ],
+   "9f55a58c5d1bba4c4ee4878f": [
+    17554419,
+    6189
+   ],
+   "461d1beabb51a4053bea4471": [
+    17560608,
+    14253
+   ],
+   "51e0ecfa449b6d07ee4c1991": [
+    17574861,
+    6765
+   ],
+   "ce0b4b806c88e5ff5e56df72": [
+    17581626,
+    13869
+   ],
+   "cc4018520420ad2e29ec48e0": [
+    17595495,
+    5613
+   ],
+   "65a69141913b5b0cfaed3518": [
+    17601108,
+    10797
+   ],
+   "a696e91ae7f4b1815bed4f87": [
+    17611905,
+    6573
+   ],
+   "f7fe2035b077ed1ad7562633": [
+    17618478,
+    10413
+   ],
+   "780a0103d3727a321d2ff7f8": [
+    17628891,
+    7725
+   ],
+   "91c905d2eef42d4d8d25989c": [
+    17636616,
+    16365
+   ],
+   "0558fe449238212755480a1b": [
+    17652981,
+    6573
+   ],
+   "c70ad14996f715a43592c088": [
+    17659554,
+    14829
+   ],
+   "87d84d0ad5c86047cb1781d5": [
+    17674383,
+    6573
+   ],
+   "027f33469eacea9f9fb27710": [
+    17680956,
+    15597
+   ],
+   "31bb759595647377df23c735": [
+    17696553,
+    6573
+   ],
+   "04371cd04b98c96d2eb09642": [
+    17703126,
+    15213
+   ],
+   "98b78edd968930dffe0ea7dc": [
+    17718339,
+    6189
+   ],
+   "7904a9128b573e753b36b92f": [
+    17724528,
+    15021
+   ],
+   "38d0a826a6a9b0a1962a7c71": [
+    17739549,
+    6765
+   ],
+   "dac55eca8c03834fed017ac0": [
+    17746314,
+    15213
+   ],
+   "61bf57ffd295ce178968acb4": [
+    17761527,
+    5997
+   ],
+   "a5a7713c95ce657005fec67e": [
+    17767524,
+    17517
+   ],
+   "de113903e5b5851a2778405d": [
+    17785041,
+    6765
+   ],
+   "7c7fbb5ff7842dd4a480937e": [
+    17791806,
+    16173
+   ],
+   "4a2559a9c7f81e2a2f733369": [
+    17807979,
+    6189
+   ],
+   "6cc7e5a67f4ab993fadb09c0": [
+    17814168,
+    16173
+   ],
+   "629339f0f9b6b5ccdd418c60": [
+    17830341,
+    6765
+   ],
+   "b3a48d6024cba0432a9c2840": [
+    17837106,
+    21933
+   ],
+   "33116ca9d1fcd5e64488ccad": [
+    17859039,
+    6957
+   ],
+   "c55f6dcad63af5ece4e3bcd1": [
+    17865996,
+    21933
+   ],
+   "6691815fd8281306092e9955": [
+    17887929,
+    6765
+   ],
+   "6129922b0148873a440ed3d3": [
+    17894694,
+    24429
+   ],
+   "f7eadfb494123c7619274b9e": [
+    17919123,
+    6381
+   ],
+   "be728db24ea359372f1eacaf": [
+    17925504,
+    13293
+   ],
+   "1ce1bc990ecc349a9942584f": [
+    17938797,
+    7341
+   ],
+   "08ddde32196d479f2bce50e3": [
+    17946138,
+    12525
+   ],
+   "be8117024a8c049139a6201c": [
+    17958663,
+    6189
+   ],
+   "d2307eb46b423c20755c142c": [
+    17964852,
+    15597
+   ],
+   "ae94924c31defae8f6a2e836": [
+    17980449,
+    7341
+   ],
+   "5953fbf7d7de2dc6eee3f9e1": [
+    17987790,
+    13101
+   ],
+   "644757e1fd74845228979a38": [
+    18000891,
+    7533
+   ],
+   "0320b4e5660aa4b2b06ab770": [
+    18008424,
+    12909
+   ],
+   "c656dc558f4a0fdfa45ba233": [
+    18021333,
+    7533
+   ],
+   "be2c98e2213a561432ab1503": [
+    18028866,
+    14445
+   ],
+   "c389e082adefaa8094f5c5c9": [
+    18043311,
+    7149
+   ],
+   "1fc0193f83ab1b5dd959a9db": [
+    18050460,
+    17325
+   ],
+   "05f0db25ed01a27346603ba3": [
+    18067785,
+    7533
+   ],
+   "87ee1f0cadf1df25b9c8ff95": [
+    18075318,
+    15597
+   ],
+   "49b0708f6973fda350263e41": [
+    18090915,
+    8493
+   ],
+   "94233f269c452933e6a7dcb3": [
+    18099408,
+    18477
+   ],
+   "05fad6491f03359b3e3a46fa": [
+    18117885,
+    7533
+   ],
+   "f564b2ec400e6e8e49fe727d": [
+    18125418,
+    13293
+   ],
+   "3ed5932eacf16931cd52f593": [
+    18138711,
+    6765
+   ],
+   "b4c522d2c317d01edfdf2f4e": [
+    18145476,
+    12909
+   ],
+   "a9bf74926bcaab10e8584c86": [
+    18158385,
+    7533
+   ],
+   "8c7b24affc4b2cb8ebc71a49": [
+    18165918,
+    17709
+   ],
+   "06ec55da4e75a3430e5a2ea1": [
+    18183627,
+    6189
+   ],
+   "62c250920e6347ab6b139e5e": [
+    18189816,
+    15213
+   ],
+   "5195b60eaf47b40b2cc8ddf1": [
+    18205029,
+    7149
+   ],
+   "0b3f8977ead05fb041feaf21": [
+    18212178,
+    16173
+   ],
+   "5697d91459aadd0d91872bdf": [
+    18228351,
+    7533
+   ],
+   "05bd3482237972ea7400a5bc": [
+    18235884,
+    14637
+   ],
+   "842182fc831242375dd50473": [
+    18250521,
+    6957
+   ],
+   "75a192007d422884eab8317d": [
+    18257478,
+    17517
+   ],
+   "8e79f3b944c16322439e677c": [
+    18274995,
+    6957
+   ],
+   "ce3167b02c149307db50a7ba": [
+    18281952,
+    19629
+   ],
+   "20a21ccb05061ff6ed6b092b": [
+    18301581,
+    7533
+   ],
+   "54a7cf4b753071d1da353815": [
+    18309114,
+    14829
+   ],
+   "65071a6f80b498b0acb98c57": [
+    18323943,
+    8109
+   ],
+   "d0166a6de3c2da0c48b366b6": [
+    18332052,
+    14637
+   ],
+   "78f8cc2304f719dfc7486577": [
+    18346689,
+    6573
+   ],
+   "8738bf1d0fd1a19277bb57b5": [
+    18353262,
+    13677
+   ],
+   "71831de0ea18534dd9a060d1": [
+    18366939,
+    7533
+   ],
+   "49149085ced929a7c67d4a1e": [
+    18374472,
+    14637
    ]
   },
   "words": {
@@ -26404,6 +31835,986 @@
    "3c7169b9433c394ae963c90c": [
     "ja",
     "もくひょう"
+   ],
+   "e65215c7d5c0788354bb84fc": [
+    "ja",
+    "あいさつ"
+   ],
+   "e9e683c509813067af2a364c": [
+    "ja",
+    "あかちゃん"
+   ],
+   "ba534ed5e38ffadcfc76b74c": [
+    "ja",
+    "かのじょ"
+   ],
+   "d4cfa9da56209a360cb2ff54": [
+    "ja",
+    "かれら"
+   ],
+   "18ab11b258771e2bb8e2901e": [
+    "ja",
+    "ぼく"
+   ],
+   "7c3a20d339fb8d6fc5779b56": [
+    "ja",
+    "じょせい"
+   ],
+   "7c0f98e98e4ad6e60e385660": [
+    "ja",
+    "だんせい"
+   ],
+   "130623e63946b293bc634ae3": [
+    "ja",
+    "おこさん"
+   ],
+   "1f51f916e39eb5ec61b29996": [
+    "ja",
+    "おじょうさん"
+   ],
+   "070d0df94cc364aa7efcccda": [
+    "ja",
+    "そふ"
+   ],
+   "126061dbe4213d7ea8c3b46c": [
+    "ja",
+    "きんじょ"
+   ],
+   "8810386753aa728c92cb6a1e": [
+    "ja",
+    "しみん"
+   ],
+   "f11889c2f5363e066df613e0": [
+    "ja",
+    "かねもち"
+   ],
+   "fd5fa490fcce36e2a23d239d": [
+    "ja",
+    "かちょう"
+   ],
+   "fb0abc56ed4048cc80d5d787": [
+    "ja",
+    "こうむいん"
+   ],
+   "5ccccdab64f1054daa06ff21": [
+    "ja",
+    "かんごし"
+   ],
+   "363062dbebca73c6c6581674": [
+    "ja",
+    "うんてんしゅ"
+   ],
+   "c3bd3bb1b21f99df54c366c4": [
+    "ja",
+    "アナウンサー"
+   ],
+   "3ba083c44f6686802d32f719": [
+    "ja",
+    "けんか"
+   ],
+   "c2b212fda7e8639173237ce1": [
+    "ja",
+    "せわ"
+   ],
+   "5004ea32b867f118cda3a0c7": [
+    "ja",
+    "しょうかい"
+   ],
+   "fb552b384e8053cc1a6c8f28": [
+    "ja",
+    "えんりょ"
+   ],
+   "987b033f63ecc20c8ce52460": [
+    "ja",
+    "しつれい"
+   ],
+   "c3eec27ed8b65fe6f9fdda51": [
+    "ja",
+    "じゃま"
+   ],
+   "80a788990a7e1c54aeebf83f": [
+    "ja",
+    "カーテン"
+   ],
+   "576e502d3c586f01b9dea52a": [
+    "ja",
+    "かがみ"
+   ],
+   "67966d1352a6d16a4e37bcb2": [
+    "ja",
+    "たたみ"
+   ],
+   "5b26b8afbeb42be14c65c206": [
+    "ja",
+    "ふとん"
+   ],
+   "dbc600cc1459b2c22049ca1f": [
+    "ja",
+    "おしいれ"
+   ],
+   "ca12fce3a7b837bc50f27084": [
+    "ja",
+    "たな"
+   ],
+   "a0ab8a7b48e89ad26de30456": [
+    "ja",
+    "すみ"
+   ],
+   "96e72bc6d2bb7d68eaa0a0f9": [
+    "ja",
+    "おくじょう"
+   ],
+   "84d1d6dc4f8b287d895e3cdb": [
+    "ja",
+    "にかいだて"
+   ],
+   "aa5ef2e60d146ea6afdb4917": [
+    "ja",
+    "すいどう"
+   ],
+   "2085ad97bc5f11299030b8df": [
+    "ja",
+    "ガス"
+   ],
+   "3f7c3673827e9b15fb4561af": [
+    "ja",
+    "だんぼう"
+   ],
+   "2f75f57ae4ccdf0c08585292": [
+    "ja",
+    "れいぼう"
+   ],
+   "d980ee687ae1b4a976528904": [
+    "ja",
+    "ガラス"
+   ],
+   "befa55021801970fed6b2249": [
+    "ja",
+    "ごみ"
+   ],
+   "3ecc9ade4bd0737f53b1278e": [
+    "ja",
+    "おもちゃ"
+   ],
+   "e6c89798e32f90732b8cc56c": [
+    "ja",
+    "にんぎょう"
+   ],
+   "91e6e655312413d32d41dca1": [
+    "ja",
+    "コンピューター"
+   ],
+   "ecbbfec4ba16715a08589fbc": [
+    "ja",
+    "ピアノ"
+   ],
+   "5cee9cb798aff728c5923bf7": [
+    "ja",
+    "けしゴム"
+   ],
+   "58947985cf4f078bb98a2728": [
+    "ja",
+    "じてん"
+   ],
+   "58bdfa62c16ddb55f9b588a4": [
+    "ja",
+    "しなもの"
+   ],
+   "e4c463ea48042aae5a1066b0": [
+    "ja",
+    "ゆびわ"
+   ],
+   "604a4599f9824a6896d2a962": [
+    "ja",
+    "てぶくろ"
+   ],
+   "d3923484aedd82788dc9c8fa": [
+    "ja",
+    "したぎ"
+   ],
+   "61ea847641332aaca9c947b5": [
+    "ja",
+    "こうつう"
+   ],
+   "32e00b87bb7d0cfce32dce25": [
+    "ja",
+    "きゅうこう"
+   ],
+   "74b0e2a91b501b24a87c4fc2": [
+    "ja",
+    "とっきゅう"
+   ],
+   "55cc2ddb92ce4aee94824638": [
+    "ja",
+    "のりもの"
+   ],
+   "9ad0cafc212c9ab65832006c": [
+    "ja",
+    "オートバイ"
+   ],
+   "53a09731e91c15f25a0c6fe9": [
+    "ja",
+    "ちゅうしゃじょう"
+   ],
+   "c0b84a7a5b2072e83715cff2": [
+    "ja",
+    "ガソリンスタンド"
+   ],
+   "7919d6d5dc7f19d461279142": [
+    "ja",
+    "ビル"
+   ],
+   "93bdc5a71df432ad380c4a2c": [
+    "ja",
+    "とおり"
+   ],
+   "0be55f829b38a0fe510d12bd": [
+    "ja",
+    "とおく"
+   ],
+   "3ee89ea398a85ad466364f20": [
+    "ja",
+    "まんなか"
+   ],
+   "6c9e1954a1a3b7783e87ae9c": [
+    "ja",
+    "かいがん"
+   ],
+   "f27cfb27e4e4a86eda977233": [
+    "ja",
+    "みずうみ"
+   ],
+   "552596a25d9750867b6b756c": [
+    "ja",
+    "すな"
+   ],
+   "1a0560278a0ffabf360510a1": [
+    "ja",
+    "どうぶつえん"
+   ],
+   "b5f4a8ed40f9f5bad1384b1b": [
+    "ja",
+    "りょかん"
+   ],
+   "f5e3fc714a93f7ba599fcdd6": [
+    "ja",
+    "きょうかい"
+   ],
+   "89e4197176ff6729b7743b59": [
+    "ja",
+    "じむしょ"
+   ],
+   "ea2aa05de7a26d7db1cee627": [
+    "ja",
+    "かいじょう"
+   ],
+   "bc54156a38858245149712cc": [
+    "ja",
+    "てんらんかい"
+   ],
+   "577fa2f04743dc252f58a699": [
+    "ja",
+    "コンサート"
+   ],
+   "775eeafcd91bdfd850695210": [
+    "ja",
+    "とこや"
+   ],
+   "6a147c50bee927111f2f14b8": [
+    "ja",
+    "はいしゃ"
+   ],
+   "1358a3ad9258fbd3a6cf9076": [
+    "ja",
+    "のりかえる"
+   ],
+   "3786086fc1e6cd4133e64a93": [
+    "ja",
+    "とおる"
+   ],
+   "978c94a79d15a2c7ef69fcb2": [
+    "ja",
+    "けいかく"
+   ],
+   "9080f9a61c96ece29a8eb022": [
+    "ja",
+    "けいけん"
+   ],
+   "dd87b32fb380e0002df3070b": [
+    "ja",
+    "しゅっぱつ"
+   ],
+   "34b953b8ec47caf55a705f5d": [
+    "ja",
+    "しゅっせき"
+   ],
+   "ef06824a792e60d4304e8919": [
+    "ja",
+    "したく"
+   ],
+   "f7cc97d5febe28b06f01a4d2": [
+    "ja",
+    "ようい"
+   ],
+   "a239c674d9ed75bdc164d997": [
+    "ja",
+    "よしゅう"
+   ],
+   "a79786f67b648e3d6ebd3032": [
+    "ja",
+    "ふくしゅう"
+   ],
+   "770be5ab7097ebd7fea0deec": [
+    "ja",
+    "ぶんぽう"
+   ],
+   "940a66ca60fdc03a931a8eb8": [
+    "ja",
+    "ほんやく"
+   ],
+   "72f7d2e833aab315cd109ff2": [
+    "ja",
+    "えいかいわ"
+   ],
+   "652d645c43ecd652631e741b": [
+    "ja",
+    "すうがく"
+   ],
+   "6723b1b70fd10a25115619d5": [
+    "ja",
+    "いがく"
+   ],
+   "2961ebf749913d3a985ddba3": [
+    "ja",
+    "ぶんがく"
+   ],
+   "f50584dbc2707b2afaff03e0": [
+    "ja",
+    "しょうせつ"
+   ],
+   "1eb3554194b3e52bdcf62aa0": [
+    "ja",
+    "けんきゅうしつ"
+   ],
+   "5c76567ffddfdf1000961993": [
+    "ja",
+    "だいがくせい"
+   ],
+   "37fee16e3c6c1d452d4fab48": [
+    "ja",
+    "こうこうせい"
+   ],
+   "e33762a9fe7ccfb5d49ed12d": [
+    "ja",
+    "ちゅうがっこう"
+   ],
+   "441eedf7cf96747ce1aa6ff2": [
+    "ja",
+    "にゅうがく"
+   ],
+   "4eaa2a602ccd687cc5a20ef5": [
+    "ja",
+    "じきゅう"
+   ],
+   "e80ed6e3e7384b099bbfca33": [
+    "ja",
+    "パート"
+   ],
+   "fbde4f7cf31cf451a6d477de": [
+    "ja",
+    "テキスト"
+   ],
+   "dfcedf1a09072fcbc1d51b28": [
+    "ja",
+    "しょうち"
+   ],
+   "c3641305dcb1b01e078d3e24": [
+    "ja",
+    "しゃかい"
+   ],
+   "5a30a6683f3f02c35170e905": [
+    "ja",
+    "せいじ"
+   ],
+   "de55c1285e681e586d481e8f": [
+    "ja",
+    "せかい"
+   ],
+   "8f0fe8f577cbd0b1417b5f92": [
+    "ja",
+    "こくさい"
+   ],
+   "f48ba6f2a2196066add6991c": [
+    "ja",
+    "じだい"
+   ],
+   "5339088f1a68d730dc50a99e": [
+    "ja",
+    "じんこう"
+   ],
+   "c8af180180594f1859979318": [
+    "ja",
+    "さんぎょう"
+   ],
+   "b7f7c1ff86df733f892aa46c": [
+    "ja",
+    "こうぎょう"
+   ],
+   "67b1ad707d61ac152921f23f": [
+    "ja",
+    "せいさん"
+   ],
+   "ead0cedf97910d839bd621c8": [
+    "ja",
+    "ゆにゅう"
+   ],
+   "d9ef2860a791e260d24a3e74": [
+    "ja",
+    "ほうりつ"
+   ],
+   "7ed774fa33c255f0fedfe89f": [
+    "ja",
+    "じゆう"
+   ],
+   "2eadec656ef9f0c37addb382": [
+    "ja",
+    "あんぜん"
+   ],
+   "4d33486a0b20f800a24924de": [
+    "ja",
+    "かじ"
+   ],
+   "03b31560b580d99c1b40db7e": [
+    "ja",
+    "こしょう"
+   ],
+   "080367d4edca8f9903fdc7a7": [
+    "ja",
+    "さいきん"
+   ],
+   "ab65af6ca6358b1fe5ff2370": [
+    "ja",
+    "さいしょ"
+   ],
+   "04ff3017bfe3b75723a04ae7": [
+    "ja",
+    "さいご"
+   ],
+   "f9ba8ba0dd02371f2ed4e5d6": [
+    "ja",
+    "このごろ"
+   ],
+   "0d280bc0be8ca263d592888b": [
+    "ja",
+    "このあいだ"
+   ],
+   "0eadf192186c4d029a244c08": [
+    "ja",
+    "こんど"
+   ],
+   "8cf959176d53dd9e98117c4d": [
+    "ja",
+    "こんや"
+   ],
+   "f485b4738d1107057cbfabd0": [
+    "ja",
+    "さらいげつ"
+   ],
+   "f542d34ec9ce8562d0f8e2f4": [
+    "ja",
+    "しょうがつ"
+   ],
+   "2795e44bd2432d106991a3a8": [
+    "ja",
+    "おまつり"
+   ],
+   "ab1380a385989608920f0752": [
+    "ja",
+    "あつめる"
+   ],
+   "e7270da461e0af688613909f": [
+    "ja",
+    "おこす"
+   ],
+   "90401fa6b86bba4940a117dc": [
+    "ja",
+    "おとす"
+   ],
+   "4cffb95ce9bfbeb068cdc809": [
+    "ja",
+    "こわす"
+   ],
+   "55964f84a93ce018bc169113": [
+    "ja",
+    "われる"
+   ],
+   "57604a34983ae06a6608aa51": [
+    "ja",
+    "おれる"
+   ],
+   "151366ec24ba5e973e4366ea": [
+    "ja",
+    "ぬれる"
+   ],
+   "97a98950c03a4528020c1bd0": [
+    "ja",
+    "ぬる"
+   ],
+   "212a8da24d6aaae2374586c6": [
+    "ja",
+    "はこぶ"
+   ],
+   "e013064f272e56e1caeb3bc8": [
+    "ja",
+    "とどける"
+   ],
+   "04048da3ded4f71cdcc4f64c": [
+    "ja",
+    "とりかえる"
+   ],
+   "0bafb4b7d674945b847af74f": [
+    "ja",
+    "つかまえる"
+   ],
+   "7441b6ffb4ed163c74e8039c": [
+    "ja",
+    "つれる"
+   ],
+   "7bc4133c35a5cc58340bae58": [
+    "ja",
+    "むかえる"
+   ],
+   "23236cf8f030da8252a8c3b1": [
+    "ja",
+    "むかう"
+   ],
+   "c98f81d108a992188fc67a85": [
+    "ja",
+    "まわる"
+   ],
+   "52c948549948dc48cd437830": [
+    "ja",
+    "みつける"
+   ],
+   "39d2ac697592c5e2681d3f68": [
+    "ja",
+    "みつかる"
+   ],
+   "394ddc1fd3ba3d1cf079f94a": [
+    "ja",
+    "さがる"
+   ],
+   "896e42778e74a296dcee0e2f": [
+    "ja",
+    "さげる"
+   ],
+   "08365f4e835574751f18f1fb": [
+    "ja",
+    "あがる"
+   ],
+   "055d7730e3ffa1d066fceb84": [
+    "ja",
+    "のこる"
+   ],
+   "0b460b0cbc8e0dc66d8db926": [
+    "ja",
+    "つづく"
+   ],
+   "482a284b2d65a3eb45901100": [
+    "ja",
+    "つづける"
+   ],
+   "2fb6e6736bcd9cdbb59a99aa": [
+    "ja",
+    "はじめる"
+   ],
+   "c3c5a2465ae7209cf8fad4f2": [
+    "ja",
+    "うつくしい"
+   ],
+   "1c584a8339bc81641df64cd5": [
+    "ja",
+    "めずらしい"
+   ],
+   "f5a67122636b0da66f31809c": [
+    "ja",
+    "きびしい"
+   ],
+   "aaaa62d4d054ddae75e86eeb": [
+    "ja",
+    "やわらかい"
+   ],
+   "1bea283a9f01846d6809a2b3": [
+    "ja",
+    "かたい"
+   ],
+   "08cee9cc8a38629d95a2d095": [
+    "ja",
+    "にがい"
+   ],
+   "d40c27d2e9adcf1371b0c0f6": [
+    "ja",
+    "おかしい"
+   ],
+   "383ebbfb5ba647476cf7f32b": [
+    "ja",
+    "すごい"
+   ],
+   "3310d72fd5d3927c7d4b0f59": [
+    "ja",
+    "すばらしい"
+   ],
+   "5a4d8da7e130ff79887d48a5": [
+    "ja",
+    "うまい"
+   ],
+   "6cc1f8e19f7929224bf46e59": [
+    "ja",
+    "ねっしん"
+   ],
+   "9728ae42e99757a3e74447f1": [
+    "ja",
+    "ていねい"
+   ],
+   "cf96543780ad2de87aa3a07c": [
+    "ja",
+    "さかん"
+   ],
+   "7a8817b646b6dd06db2062b4": [
+    "ja",
+    "だいじ"
+   ],
+   "9dfe02132c6170530342c147": [
+    "ja",
+    "じゅうぶん"
+   ],
+   "f854adc0d016afcbcf95828a": [
+    "ja",
+    "だめ"
+   ],
+   "e48a066e361a06d717bd3480": [
+    "ja",
+    "ぐあい"
+   ],
+   "79a73b685db07436108e6935": [
+    "ja",
+    "たのしみ"
+   ],
+   "6166469f8ad35fba3617c6e8": [
+    "ja",
+    "たのしむ"
+   ],
+   "3998a86cc97f1dd6811a879a": [
+    "ja",
+    "ねむる"
+   ],
+   "b2b0e79a08433acccbd912de": [
+    "ja",
+    "にる"
+   ],
+   "3d98063d6b205b820fef9552": [
+    "ja",
+    "おどろく"
+   ],
+   "f21b98472b552fa5dca1d674": [
+    "ja",
+    "びっくり"
+   ],
+   "c448f1e9780a749089bda248": [
+    "ja",
+    "さわぐ"
+   ],
+   "8ae635e51e8f932d9acc19ec": [
+    "ja",
+    "かまう"
+   ],
+   "9a2985b7e7d5fd27cc40bc76": [
+    "ja",
+    "サラダ"
+   ],
+   "b26e673ea1d4014256c16b42": [
+    "ja",
+    "サンドイッチ"
+   ],
+   "4bae83a28649a6da0fe0381c": [
+    "ja",
+    "ステーキ"
+   ],
+   "0911df73a7ff608030a818f6": [
+    "ja",
+    "ジャム"
+   ],
+   "89a489d88cab2a9ca370861e": [
+    "ja",
+    "みそ"
+   ],
+   "4c3b9eb862fbb51b9a509a4b": [
+    "ja",
+    "ぶどう"
+   ],
+   "3cb1c6f5968f1e8e3a56ba4b": [
+    "ja",
+    "ケーキ"
+   ],
+   "7a453cacf6f0844db58a9085": [
+    "ja",
+    "ごちそう"
+   ],
+   "943b96ace36c3cf6c2516b06": [
+    "ja",
+    "しょくりょうひん"
+   ],
+   "8ff1c682fac355d5349136bd": [
+    "ja",
+    "おつり"
+   ],
+   "200cc6cc1be67a64212eb2df": [
+    "ja",
+    "バーゲン"
+   ],
+   "764e7f64af1ede9972602fd6": [
+    "ja",
+    "レジ"
+   ],
+   "b3a7f4327eb7b3fa6c39058b": [
+    "ja",
+    "おくりもの"
+   ],
+   "aa9e2d23626a97ddf409e129": [
+    "ja",
+    "アクセサリー"
+   ],
+   "4adc58c706439118aa02f81b": [
+    "ja",
+    "スーツケース"
+   ],
+   "840af20b3160fdea2f656178": [
+    "ja",
+    "スーツ"
+   ],
+   "72caecbec87a32732a7dd174": [
+    "ja",
+    "サンダル"
+   ],
+   "1c3a0de53882459d0553b75b": [
+    "ja",
+    "おどり"
+   ],
+   "6bafa55e6bb564d13eafc3cc": [
+    "ja",
+    "おどる"
+   ],
+   "39c133b683b283f6ea5f11eb": [
+    "ja",
+    "すいえい"
+   ],
+   "58f8359cabdf0d6c37ec3bb1": [
+    "ja",
+    "じゅうどう"
+   ],
+   "a592abdbe13f57dbfbd87254": [
+    "ja",
+    "つる"
+   ],
+   "dac4f7e72af41a54d4e669cb": [
+    "ja",
+    "はなみ"
+   ],
+   "a3340c16f8b469f6bf827e19": [
+    "ja",
+    "ばんぐみ"
+   ],
+   "103b6a913d17982dad826749": [
+    "ja",
+    "えだ"
+   ],
+   "4f1cc6b1f04398debad8a0c4": [
+    "ja",
+    "ことり"
+   ],
+   "fdcb6b7814189cfea11852a8": [
+    "ja",
+    "むし"
+   ],
+   "60e2d4efa64594f156e53d95": [
+    "ja",
+    "うえる"
+   ],
+   "f56d9fae42eba875cf9489f1": [
+    "ja",
+    "そだてる"
+   ],
+   "75fab7140155d8718e10144c": [
+    "ja",
+    "うで"
+   ],
+   "22ae4f81ea733c53749fd905": [
+    "ja",
+    "つめ"
+   ],
+   "e31f7203bec3b97315c57707": [
+    "ja",
+    "にゅういん"
+   ],
+   "27272336d8f30facd4ddc5f7": [
+    "ja",
+    "ひえる"
+   ],
+   "6cf8f50da20938b46f78b8ca": [
+    "ja",
+    "かわく"
+   ],
+   "df524f697e52663f7095760f": [
+    "ja",
+    "やむ"
+   ],
+   "9f55a58c5d1bba4c4ee4878f": [
+    "ja",
+    "ゆれる"
+   ],
+   "51e0ecfa449b6d07ee4c1991": [
+    "ja",
+    "わかす"
+   ],
+   "cc4018520420ad2e29ec48e0": [
+    "ja",
+    "わく"
+   ],
+   "a696e91ae7f4b1815bed4f87": [
+    "ja",
+    "やける"
+   ],
+   "780a0103d3727a321d2ff7f8": [
+    "ja",
+    "ひこうじょう"
+   ],
+   "0558fe449238212755480a1b": [
+    "ja",
+    "すべる"
+   ],
+   "87d84d0ad5c86047cb1781d5": [
+    "ja",
+    "ひろう"
+   ],
+   "31bb759595647377df23c735": [
+    "ja",
+    "ばあい"
+   ],
+   "98b78edd968930dffe0ea7dc": [
+    "ja",
+    "ばしょ"
+   ],
+   "38d0a826a6a9b0a1962a7c71": [
+    "ja",
+    "つごう"
+   ],
+   "61bf57ffd295ce178968acb4": [
+    "ja",
+    "わけ"
+   ],
+   "de113903e5b5851a2778405d": [
+    "ja",
+    "わりあい"
+   ],
+   "4a2559a9c7f81e2a2f733369": [
+    "ja",
+    "だから"
+   ],
+   "629339f0f9b6b5ccdd418c60": [
+    "ja",
+    "それで"
+   ],
+   "33116ca9d1fcd5e64488ccad": [
+    "ja",
+    "それに"
+   ],
+   "6691815fd8281306092e9955": [
+    "ja",
+    "すると"
+   ],
+   "f7eadfb494123c7619274b9e": [
+    "ja",
+    "けれど"
+   ],
+   "1ce1bc990ecc349a9942584f": [
+    "ja",
+    "もちろん"
+   ],
+   "be8117024a8c049139a6201c": [
+    "ja",
+    "ぜひ"
+   ],
+   "ae94924c31defae8f6a2e836": [
+    "ja",
+    "けっして"
+   ],
+   "644757e1fd74845228979a38": [
+    "ja",
+    "ちっとも"
+   ],
+   "c656dc558f4a0fdfa45ba233": [
+    "ja",
+    "なかなか"
+   ],
+   "c389e082adefaa8094f5c5c9": [
+    "ja",
+    "なるほど"
+   ],
+   "05f0db25ed01a27346603ba3": [
+    "ja",
+    "なるべく"
+   ],
+   "49b0708f6973fda350263e41": [
+    "ja",
+    "できるだけ"
+   ],
+   "05fad6491f03359b3e3a46fa": [
+    "ja",
+    "そろそろ"
+   ],
+   "3ed5932eacf16931cd52f593": [
+    "ja",
+    "たまに"
+   ],
+   "a9bf74926bcaab10e8584c86": [
+    "ja",
+    "たいてい"
+   ],
+   "06ec55da4e75a3430e5a2ea1": [
+    "ja",
+    "だいぶ"
+   ],
+   "5195b60eaf47b40b2cc8ddf1": [
+    "ja",
+    "ずいぶん"
+   ],
+   "5697d91459aadd0d91872bdf": [
+    "ja",
+    "すっかり"
+   ],
+   "842182fc831242375dd50473": [
+    "ja",
+    "とうとう"
+   ],
+   "8e79f3b944c16322439e677c": [
+    "ja",
+    "どんどん"
+   ],
+   "20a21ccb05061ff6ed6b092b": [
+    "ja",
+    "しっかり"
+   ],
+   "65071a6f80b498b0acb98c57": [
+    "ja",
+    "しばらく"
+   ],
+   "78f8cc2304f719dfc7486577": [
+    "ja",
+    "とくに"
+   ],
+   "71831de0ea18534dd9a060d1": [
+    "ja",
+    "もうすぐ"
    ]
   }
  }
