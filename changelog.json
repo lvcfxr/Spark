@@ -1,6 +1,36 @@
 {
  "releases": [
   {
+   "version": "0.44.1",
+   "date": "29.11.2026",
+   "ru": [
+    "Путь курса в стиле «Тушь»: строка тетради 原稿用紙 — пройденные уровни вписаны тушью, текущий обведён красным кружком учителя, в конце — 完",
+    "Один стиль — «Тушь»: переключатель «Тушь / Сияние» убран",
+    "Итог уровня: печать 完 в энсо с красной пометкой учителя и новое умение карточкой — вместо оранжевого кубка",
+    "Прописи обязательны: новый знак каны или кандзи сначала показывает порядок черт, потом вы пишете его сами — и только тогда идёте дальше",
+    "Новые подсказки для запоминания: у каждой каны и всех 80 кандзи N5 — образ по форме знака и звуку или из каких частей он собран",
+    "Советы по учёбе в первых уровнях: как учить кану, похожие пары, зачем писать рукой, когда повторять"
+   ],
+   "en": [
+    "Course path in the Ink style: a 原稿用紙 notebook row — finished levels inked in, the current one circled in red by the teacher, 完 at the end",
+    "One style — Ink: the Ink / Glow switch is gone",
+    "Level summary: a 完 seal in an ensō with the teacher’s red mark and the new skill as a card — instead of an orange trophy",
+    "Writing practice is required: a new kana or kanji first shows its stroke order, then you write it yourself before moving on",
+    "New memory hints: every kana and all 80 N5 kanji get an image built from the shape and sound, or from the parts the kanji is made of",
+    "Study tips in the first levels: how to learn kana, look-alike pairs, why to write by hand, when to review"
+   ],
+   "fix": {
+    "ru": [
+     "Читалка: в текстах из курса больше не видно служебных пометок звука вида [audio](media:…)",
+     "«Одна минута»: счётчик и «N из M» теперь показывают 10 карточек занятия, а не все карточки на повтор"
+    ],
+    "en": [
+     "Reader: course texts no longer show raw audio markers like [audio](media:…)",
+     "“One minute”: the counter and “N of M” now show the session’s 10 cards, not every due card"
+    ]
+   }
+  },
+  {
    "version": "0.44",
    "date": "28.11.2026",
    "ru": [
