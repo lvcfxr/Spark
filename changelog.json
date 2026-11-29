@@ -1,6 +1,22 @@
 {
  "releases": [
   {
+   "version": "0.47.1",
+   "date": "29.11.2026",
+   "ru": [
+    "Исправлен разбор ошибок: окно тетради больше не остаётся поверх занятия и не закрывает карточки",
+    "Разбор показывает только ошибки и считает «1 из 6» по ним, а не по всем карточкам",
+    "Забытая при разборе карточка возвращается в конце (до двух раз); в конце — сколько ошибок ещё открыто",
+    "То же исправлено для «Слабых мест»"
+   ],
+   "en": [
+    "Fixed mistake review: the notebook sheet no longer stays on top of the session and covers the cards",
+    "The review shows only your mistakes and counts “1 of 6” over them, not over all cards",
+    "A card you miss during the review comes back at the end (up to twice); the end screen shows how many mistakes are still open",
+    "Same fix for “Weak spots”"
+   ]
+  },
+  {
    "version": "0.47",
    "date": "29.11.2026",
    "ru": [
