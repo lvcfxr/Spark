@@ -1,6 +1,26 @@
 {
  "releases": [
   {
+   "version": "0.47",
+   "date": "29.11.2026",
+   "ru": [
+    "Японская озвучка записана заново — все ~3 500 слов и фраз курсов N5, N4 и N3",
+    "Звук больше не обрезается в начале: раньше телефон и Bluetooth-наушники «съедали» первый слог (у あした пропадало あ), теперь перед словом есть короткая пауза",
+    "Ударение и интонация — по записи иероглифами, в том числе в фразах: речь звучит естественнее, как у носителя",
+    "Темп чуть спокойнее, как в учебных записях; беззвучные гласные (あした звучит почти как «аш'та», です — как «дэс») оставлены: так говорят японцы",
+    "Письмо каны, тренажёр чисел и читалка произносят знаки и слова голосом курса, а не системным голосом телефона, который глотал одиночные слоги",
+    "Карточки уже начатых курсов получат новый звук сами"
+   ],
+   "en": [
+    "Japanese audio re-recorded — all ~3,500 words and sentences of the N5, N4 and N3 courses",
+    "Audio no longer gets cut at the start: phones and Bluetooth headphones used to swallow the first syllable (the あ in あした), now there’s a short pause before each word",
+    "Pitch accent and intonation come from the kanji spelling, sentences included: speech sounds more natural, like a native speaker",
+    "A slightly calmer pace, like textbook recordings; devoiced vowels (あした sounds close to “ash’ta”, です like “des”) are kept — that’s how Japanese people speak",
+    "Kana writing, the numbers trainer and the reader now use the course voice instead of the phone’s system voice, which swallowed single syllables",
+    "Cards in courses you’ve already started get the new audio automatically"
+   ]
+  },
+  {
    "version": "0.46",
    "date": "29.11.2026",
    "ru": [
