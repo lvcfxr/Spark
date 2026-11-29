@@ -1,6 +1,20 @@
 {
  "releases": [
   {
+   "version": "0.44.1",
+   "date": "29.11.2026",
+   "ru": [],
+   "en": [],
+   "fix": {
+    "ru": [
+     "Читалка: в текстах из курса больше не видно служебных пометок звука вида [audio](media:…)"
+    ],
+    "en": [
+     "Reader: course texts no longer show raw audio markers like [audio](media:…)"
+    ]
+   }
+  },
+  {
    "version": "0.44",
    "date": "28.11.2026",
    "ru": [
