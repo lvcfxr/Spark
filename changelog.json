@@ -3,14 +3,24 @@
   {
    "version": "0.44.1",
    "date": "29.11.2026",
-   "ru": [],
-   "en": [],
+   "ru": [
+    "Путь курса в стиле «Тушь»: строка тетради 原稿用紙 — пройденные уровни вписаны тушью, текущий обведён красным кружком учителя, в конце — 完",
+    "Один стиль — «Тушь»: переключатель «Тушь / Сияние» убран",
+    "Итог уровня: печать 完 в энсо с красной пометкой учителя и новое умение карточкой — вместо оранжевого кубка"
+   ],
+   "en": [
+    "Course path in the Ink style: a 原稿用紙 notebook row — finished levels inked in, the current one circled in red by the teacher, 完 at the end",
+    "One style — Ink: the Ink / Glow switch is gone",
+    "Level summary: a 完 seal in an ensō with the teacher’s red mark and the new skill as a card — instead of an orange trophy"
+   ],
    "fix": {
     "ru": [
-     "Читалка: в текстах из курса больше не видно служебных пометок звука вида [audio](media:…)"
+     "Читалка: в текстах из курса больше не видно служебных пометок звука вида [audio](media:…)",
+     "«Одна минута»: счётчик и «N из M» теперь показывают 10 карточек занятия, а не все карточки на повтор"
     ],
     "en": [
-     "Reader: course texts no longer show raw audio markers like [audio](media:…)"
+     "Reader: course texts no longer show raw audio markers like [audio](media:…)",
+     "“One minute”: the counter and “N of M” now show the session’s 10 cards, not every due card"
     ]
    }
   },
