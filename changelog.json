@@ -1,6 +1,24 @@
 {
  "releases": [
   {
+   "version": "0.46",
+   "date": "29.11.2026",
+   "ru": [
+    "Подсказки для запоминания всех 195 кандзи N4: из каких частей знак и короткий образ («Шаг 彳 к храму 寺 — ждёшь у ворот храма»)",
+    "Кандзи N3 (428 знаков): разбор на знакомые части с названиями — «Из частей: 冂 рамка + 山 гора → „оба“», чтобы собрать свою картинку",
+    "Новый экран ответа: крупный знак, ответ открывается мазком кисти, сразу под значением — пример со звуком, подсказка для запоминания ниже",
+    "«На сегодня всё» теперь не пустой: рисунок тушью, одно полезное следующее дело (ошибки, история на слух или письмо каны) и время следующих карточек",
+    "У уже начатых курсов N4 и N3 подсказки появляются в карточках сами"
+   ],
+   "en": [
+    "Memory hints for all 195 N4 kanji: what each is built from and a short image (“A step 彳 towards a temple 寺 — waiting at the gate”)",
+    "N3 kanji (428): broken into familiar named parts — “Made of: 冂 frame + 山 mountain → ‘both’” — so you can build your own image",
+    "New answer screen: a big character, the answer revealed with a brush stroke, the example with audio right under the meaning, the memory hint below",
+    "“All done for today” is no longer empty: an ink drawing, one useful next step (mistakes, a listening story or kana writing) and when the next cards are due",
+    "Courses you’ve already started (N4, N3) get the hints in their cards automatically"
+   ]
+  },
+  {
    "version": "0.45",
    "date": "29.11.2026",
    "ru": [
