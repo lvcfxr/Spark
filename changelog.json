@@ -1,6 +1,24 @@
 {
  "releases": [
   {
+   "version": "0.48",
+   "date": "29.11.2026",
+   "ru": [
+    "Карта кандзи: все 721 знак N5–N3 сеткой — что выучено, что учите, что даётся трудно и что впереди; нажмите на знак — значение, чтения, пример и «Написать»",
+    "Письмо кандзи по памяти: видите значение и чтение — пишете знак черта за чертой, каждая черта проверяется; изученные знаки или все, до N5, N4 или N3",
+    "Похожие кандзи: 71 группа знаков, которые легко спутать (待・持・特, 未・末, 土・士…) — выбираете нужный и сразу сравниваете их рядом",
+    "Кнопка «Вернуть» в занятии (и Ctrl+Z): отменяет последний ответ, если нажали не то, — карточка возвращается",
+    "Образы для первых 150 кандзи N3, как у N4: из каких частей знак и короткая картинка"
+   ],
+   "en": [
+    "Kanji map: all 721 N5–N3 kanji in a grid — learned, learning, hard and ahead; tap a kanji for its meaning, readings, an example and “Write”",
+    "Kanji writing from memory: see the meaning and reading, write the kanji stroke by stroke with each stroke checked; studied kanji or all, up to N5, N4 or N3",
+    "Similar kanji: 71 groups of easy-to-confuse kanji (待・持・特, 未・末, 土・士…) — pick the right one, then compare them side by side",
+    "An “Undo” button in sessions (and Ctrl+Z): takes back your last answer if you tapped the wrong thing — the card comes back",
+    "Memory images for the first 150 N3 kanji, like N4: what the kanji is built from and a short picture"
+   ]
+  },
+  {
    "version": "0.47.1",
    "date": "29.11.2026",
    "ru": [
