@@ -1,6 +1,26 @@
 {
  "releases": [
   {
+   "version": "0.45",
+   "date": "29.11.2026",
+   "ru": [
+    "Новые карточки — без лишних нажатий: знакомство («Понятно — дальше») и проверка через пару карточек выбором из четырёх вариантов — одно касание. Верно — следующая карточка открывается сама, неверно — разбор с подсказкой",
+    "Карточки «в изучении» тоже проверяются выбором одним касанием (если не включён ввод ответа); клавиши 1–4 и пробел — «не знаю»",
+    "Новые знаки учатся тройками: три знакомства — три проверки, без перегруза",
+    "Новый тренажёр «Письмо каны»: слышите слог — пишете знак по памяти на чистой клетке. Хирагана и катакана отдельно, основные знаки или с точками; каждая черта проверяется по форме, направлению и порядку, ошибочные знаки возвращаются в конце серии",
+    "Грамматика проверяется вариантами из грамматики, а не из слов",
+    "Нижнее меню отмечает открытый раздел каплей туши"
+   ],
+   "en": [
+    "New cards with fewer taps: an introduction (“Got it — next”), then a check a couple of cards later by choosing from four options — one tap. Right — the next card opens by itself; wrong — a breakdown with the hint",
+    "Cards you’re still learning are also checked with one tap (unless typed answers are on); keys 1–4, space for “don’t know”",
+    "New characters come in threes: three introductions, then three checks — no overload",
+    "New “Kana writing” drill: hear a syllable — write the character from memory on a blank square. Hiragana and katakana separately, basic or with marks; every stroke is checked for shape, direction and order, and missed characters come back at the end of the round",
+    "Grammar is checked with grammar options, not with vocabulary",
+    "The bottom menu marks the open section with an ink drop"
+   ]
+  },
+  {
    "version": "0.44.1",
    "date": "29.11.2026",
    "ru": [
